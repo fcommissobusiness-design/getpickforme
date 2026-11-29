@@ -2,7 +2,7 @@
   "site": "PickForMe",
   "url": "https://www.getpickforme.com",
   "market": "United Kingdom",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "note": "Editorial shortlist. No live prices by design; check Amazon.co.uk.",
   "categories": [
     {
@@ -207,6 +207,39 @@
           "buy_it_if": "You want one compact single basket that cooks for three to six, runs genuinely quietly, and has the removable tray that makes cleaning painless.",
           "skip_it_if": "You need two zones for a main and a side at once, or you specifically want a viewing window. This is a single drawer with a solid base.",
           "url": "https://www.getpickforme.com/product/cosori-turboblaze-6l/"
+        },
+        {
+          "id": "philips-4000-stacked-dual",
+          "name": "Philips 4000 Series Stacked Dual 10L",
+          "brand": "Philips",
+          "type": "Stacked dual-basket",
+          "key_spec": "10L (two 5L baskets) · stacked vertically · 23cm wide · Easy View windows · PFAS-free ceramic · Sync Finish",
+          "price_band": "premium",
+          "buy_it_if": "You want two zones and a main-and-side-together Sync, but your worktop is narrow. Stacking the baskets means it's about 23cm wide instead of 40cm-plus.",
+          "skip_it_if": "You've no cupboard height, or you want the cheapest big dual. This is the premium space-saver, not the value pick.",
+          "url": "https://www.getpickforme.com/product/philips-4000-stacked-dual/"
+        },
+        {
+          "id": "hamilton-beach-visioncook-11l",
+          "name": "Hamilton Beach VisionCook 11L Dual",
+          "brand": "Hamilton Beach",
+          "type": "Dual-basket",
+          "key_spec": "11L (two 5.5L zones) · 2400W · lit vision windows · 10 presets · Match Cook + Smart Finish · 2 racks, 2 baskets, 2 drip trays included",
+          "price_band": "budget-to-mid",
+          "buy_it_if": "You want to watch the food cook through a window, feed a family of five or six, and not pay a premium. It comes with racks and trays in the box.",
+          "skip_it_if": "You need it quiet. With both zones running it's genuinely loud - the one thing owners warn about most.",
+          "url": "https://www.getpickforme.com/product/hamilton-beach-visioncook-11l/"
+        },
+        {
+          "id": "cosori-dualblaze-86l",
+          "name": "Cosori DualBlaze 8.6L TwinFry",
+          "brand": "Cosori",
+          "type": "Convertible single/dual-basket",
+          "key_spec": "8.6L · four heating elements (top & bottom) · no-flip even cooking · removable divider for 1 big basket or 2 zones · PFAS-free ceramic · 4.8★ (420 reviews)",
+          "price_band": "premium",
+          "buy_it_if": "You want one big 8.6L basket for a whole chicken or a roast, but the option to split it into two zones with the divider. And you're tired of flipping food halfway.",
+          "skip_it_if": "Your worktop is tight. It's a large machine - owners repeatedly say measure first - and there's no viewing window.",
+          "url": "https://www.getpickforme.com/product/cosori-dualblaze-86l/"
         }
       ]
     },
