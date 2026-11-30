@@ -2,7 +2,7 @@
   "site": "PickForMe",
   "url": "https://www.getpickforme.com",
   "market": "United Kingdom",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "note": "Editorial shortlist. No live prices by design; check Amazon.co.uk.",
   "categories": [
     {
@@ -359,6 +359,17 @@
           "url": "https://www.getpickforme.com/product/henry-quick-hen100/"
         },
         {
+          "id": "bosch-unlimited-6",
+          "name": "Bosch Unlimited 6 BCS612GB",
+          "brand": "Bosch",
+          "type": "Cordless stick",
+          "key_spec": "Up to ~60 min (2 batteries) · ~2.3kg · German-made brushless motor",
+          "price_band": "mid",
+          "buy_it_if": "You mostly have hard floors, want something genuinely light to carry up and down stairs, and like that the batteries fit 70+ other Bosch 'Power for All' tools.",
+          "skip_it_if": "Your home is mostly thick carpet, or you want one long turbo run - the turbo setting drains a battery in 15-18 minutes.",
+          "url": "https://www.getpickforme.com/product/bosch-unlimited-6/"
+        },
+        {
           "id": "shark-powerpro-iz380uk",
           "name": "Shark PowerPro IZ380UK (Flexology)",
           "brand": "Shark",
@@ -463,6 +474,17 @@
           "buy_it_if": "You want the best clean money can buy: strong suction for carpet, a mop that washes itself, and a base that empties for weeks.",
           "skip_it_if": "You're on a budget. This is flagship money for features you may not fully use.",
           "url": "https://www.getpickforme.com/product/roborock-saros-20/"
+        },
+        {
+          "id": "roborock-qrevo-edge-2",
+          "name": "Roborock Qrevo Edge 2",
+          "brand": "Roborock",
+          "type": "Robot vacuum + mop",
+          "key_spec": "25,000 Pa · retractable LiDAR (3.14\" slim) · FlexiArm edge mop · 80°C hot-water mop wash · auto-empty",
+          "price_band": "mid-to-premium",
+          "buy_it_if": "You want a near-flagship clean for well under Saros money: strong suction, a zero-tangle brush for pet hair, and a dock that empties itself AND washes the mop pads so you never rinse them by hand.",
+          "skip_it_if": "Your home is mostly thick carpet (deep-pile pickup is its weak spot), or you can't give the big dock a permanent spot near a socket.",
+          "url": "https://www.getpickforme.com/product/roborock-qrevo-edge-2/"
         },
         {
           "id": "dreame-l10s-ultra",
