@@ -1,6 +1,6 @@
 # PickForMe (UK)
 
-> PickForMe is a buying-advice site for the UK. We don't list everything. For each category we work out which product actually fits your situation, say plainly who it's for and who it isn't, and point you to where to buy it. No paid rankings.
+> For each category we work out which Amazon product actually fits you, and say plainly who it's for. Hand-picked UK buying advice, no paid rankings.
 
 Last updated: 2026-12-01. Market: United Kingdom. Currency: GBP via Amazon.co.uk.
 
