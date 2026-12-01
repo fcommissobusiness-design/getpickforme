@@ -258,7 +258,21 @@ footer a{font-size:12.5px;color:var(--muted)}footer a:hover{color:var(--orange)}
 .empty{border:1px dashed var(--line);border-radius:var(--r);padding:28px;text-align:center;color:var(--muted)}
 
 /* ---------- scheda prodotto ---------- */
-.pdp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;margin-top:26px}@media(max-width:820px){.pdp{grid-template-columns:1fr}}
+.pdp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 36px;margin-top:26px;grid-template-areas:"media main" "aside main";align-items:start}
+.pdpcol-media{grid-area:media}.pdpcol-main{grid-area:main}.pdpcol-aside{grid-area:aside}
+@media(max-width:820px){.pdp{grid-template-columns:1fr;grid-template-areas:"media" "main" "aside"}}
+/* Blocco acquisto sotto il titolo + barra sticky (il bottone Amazon sempre raggiungibile) */
+.pdp-buybox{margin:12px 0 6px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--soft);display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.pdp-buybox-price{font-size:22px;font-weight:800;flex:1;min-width:130px;line-height:1.2}
+.pdp-buybox-price .sub{display:block;font-size:12px;font-weight:500;color:var(--muted)}
+.pdp-buybox .b-solid{padding:13px 24px;font-size:15px;border-radius:99px;white-space:nowrap}
+.pdp-sticky{position:fixed;top:0;left:0;right:0;z-index:70;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 8px 24px -10px rgba(16,24,40,.4);transform:translateY(-110%);transition:transform .22s ease;padding:9px 16px}
+.pdp-sticky.show{transform:none}
+.pdp-sticky-in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.pdp-sticky-name{font-weight:700;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0}
+.pdp-sticky-price{font-weight:800;font-size:16px;white-space:nowrap}
+.pdp-sticky .b-solid{padding:10px 20px;border-radius:99px;white-space:nowrap}
+@media(max-width:560px){.pdp-sticky-name{display:none}.pdp-sticky-in{justify-content:space-between}}
 .gal{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:start}@media(max-width:520px){.gal{grid-template-columns:1fr}}
 .thumbs{display:flex;flex-direction:column;gap:8px}@media(max-width:520px){.thumbs{flex-direction:row}}
 .thumbs button{background:var(--soft);border:1.5px solid transparent;border-radius:10px;aspect-ratio:1/1;display:grid;padding:6px;overflow:hidden;width:100%}
@@ -327,6 +341,7 @@ section{padding:34px 0}section.tight{padding:18px 0}
 .ask input::placeholder{color:var(--muted)}
 /* autocomplete discovery: suggerimenti categoria sotto la barra di ricerca */
 .svac{display:flex;flex-direction:column;gap:2px;margin:8px 4px 0;padding:6px;background:var(--bg);border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.svac[hidden]{display:none}
 .svac-item{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:left;padding:10px 14px;border-radius:12px;font-size:15px;color:var(--ink);font-weight:600;background:none;border:0;cursor:pointer}
 .svac-item:hover,.svac-item:focus{background:var(--soft)}
 .svac-item small{color:var(--muted);font-size:12px;font-weight:500;white-space:nowrap}
