@@ -2,7 +2,7 @@
   "site": "PickForMe",
   "url": "https://www.getpickforme.com",
   "market": "United Kingdom",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "note": "Editorial shortlist. No live prices by design; check Amazon.co.uk.",
   "categories": [
     {
@@ -456,6 +456,28 @@
           "buy_it_if": "You want strong suction and a floor-head light for a lot less than a Dyson, you're replacing a tired old V6 or V8, and you'll forgive some bulk and a short real-world runtime.",
           "skip_it_if": "You want the lightest, best-built stick or long single-charge runtime. This is heavier, the bin can be fiddly to re-seat, and real runtime is nearer 30 minutes than the headline.",
           "url": "https://www.getpickforme.com/product/ultenic-u12-vesla/"
+        },
+        {
+          "id": "proscenic-p20",
+          "name": "Proscenic P20 Cordless",
+          "brand": "Proscenic",
+          "type": "Cordless stick",
+          "key_spec": "Up to ~70 min · 70kPa · green LED dust detection · anti-tangle brush",
+          "price_band": "budget",
+          "buy_it_if": "You want a flagship trick - the green LED that lights up hidden dust - without flagship money, on hard floors and short-pile carpet in a flat or small house.",
+          "skip_it_if": "You have deep-pile carpet and heavy-shedding pets. A few owners found the bin small and the suction merely average on thick carpet.",
+          "url": "https://www.getpickforme.com/product/proscenic-p20/"
+        },
+        {
+          "id": "tower-vl50-evo",
+          "name": "Tower VL50 EVO Flexi Pet Pro",
+          "brand": "Tower",
+          "type": "Cordless 3-in-1 stick",
+          "key_spec": "3-in-1 convertible · turbo pet brush · 22.2V battery",
+          "price_band": "budget",
+          "buy_it_if": "You want a cheap, light British-brand cordless that doubles as a handheld for stairs, sofas and the car, with a pet tool included.",
+          "skip_it_if": "You need a long single-charge run for a big house. The budget battery is short, and owners note it takes a while to recharge.",
+          "url": "https://www.getpickforme.com/product/tower-vl50-evo/"
         }
       ]
     },
