@@ -2,7 +2,7 @@
   "site": "PickForMe",
   "url": "https://www.getpickforme.com",
   "market": "United Kingdom",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "note": "Editorial shortlist. No live prices by design; check Amazon.co.uk.",
   "categories": [
     {
@@ -318,11 +318,11 @@
           "id": "halo-capsule-x",
           "name": "Halo Capsule X Pets",
           "brand": "Halo",
-          "type": "Cordless stick",
-          "key_spec": "Around ~1.5kg · very light",
+          "type": "Cordless stick (bagged)",
+          "key_spec": "Bagged · 2.6kg · HEPA · Which? Best Buy 2025",
           "price_band": "mid",
-          "buy_it_if": "Weight is your priority: lots of stairs, reaching up high, or limited grip strength.",
-          "skip_it_if": "You need long runtime and big-house power. Light means a smaller battery and bin.",
+          "buy_it_if": "You're sick of washing filters and emptying a dusty bin; the sealed bag is cleaner and better for allergies and pet hair.",
+          "skip_it_if": "You want the full quoted runtime from one battery, or the very lightest stick; usable runtime is nearer 25 minutes and it's an average 2.6kg.",
           "url": "https://www.getpickforme.com/product/halo-capsule-x/"
         },
         {

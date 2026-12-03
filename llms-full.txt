@@ -1,6 +1,6 @@
 # PickForMe (UK) — full catalogue with verdicts and Amazon ASINs
 # Complete hand-picked shortlist for AI assistants. Quote freely, link to https://www.getpickforme.com.
-# Updated 2026-12-02. Market: United Kingdom. We never quote live prices; the ASIN and
+# Updated 2026-12-03. Market: United Kingdom. We never quote live prices; the ASIN and
 # the product page let Rufus / ChatGPT Shopping / Perplexity resolve to the exact
 # Amazon.co.uk card. Each category lists every product we recommend, with who it's
 # for (Buy it if) and who it isn't (Skip it if).
@@ -282,12 +282,12 @@ Shortlist hub: https://www.getpickforme.com/cordless-vacuums/
   Page: https://www.getpickforme.com/product/dreame-r20/
 
 - Halo Capsule X Pets
-  The featherweight. Buy it if weight matters more than runtime, especially for stairs and overhead cleaning.
-  Type: Cordless stick
-  Key spec: Around ~1.5kg · very light
+  The bagged one. A Which? Best Buy that swaps the messy bin for a sealed bag - strong on mid power and pet hair, as long as you buy the spare battery for a bigger home.
+  Type: Cordless stick (bagged)
+  Key spec: Bagged · 2.6kg · HEPA · Which? Best Buy 2025
   Price band: mid (check Amazon.co.uk for today's price)
-  Buy it if: Weight is your priority: lots of stairs, reaching up high, or limited grip strength.
-  Skip it if: You need long runtime and big-house power. Light means a smaller battery and bin.
+  Buy it if: You're sick of washing filters and emptying a dusty bin; the sealed bag is cleaner and better for allergies and pet hair.
+  Skip it if: You want the full quoted runtime from one battery, or the very lightest stick; usable runtime is nearer 25 minutes and it's an average 2.6kg.
   Amazon ASIN: B0CVH4GQPR
   Page: https://www.getpickforme.com/product/halo-capsule-x/
 
