@@ -119,6 +119,21 @@ A: Choose by worktop space. A side-by-side dual (Ninja AF400UK, Tefal Dual) is 3
 Q: Can a dual basket air fryer cook a whole chicken?
 A: Not across both drawers, because each drawer is separate and usually 3.8 to 5L, too small for a 1.5 to 2kg bird. If you want both two zones and the option of one big load, the Ninja FlexDrawer has a removable divider: use it as a single 10.4L chamber for a whole chicken, or clip the divider back in for two zones. Otherwise a single 6L+ basket is the better tool for whole-chicken cooking.
 
+Q: What is the best air fryer for chips in the UK?
+A: For a family, the Ninja Foodi Dual Zone AF400UK, because two drawers let you cook two single layers of chips at once instead of one crowded pile, and it runs at 240°C which is ideal for crisping. For two to three people, the square-basket Instant Vortex 5.7L gives the most single-layer area. For one or two, the Cosori 4.7L Compact is right-sized and hits 230°C. The deciding factor is basket area, not wattage.
+
+Q: What temperature should I cook chips at in an air fryer?
+A: 200°C is the sweet spot for chips. Frozen oven chips need 200°C for 15 to 18 minutes with one shake. For homemade chips, start at 180°C for 10 minutes to cook them through, then finish at 200°C for 8 to 12 minutes to crisp the outside. The only exception is sweet potato chips, which burn above 190°C because of the sugar, so keep those at 190°C.
+
+Q: Why do my air fryer chips go soggy?
+A: Almost always overcrowding. If chips are piled more than one layer deep, the ones underneath steam instead of frying and go soft. Cook in smaller batches so they sit in a single layer, and shake once or twice during cooking. For homemade chips, soggy usually means you skipped the cold-water soak and proper drying, which removes the surface starch that otherwise turns gummy.
+
+Q: Do you need oil for chips in an air fryer?
+A: Not for frozen oven chips, which already have oil in the coating. For homemade chips cut from fresh potato, toss them in 1 to 2 teaspoons of oil so the outside crisps and browns; without any oil they dry out rather than crisp. A spray or a drizzle is enough, you do not need to deep-coat them.
+
+Q: Can you cook a whole bag of frozen chips in an air fryer?
+A: It depends on basket size. A 4L to 5L air fryer handles roughly a 500g portion in one layer, which is one to two people. A full 1kg bag needs a 7L+ single basket or a dual-basket run as two layers, otherwise they pile up and steam. If chips for the whole family is the main job, size up rather than cooking the bag in several rounds.
+
 ### Cordless vacuums
 Q: Which cordless vacuum should I buy?
 A: For most people, the Dyson V8 (Amazon ASIN B0GX6VQ15Y). The value Dyson, and the one most people should actually buy. Lighter and far cheaper than the V15, still more than enough for most homes. Buy it if You want a Dyson that's light and reliable without the flagship price, in a flat or small-to-medium house.
@@ -239,6 +254,21 @@ A: It's borderline. The V8 is a brilliant flat and small-house vacuum, but with 
 
 Q: Should I just get a corded vacuum for a big house instead?
 A: A corded vacuum never runs out of power, so it's still the simplest choice for a very large, heavily carpeted home. But the gap has closed: a swappable-battery cordless with a spare pack gives near-unlimited runtime without trailing a cable up and down stairs, and the convenience means most people actually vacuum more often. If you dislike wrestling a cord between rooms and floors, a long-runtime or dual-battery cordless is now a genuine alternative.
+
+Q: What is the best cordless vacuum for carpet in the UK?
+A: The Dyson V15 Detect is the benchmark: the strongest suction in the range plus a stiff motorised brush, so it pulls grit out of medium and thick pile. The Dyson V12 Detect Slim+ gives nearly the same carpet performance in a lighter body. For pet hair on carpet, the Shark Stratos Pet Pro combines anti-hair-wrap with a double battery for the runtime carpet needs. The Dyson V8 is the value pick for carpet in a smaller home.
+
+Q: Do cordless vacuums work well on carpet?
+A: The good ones do, as well as a corded vacuum. Carpet needs two things: a motorised brush bar to agitate the pile and real suction in boost mode to lift what it loosens. A cordless with both cleans carpet properly. The ones that struggle are models sold with only a soft hard-floor roller, or very cheap vacuums with weak suction and a feeble brush, which skim the surface and leave ground-in dirt.
+
+Q: What suction do I need for carpet?
+A: More than for hard floors, and crucially you need it in the boost or high-power mode, because that is the setting carpet actually requires. Headline eco-mode figures are not the ones that matter on carpet. Pair strong boost suction with a stiff motorised brush: suction alone lifts surface dust, but it is the spinning brush that digs trodden-in grit out of the pile. This is also why carpet drains the battery faster.
+
+Q: Is Dyson or Shark better for carpet?
+A: Both clean carpet well, and the choice comes down to priorities. Dyson, especially the V15 Detect, has the edge on raw suction and deep-pile grit removal. Shark's strength is the Anti Hair Wrap brush and swappable double battery, which matters most for pet hair on carpet and for cleaning a whole carpeted house without recharging. For pure deep-clean power pick Dyson; for pet hair plus runtime pick the Shark.
+
+Q: Why is my cordless vacuum not picking up on carpet?
+A: Usually one of three things. First, the wrong head: a soft fluffy roller is for hard floors and barely agitates carpet, so fit the motorised brush. Second, a brush bar clogged with hair, which stops it spinning into the pile, so clear it. Third, you are in eco mode: carpet needs the boost setting. If it still struggles after all three, the vacuum's suction is simply too weak for deep pile and you need a stronger model.
 
 ### Robot vacuums
 Q: Which robot vacuum should I buy?
