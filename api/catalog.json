@@ -2,7 +2,7 @@
   "site": "PickForMe",
   "url": "https://www.getpickforme.com",
   "market": "United Kingdom",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "note": "Editorial shortlist. No live prices by design; check Amazon.co.uk.",
   "categories": [
     {
@@ -877,6 +877,28 @@
           "buy_it_if": "You’re drying out a cold space - a garage, loft, conservatory, caravan or boat - where a compressor dehumidifier goes slow or freezes up, and you want something light to carry between rooms.",
           "skip_it_if": "You want the lowest running cost in a warm, heated home - there a compressor model uses less electricity for the same water.",
           "url": "https://www.getpickforme.com/product/ecoair-dd2-simple/"
+        },
+        {
+          "id": "devola-12l-low-energy",
+          "name": "Devola 12L Low Energy",
+          "brand": "Devola",
+          "type": "compressor",
+          "key_spec": "12L/day · about 5p/hour to run · laundry mode · WHICH? Great Value",
+          "price_band": "budget",
+          "buy_it_if": "You want to kill condensation and dry the odd load of washing in a flat or a couple of rooms without watching the electricity meter - and you'd rather spend around £120 than £200.",
+          "skip_it_if": "You've got a big or very damp house to dry out. 12L/day and a small tank is one-or-two-room territory, not whole-home kit.",
+          "url": "https://www.getpickforme.com/product/devola-12l-low-energy/"
+        },
+        {
+          "id": "bosch-dry-1000-10l",
+          "name": "Bosch Dry 1000",
+          "brand": "Bosch",
+          "type": "compressor",
+          "key_spec": "10L/day · 17 m² · 34 dB night mode · castors",
+          "price_band": "mid",
+          "buy_it_if": "You want a quiet, tidy unit for a bedroom, single room or small flat, from a brand you can get parts and service for, and you mostly need to beat condensation or dry the odd airer of washing.",
+          "skip_it_if": "You're drying out a whole damp house. 10L/day for 17 m² is single-room sizing - a 16L to 25L unit is the right tool for serious, multi-room damp.",
+          "url": "https://www.getpickforme.com/product/bosch-dry-1000-10l/"
         }
       ]
     }
