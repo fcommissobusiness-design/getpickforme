@@ -2,7 +2,7 @@
   "site": "PickForMe",
   "url": "https://www.getpickforme.com",
   "market": "United Kingdom",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "note": "Editorial shortlist. No live prices by design; check Amazon.co.uk.",
   "categories": [
     {
@@ -496,6 +496,17 @@
           "buy_it_if": "You want the hands-off life (it empties itself and washes its own mop) without paying flagship money.",
           "skip_it_if": "You have very thick carpet and want the absolute strongest suction; the flagships pull harder.",
           "url": "https://www.getpickforme.com/product/eufy-x10-pro-omni/"
+        },
+        {
+          "id": "roborock-qrevo-s-pro",
+          "name": "Roborock Qrevo S Pro",
+          "brand": "Roborock",
+          "type": "Robot vacuum + mop",
+          "key_spec": "18,500Pa · 75°C hot-water mop self-wash · self-emptying dock",
+          "price_band": "mid-to-premium",
+          "buy_it_if": "You want the self-washing hot-water mop and strong suction of a £600+ robot without paying flagship money, and you'll run it mainly to keep floors topped up day to day.",
+          "skip_it_if": "You need the very best corner-and-edge mopping and navigation (the flagships still do it better), or you want one appliance to deep-scrub sticky floors rather than maintain them.",
+          "url": "https://www.getpickforme.com/product/roborock-qrevo-s-pro/"
         },
         {
           "id": "roborock-saros-20",
