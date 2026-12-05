@@ -382,6 +382,21 @@ A: For most UK homes, £379 is plenty. What the £700+ flagships add - heated mo
 Q: Do robot vacuums under £400 mop properly?
 A: They mop for daily maintenance, not deep cleaning. At this price a self-washing mop (like the Qrevo S Pro's or the eufy C28 Omni's) keeps hard floors looking fresh and lifts light, fresh marks well. It won't scrub dried spills or get deep into grout - owners are split on exactly this point. Buy for the vacuuming and the hands-off upkeep, and keep a manual mop for the occasional proper scrub.
 
+Q: What is the best robot vacuum for carpet in the UK?
+A: The Roborock Saros 20 is the strongest all-round choice: top suction, proper carpet detection that ramps power automatically, and a mop that lifts clear of carpet so one run covers the whole floor. The Dreame L10s Ultra Gen 2 gives most of that for less, the Shark PowerDetect is good at finding dirt hidden in the pile, and the eufy L60 is the sensible budget pick because it pairs strong suction with an anti-tangle brush.
+
+Q: Do robot vacuums work well on carpet?
+A: On short and medium pile, yes, provided the robot has real suction, carpet boost and an anti-tangle brush. Those three together lift grit out of the pile rather than skating over it. Where they struggle is thick, long or shagpile carpet: the wheels sink and the brush bogs down, and even flagships can get stranded. For a deep-pile room, set a no-go zone and use an upright or cordless there.
+
+Q: Does suction (Pa) actually matter for carpet?
+A: Yes, and carpet is the one place it genuinely does. On hard floors most robots pick up everything and the Pa figure is largely marketing. On carpet, dirt sits down in the pile, so suction plus an agitating brush is what gets it out. This is the category where paying up for a flagship's suction shows a real difference in what ends up in the bin.
+
+Q: Why does my robot vacuum avoid my dark carpet?
+A: Its cliff sensors use reflected light to detect stair drops, and very dark or black carpet absorbs that light, so the robot reads it as a sudden drop and backs away. It is a known limitation, not a fault. Cleaning the sensors can help slightly, but the practical fixes are to mark the area as safe in the app if the model allows it, or to choose a robot known to cope with dark flooring before you buy.
+
+Q: Will a mopping robot ruin my carpet?
+A: Not if the mop pad lifts. Good models raise the pad automatically when they detect carpet, so they vacuum it dry and mop only hard floors. Weaker models simply avoid carpeted rooms entirely, which means those rooms go unvacuumed. The ones to avoid are those that neither lift nor avoid, because they drag a damp pad across your carpet. If your home is mostly carpet, buy for vacuuming first and treat mopping as a bonus.
+
 ### Dehumidifiers
 Q: Which dehumidifier should I buy?
 A: For most people, the Pro Breeze 20L OmniDry (Amazon ASIN B0CYZYR3NC). The sensible default for most UK homes. A Which? Best Buy, quiet enough for a bedroom, and strong on damp, condensation and drying clothes. Buy it if You want one dependable unit for a normal heated home that handles damp, condensation and the odd load of washing.
@@ -481,3 +496,21 @@ A: Don't size a cold space by litres - change the type. Below about 15°C a comp
 
 Q: Can a dehumidifier be too big for a room?
 A: Practically, no. An oversized dehumidifier reaches the target humidity quickly and then idles on its lowest setting, which uses less electricity and is quieter than a small unit running at full power constantly. The only real downsides of going bigger are the purchase price and the physical footprint. When you're choosing between two sizes, the larger one is almost always the safer buy.
+
+Q: How much does it cost to run a dehumidifier in the UK?
+A: A compressor dehumidifier draws roughly 150 to 300W, which at around 25p per kWh is about 4p to 8p an hour, or roughly 30p to 60p over a typical 6 to 8 hour day. A desiccant draws more, roughly 300 to 650W, so about 8p to 16p an hour. In practice a humidistat cycles the machine off once it reaches the target humidity, so real costs are often around half those figures. For most homes it works out at a few pounds a month.
+
+Q: Is it cheaper to run a dehumidifier or a tumble dryer?
+A: The dehumidifier, by a clear margin, for drying a load of washing indoors. It typically costs well under half what a tumble dryer costs per load, and it is doing a second job at the same time by keeping that moisture off your walls and windows. If your current method is an airer with the heating on and a window open, a dehumidifier is almost certainly cheaper than what you do now.
+
+Q: Can I leave a dehumidifier on all day?
+A: Yes, and with a humidistat it is often the cheapest way to run one. Set a target of 50 to 55% rather than using continuous mode: the machine then runs until it hits that level and cycles off, waking only when humidity creeps back up. That can mean it draws power for about half the time it is switched on. Continuous mode ignores the humidistat and is the biggest single waste of electricity.
+
+Q: Why does a desiccant dehumidifier use more electricity?
+A: Because it uses a heating element to drive moisture out of its rotor, so higher power draw is built into how it works. What you get for it is performance in the cold: below roughly 15°C a compressor slows right down and can ice up. In an unheated garage, loft or cold room a compressor extracts very little, which makes it the more expensive option per litre of water actually removed. A desiccant also returns some of that energy as warmth.
+
+Q: Does a dehumidifier heat the room?
+A: Slightly, yes. Both types turn most of the electricity they use into heat, so a closed room warms by a degree or two while the machine runs. The effect is more noticeable with a desiccant, which is one reason they suit cold spaces. It is not a substitute for heating, but drier air also feels warmer at the same temperature, so many people find they are comfortable turning the thermostat down a notch.
+
+Q: What is the cheapest dehumidifier to run?
+A: For a normal heated room, a right-sized compressor model with a good humidistat: the Devola 12L Low Energy is built for exactly this, and the MeacoDry Arete One 12L is strong because its control idles rather than running flat out. For a single small damp room the Bosch Dry 1000 at 10L costs less to run than an oversized machine. Counter-intuitively, do not buy too small: an undersized unit runs at full power for hours instead of reaching target and cycling off.
