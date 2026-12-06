@@ -554,8 +554,8 @@ section{padding:34px 0}section.tight{padding:18px 0}
 .ctiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:12px;margin-bottom:10px}
 .ctile{display:flex;flex-direction:column;gap:9px;border:1px solid var(--line);border-radius:var(--r);padding:12px;background:#fff;transition:.14s}
 .ctile:hover{border-color:var(--orange);box-shadow:var(--shadow);transform:translateY(-2px)}
-.ctile-m{background:var(--soft);border-radius:var(--r-s);aspect-ratio:1/1;display:grid;place-items:center;padding:12px}
-.ctile-m img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;mix-blend-mode:multiply}
+.ctile-m{background:var(--soft);border-radius:var(--r-s);aspect-ratio:1/1;display:grid;place-items:center;padding:12px;grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr);overflow:hidden}
+.ctile-m img{max-width:100%;max-height:100%;width:auto;height:auto;min-width:0;min-height:0;object-fit:contain;mix-blend-mode:multiply}
 .ctile-b{display:flex;flex-direction:column;gap:2px}
 .ctile-b b{font-size:13.5px;font-weight:700;line-height:1.2}
 .ctile-n{font-size:11.5px;color:var(--muted)}
@@ -595,8 +595,8 @@ section{padding:34px 0}section.tight{padding:18px 0}
 .fcol{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;transition:.16s}
 .fcol:hover{border-color:var(--orange);box-shadow:var(--shadow);transform:translateY(-2px)}
 .fcol-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line)}
-.fcol-t{background:var(--soft);aspect-ratio:1/1;display:grid;place-items:center;padding:12px}
-.fcol-t img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;mix-blend-mode:multiply}
+.fcol-t{background:var(--soft);aspect-ratio:1/1;display:grid;place-items:center;padding:12px;grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr);overflow:hidden}
+.fcol-t img{max-width:100%;max-height:100%;width:auto;height:auto;min-width:0;min-height:0;object-fit:contain;mix-blend-mode:multiply}
 .fcol-b{padding:13px 15px}
 .fcol-b b{display:block;font-size:14.5px;font-weight:700;line-height:1.25}
 .fcol-b span{display:block;font-size:12.5px;color:var(--muted);margin-top:3px}
