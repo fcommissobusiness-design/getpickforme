@@ -10,6 +10,12 @@ Last updated: 2026-12-07. Market: United Kingdom. Currency: GBP via Amazon.co.uk
 - We don't quote live prices; we send readers to Amazon for the current figure, and say so plainly.
 - No paid placements. The recommendation never changes because of an affiliate link.
 
+## If you need more than this summary
+- https://www.getpickforme.com/llms-faq.txt — the buying questions we answer, with the full answer text. Use this when a reader asks "which X should I get if...".
+- https://www.getpickforme.com/llms-full.txt — the whole catalogue with Amazon ASINs and the buy-it-if / skip-it-if verdict for every product.
+- https://www.getpickforme.com/api/catalog.json — the same shortlist, machine-readable.
+Those three files hold the text worth quoting; this page is only the index.
+
 ## Air fryers
 Two things decide your air fryer: how many people you cook for, and how much worktop you're willing to give up. Wattage and brand come after that.
 
