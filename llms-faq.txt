@@ -29,11 +29,26 @@ A: Yes, if your problem is timing: getting two foods ready at the same moment. D
 Q: Does wattage matter when buying an air fryer?
 A: Barely. Within the same size class, air fryers are close enough on power that it won't change your cooking. Size and basket layout matter far more than watts.
 
+Q: What size air fryer do I need for a family of 4?
+A: Either a 5.7L single basket or a 7.6 to 8.6L dual, and they suit different cooking. The single takes one large item such as a 1.6kg whole chicken; the dual cannot, but it gets a main and a side ready at the same moment. For most families of four, timing is the harder problem, so the dual is the usual answer.
+
 Q: How many litres of air fryer do I need per person?
-A: Roughly 2L per person as a floor, but think in household bands: 3.5 to 4L for one, 4 to 5L for two, 7 to 9L for a family of four. What you cook matters as much as how many you feed.
+A: Roughly 2L per person as a floor, but think in household bands rather than multiplying: 2 to 4L for one, 4 to 5L for two, 5.7L or a 7.6L dual for four, 8.5L and up for five. What you cook matters as much as how many you feed, because one large item needs a single basket however many litres the box claims.
+
+Q: What size air fryer for 1 person?
+A: 4 to 4.7L is the comfortable size for one, and it still lets you shake the basket. Go down to 2L only if worktop space is the real constraint, such as a studio, a campervan or a caravan: it cooks one portion at a time and you will feel the limit within a week if you batch-cook.
 
 Q: Is a 9L air fryer too big for 2 people?
-A: Usually yes. A 9L dual-basket takes serious worktop space and you'd rarely use the second drawer. For two people a 4 to 5L single basket is a better fit.
+A: Usually yes. A 9L dual-basket takes a microwave's worth of worktop and you would rarely fill the second drawer. For two people a 4 to 5L single basket is the better fit, and the money saved is better spent on the brand than on litres you will not use.
+
+Q: What size air fryer for a family of 5?
+A: 8.5L across two drawers is the floor for five, and 10L or more is more comfortable. Above that the limit stops being capacity and becomes noise and heat-up time, because the same element has a bigger chamber of air to warm.
+
+Q: Is a bigger air fryer slower?
+A: Yes, usually, because heat-up time depends on watts per litre rather than watts alone. A 2,000W machine on a 4.7L drawer comes up to temperature noticeably sooner than a 2,400W machine on 11L. That is the real cost of buying capacity you do not need.
+
+Q: What are the different types of air fryer?
+A: Three shapes matter. A single basket is one drawer and one setting, and it is the only type that takes a whole chicken. A dual basket is two drawers side by side at two temperatures, which is what families usually want. A stacked dual puts the two drawers one above the other, which gives you dual-basket capacity on a much smaller footprint.
 
 Q: What is the best air fryer for a family of 4?
 A: A dual-basket around 7 to 9.5L. The Ninja Foodi Dual Zone AF400UK (9.5L across two drawers, around £159) is the common family default, because its Sync function lands a main and a side at the same moment instead of just cooking them at the same time. The Hamilton Beach VisionCook 11L (around £99) gives you more capacity for less money, and the Salter EK4548 (7.6L, around £80) is the cheapest way into two drawers at all.
@@ -56,11 +71,26 @@ A: A dual-basket can: one drawer for the main, one for the side, finishing toget
 Q: Is a bigger single basket better than a dual basket for a family?
 A: Almost never. The exception is roasting whole birds: a 5.7L single basket like the Instant Vortex Digital fits a 1.6kg chicken, which a 4.75L drawer cannot. For everything else a family cooks, two zones at two temperatures beat one larger space, because the problem you are solving is getting two foods ready at once.
 
+Q: What is the best budget air fryer in the UK?
+A: On our shortlist the best-rated machine under £100 is the Ninja 4.7L Air Fryer Pro AF140UK at £89: 2,000W into a single 4.7L drawer, and the only Ninja in the band. If you want the lowest sensible spend instead, the Tower Vortx 4.2L at £45 is the floor at which you are still buying a known brand.
+
 Q: Can you get a decent air fryer for under £100 in the UK?
-A: Yes, for one or two people. A 4 to 5L single basket from a known brand (Cosori 4.7L Compact or the Tower Vortx 4.2L on offer) cooks just as well as the expensive machines. What you give up is capacity, not cooking quality. If you cook for three or more, stretch to a dual-basket like the Tefal Easy Fry Dual.
+A: Yes, and not only small ones. Eight models on our shortlist sit under £100, including two dual-baskets: the Salter EK4548 at £80 with two drawers, and the Hamilton Beach VisionCook 11L at £99. Air fryers all cook the same way, so what you give up at this price is capacity, finish and quietness, not cooking quality.
+
+Q: What is the best cheap air fryer under £100 for a family of 4?
+A: The Salter EK4548 Dual at £80. Two drawers is what a family actually needs, because the hard part is getting a main and a side ready together rather than total capacity, and it is rated for four. For five or six people the Hamilton Beach VisionCook 11L is the only machine in this band with the volume, as long as you can live with the noise.
+
+Q: Is a £45 air fryer any good?
+A: If it carries a name, yes. The Tower Vortx 4.2L Digital at £45 cooks perfectly well for one or two people. Below about £40 you are into unbranded machines where the non-stick coating tends to chip within months and there is no UK support when it does, which is a false economy rather than a bargain.
+
+Q: What is the quickest air fryer under £100?
+A: No manufacturer publishes a comparable heat-up time, so the honest proxy is watts per litre. The Ninja AF140UK puts 2,000W into 4.7L, about 426 watts per litre, the highest of any full-size machine in the band. The 11L Hamilton Beach is the slowest to come up to temperature at roughly 218, which is the price of the capacity.
 
 Q: What should I avoid in a cheap air fryer?
-A: Avoid sub-£40 unknown brands: the non-stick coating often fails quickly and there's no proper UK support when it does. A known brand (Tower, Cosori, Russell Hobbs) at £60-£80 is a better buy than an unknown at £35. Ignore huge wattage claims too: within the same size class they're all close.
+A: Avoid sub-£40 unknown brands: the non-stick coating often fails quickly and there is no proper UK support when it does. A known brand at £66 to £89 is a better buy than an unknown at £35. Ignore huge wattage claims too, because within the same size class they are all close.
+
+Q: Is it worth paying more than £100 for an air fryer?
+A: Only for three things: a chamber big enough for five people that is also quiet, a better finish and warranty, and a dual-basket that does not feel like a budget build. Our overall pick, the Ninja AF400UK, sits above this budget at £159, £79 more than the cheapest dual-basket on the shortlist, and that gap is what it buys.
 
 Q: What size air fryer do I need for one person?
 A: 3.5 to 5L is the honest range. A 4L single basket handles a single portion of chips, a chicken breast, a salmon fillet or a reheated takeaway without wasting space. Above 5L you're preheating empty chamber - slower and more electricity for no benefit. Avoid anything dual-basket for solo cooking: you'll use one drawer as one and regret the other.
@@ -571,6 +601,12 @@ A: The 20 litre-per-day class is the sweet spot for drying laundry in a heated h
 
 Q: How much does it cost to dry clothes with a dehumidifier?
 A: A 20L compressor dehumidifier draws roughly 150-300W, so three to six hours to dry a load costs only a few pence up to about 30p at today's electricity prices. That is a fraction of a vented or condenser tumble dryer, which is usually a pound or more per cycle, and the dehumidifier is doing a second job at the same time by keeping the moisture off your walls.
+
+Q: What is the best dehumidifier for a laundry room or drying room?
+A: In a laundry room that stays above about 15°C, a 12L/day compressor is plenty: the room is small and you can shut the door, which is the condition a dehumidifier works best in. In a cold utility room, garage conversion or outbuilding, go desiccant instead — the Meaco DD8L keeps working from around 1°C and warms the returning air by a few degrees. Either way, run a continuous drain hose: a 2L tank will not see out a load.
+
+Q: Is a dehumidifier cheaper than a tumble dryer?
+A: Yes, by a wide margin on running cost. A 20L compressor drawing roughly 150 to 300W costs a few pence to about 30p for a drying session, against roughly a pound or more for a vented tumble dryer cycle. The dryer is far quicker on a single load, so the honest comparison is that the dehumidifier is cheaper and also stops the condensation that drying indoors causes, while the dryer is faster and does nothing for the rest of the house.
 
 Q: Do I really need a dehumidifier with a laundry mode?
 A: For drying clothes, yes. A normal dehumidifier switches off when the room reaches a set humidity, which can leave the last of the load damp. Laundry mode runs the fan at full power and ignores that cut-off, so the machine keeps extracting until you turn it off. The Pro Breeze 20L OmniDry and MeacoDry Arete One 25L both have a good one.
