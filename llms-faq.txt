@@ -609,13 +609,25 @@ Q: How long before a dehumidifier makes a difference?
 A: Window condensation usually stops within a day or two. Expect the tank to fill fast for the first two or three days while the machine dries out the fabric of the room, then a sharp drop in how much water it collects. That drop is the sign it has worked, not that it has broken. From then on it should cycle on and off to hold the humidity you set.
 
 Q: What is the best dehumidifier for a bedroom in the UK?
-A: The Dreo 20L Smart is the best all-rounder: at a quoted 38dB it's the quietest of the 20L class, with a night mode, app scheduling and enough capacity for the whole upstairs. For a single bedroom or small flat the Pro Breeze 12L is right-sized and cheaper. For a cold loft bedroom where a compressor would stall, the Meaco DD8L desiccant is the right choice.
+A: The MeacoDry Arete One 12L (around £180): 35dB in night mode, 12L/day, an H13 HEPA filter and a five-year warranty, which is the right size and the right noise level for one or two rooms. The Bosch Dry 1000 (around £159) is quieter still at 34dB and sits on castors. If it has to cover the whole upstairs, the Dreo 20L Smart at 38dB.
 
 Q: How quiet does a bedroom dehumidifier need to be?
-A: Under 45dB on its lowest setting is the threshold most people can sleep through. The high 30s to low 40s is ideal. Look for a quoted noise figure (not just 'quiet' in the marketing) and a night or sleep mode that dims the display, because a bright LED in the dark is as disruptive as the hum. The Dreo 20L at 38dB is the current benchmark.
+A: Look for a quoted figure in the mid-30s on the lowest setting. For reference a quiet bedroom at night is about 30dB and a fridge hum about 40dB, and every 10dB roughly doubles perceived loudness, so the gap between 35 and 45 matters more than it looks. Anything quoting above 45dB will keep a light sleeper awake. Check the display dims too: a bright LED a metre from your pillow is its own problem.
+
+Q: What is the quietest dehumidifier for a bedroom?
+A: Two quote 34dB: the Bosch Dry 1000, a compressor for a heated room, and the EcoAir DD1 Classic, a desiccant for a cold one. Then the MeacoDry Arete One 12L at 35dB. Both are 10 to 12L/day machines, which is the right capacity for a bedroom anyway. The 20L and 25L units are louder because they are built for whole-house damp, so the quiet choice and the right-sized choice point the same way here.
 
 Q: Is a dehumidifier safe to leave on all night in the bedroom?
-A: Yes. Modern dehumidifiers have overheat protection and shut off automatically when the tank is full, and running one at a target of 50 percent humidity actually cycles it on and off rather than running flat out. The only thing to get right is position: a metre or two from the bed, not pointing at you, and with air clearance around the top vent.
+A: Yes. They are designed to run unattended, switch off when the tank is full, and cycle on and off to hold the humidity you set rather than running flat out. Set the target to 50 percent and the lowest fan speed. If you would rather never empty a tank, run the continuous drainage hose to a nearby sink and leave it permanently.
+
+Q: Will a bedroom dehumidifier stop condensation on the windows?
+A: Yes, usually within a day or two. The water is not coming from the window: the glass is simply the coldest surface in the room, so the moisture in the air shows there first. Lower the moisture and the dew point falls below the temperature of the glass, and there is nothing to condense. Wiping the glass every morning treats the symptom and changes nothing.
+
+Q: What size dehumidifier do I need for a bedroom?
+A: 10 to 12L/day for a single bedroom, which is also the quietest class. Go to 20L/day only if one machine has to cover a landing and several rooms with the doors open. Buying a 25 or 30L unit for one bedroom gets you a louder machine you will switch off at night, which is worse than a smaller one you leave running.
+
+Q: Does a bedroom dehumidifier help with allergies or dust mites?
+A: Indirectly, and it depends on the model. Dust mites need humidity above about 50 percent, so holding the room at 45 to 50 reduces them over time. For airborne allergens you want a unit with a real filter: the MeacoDry Arete One 12L and 25L carry an H13 HEPA filter, so they dry and filter the same air. A dehumidifier without a HEPA stage does nothing for pollen or pet dander.
 
 Q: What is the best dehumidifier for a cold garage in the UK?
 A: A desiccant dehumidifier, not a compressor. The EcoAir DD1 (7.5L/day, works down to near-freezing, 34dB) is the honest default for a single garage or cold room, and the Meaco DD8L (8L/day desiccant) is the pick if the space also doubles as where you dry laundry in winter. Both keep working in the cold where a compressor stalls, and both gently warm the space while they dry it.
