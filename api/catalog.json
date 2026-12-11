@@ -71,9 +71,9 @@
           "brand": "Philips",
           "type": "Single-basket",
           "key_spec": "6.2L",
-          "price_band": "premium",
+          "price_band": "mid",
           "buy_it_if": "You want one that still feels solid in five years, cooking for one or two, and you'll pay for it.",
-          "skip_it_if": "You're on a budget or feeding a family. You're paying for the badge and the build, not the size.",
+          "skip_it_if": "You're feeding a family. You're paying for the build rather than the size, and 6.2L in one drawer is a two-person machine.",
           "url": "https://www.getpickforme.com/product/philips-airfryer-3000/"
         },
         {
@@ -399,7 +399,7 @@
           "key_spec": "Up to 120 min runtime (2 batteries + dual charger dock), Anti-Hair Wrap Plus, Clean Sense IQ, Anti-Odour",
           "price_band": "mid-to-premium",
           "buy_it_if": "You have a bigger home (3+ bed), pets or long hair, and you want to clean top to bottom without pausing for a recharge. Clean Sense IQ auto-boosts suction when it detects more dust.",
-          "skip_it_if": "You live in a flat where one battery is plenty — the single-battery Stratos does the same clean for about £70 less.",
+          "skip_it_if": "You live in a flat where one battery is plenty — the single-battery Stratos does the same clean for about £29 less.",
           "url": "https://www.getpickforme.com/product/shark-stratos-pet-pro-iz420ukt/"
         },
         {
@@ -409,7 +409,7 @@
           "type": "Cordless stick",
           "key_spec": "200W · removable battery · motorised pet tool",
           "price_band": "budget",
-          "buy_it_if": "You want a cordless that costs less than a Dyson battery. A flat, a first home, a second vacuum for upstairs. It stands up on its own, the battery comes out to charge, and the pet tool is in the box.",
+          "buy_it_if": "You want a cordless from a name you know without Dyson money. A flat, a first home, a second vacuum for upstairs. It stands up on its own, the battery comes out to charge, and the pet tool is in the box.",
           "skip_it_if": "You have a long-haired dog and a houseful of carpet. The anti-hair-wrap isn't up to it, and the real runtime on boost is nowhere near the 50 minutes on the label.",
           "url": "https://www.getpickforme.com/product/hoover-hf1-max-pet/"
         },
