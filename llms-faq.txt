@@ -401,10 +401,10 @@ A: Usually one of three things. First, the wrong head: a soft fluffy roller is f
 
 ### Robot vacuums
 Q: Which robot vacuum should I buy?
-A: For most people, the eufy X10 Pro Omni (Amazon ASIN B0CPDVV72T). The value all-in-one, and the default pick for most homes. Empties itself and washes its own mop for around half the flagship price. Buy it if You want the hands-off life (it empties itself and washes its own mop) without paying flagship money.
+A: For most people, the eufy X10 Pro Omni (Amazon ASIN B0DJR4YZ14). The value all-in-one, and the default pick for most homes. Empties itself and washes its own mop for around half the flagship price. Buy it if You want the hands-off life (it empties itself and washes its own mop) without paying flagship money.
 
 Q: I need a robot vacuum and you want the hands-off life (it empties itself and washes its own mop) without paying flagship money. Which one?
-A: The eufy X10 Pro Omni (Amazon ASIN B0CPDVV72T). The value all-in-one, and the default pick for most homes. Empties itself and washes its own mop for around half the flagship price.
+A: The eufy X10 Pro Omni (Amazon ASIN B0DJR4YZ14). The value all-in-one, and the default pick for most homes. Empties itself and washes its own mop for around half the flagship price.
 
 Q: I need a robot vacuum and you want the best clean money can buy: strong suction for carpet, a mop that washes itself, and a base that empties for weeks. Which one?
 A: The Roborock Saros 20 (Amazon ASIN B0GWCRFWRJ). The flagship. Huge suction, a self-washing mop and a hands-off base. Buy it if the price doesn't scare you.
@@ -600,7 +600,7 @@ Q: I need a dehumidifier and you want it running in a bedroom or a hallway overn
 A: The Bosch Dry 4000 (Amazon ASIN B0DLNPC8QD). The quiet one you can leave on at night. Three one-click modes instead of a menu, and the laundry cycle dries a full airer load in about eight hours.
 
 Q: What is the best dehumidifier in the UK?
-A: It depends on the room. For most heated homes the Pro Breeze 20L OmniDry is the sensible default: a Which? Best Buy, quiet enough for a bedroom, strong on damp and laundry. For a cold or unheated space a desiccant like the EcoAir DD1 Classic or Meaco DD8L is the better choice, and for a big or very damp house the Pro Breeze 30L pulls the most.
+A: It depends on the room. For most heated homes the Pro Breeze 20L OmniDry is the sensible default: a Which? Best Buy, quiet enough for a bedroom, strong on damp and laundry. For a cold or unheated space a desiccant like the EcoAir DD1 Classic or Meaco DD8L Pro is the better choice, and for a big or very damp house the Pro Breeze 30L pulls the most.
 
 Q: Is a compressor or desiccant dehumidifier better?
 A: Neither is better overall; it depends on the room. A compressor pulls more water and uses less electricity in a warm, heated home, so it's the default there. A desiccant is lighter, quieter and keeps working in a cold or unheated space (garage, conservatory, caravan) where a compressor struggles. Match the type to whether your problem room is warm or cold.
@@ -609,7 +609,7 @@ Q: What size dehumidifier do I need?
 A: Roughly: one room or a small flat needs about 12 litres a day, a typical 2 to 3 bed home about 20, and a big or very damp house 25 to 30. The litres-per-day figure is measured in warm, damp lab conditions, so real-world extraction is lower; size up a little if your home is cold or badly affected.
 
 Q: What is the best dehumidifier for drying clothes in the UK?
-A: For a normal heated room, the Pro Breeze 20L OmniDry: a Which? Best Buy with a dedicated Laundry mode and a quiet night setting you can leave running. If you dry washing in a cold or unheated room (a utility room, garage or conservatory), the Meaco DD8L desiccant keeps drying fast where a compressor would stall. For several loads a day or a whole house, step up to the MeacoDry Arete One 25L, which also purifies the air.
+A: For a normal heated room, the Pro Breeze 20L OmniDry: a Which? Best Buy with a dedicated Laundry mode and a quiet night setting you can leave running. If you dry washing in a cold or unheated room (a utility room, garage or conservatory), the Meaco DD8L Pro desiccant keeps drying fast where a compressor would stall. For several loads a day or a whole house, step up to the MeacoDry Arete One 25L, which also purifies the air.
 
 Q: Does a dehumidifier dry clothes faster than a radiator or airer?
 A: Yes, and far more cheaply. In a closed room with an airer, a dehumidifier pulls the moisture straight out of the air, so a load is usually touch-dry in three to six hours instead of sitting damp all day. It also stops that one-to-two litres of water settling on cold walls and windows as condensation and mould, which drying on a radiator or by an open window does not.
@@ -624,7 +624,7 @@ Q: How much does it cost to dry clothes with a dehumidifier?
 A: A 20L compressor dehumidifier draws roughly 150-300W, so three to six hours to dry a load costs only a few pence up to about 30p at today's electricity prices. That is a fraction of a vented or condenser tumble dryer, which is usually a pound or more per cycle, and the dehumidifier is doing a second job at the same time by keeping the moisture off your walls.
 
 Q: What is the best dehumidifier for a laundry room or drying room?
-A: In a laundry room that stays above about 15°C, a 12L/day compressor is plenty: the room is small and you can shut the door, which is the condition a dehumidifier works best in. In a cold utility room, garage conversion or outbuilding, go desiccant instead — the Meaco DD8L keeps working from around 1°C and warms the returning air by a few degrees. Either way, run a continuous drain hose: a 2L tank will not see out a load.
+A: In a laundry room that stays above about 15°C, a 12L/day compressor is plenty: the room is small and you can shut the door, which is the condition a dehumidifier works best in. In a cold utility room, garage conversion or outbuilding, go desiccant instead — the Meaco DD8L Pro keeps working from around 1°C and warms the returning air by a few degrees. Either way, run a continuous drain hose: a 2L tank will not see out a load.
 
 Q: Is a dehumidifier cheaper than a tumble dryer?
 A: Yes, by a wide margin on running cost. A 20L compressor drawing roughly 150 to 300W costs a few pence to about 30p for a drying session, against roughly a pound or more for a vented tumble dryer cycle. The dryer is far quicker on a single load, so the honest comparison is that the dehumidifier is cheaper and also stops the condensation that drying indoors causes, while the dryer is faster and does nothing for the rest of the house.
@@ -633,13 +633,13 @@ Q: Do I really need a dehumidifier with a laundry mode?
 A: For drying clothes, yes. A normal dehumidifier switches off when the room reaches a set humidity, which can leave the last of the load damp. Laundry mode runs the fan at full power and ignores that cut-off, so the machine keeps extracting until you turn it off. The Pro Breeze 20L OmniDry and MeacoDry Arete One 25L both have a good one.
 
 Q: What is the best dehumidifier for a caravan or boat?
-A: For a van or boat kept in storage, a small Peltier unit like the Pro Breeze 1000ml Mini is enough to keep the air from going musty, as long as you can reach an occasional power point. If you actually live aboard in the cold, a desiccant like the Meaco DD8L is the right choice: it clears condensation fast in an unheated cabin and warms the air slightly, where a compressor would barely work.
+A: For a van or boat kept in storage, a small Peltier unit like the Pro Breeze 1000ml Mini is enough to keep the air from going musty, as long as you can reach an occasional power point. If you actually live aboard in the cold, a desiccant like the Meaco DD8L Pro is the right choice: it clears condensation fast in an unheated cabin and warms the air slightly, where a compressor would barely work.
 
 Q: What dehumidifier should I leave in a caravan over winter?
 A: A low-draw Peltier mini such as the Pro Breeze 1000ml Mini, left running on a low setting or a timer if you have any power to the van. You're maintaining dryness in a closed space, not extracting litres, so a small quiet unit is plenty. Leave interior doors, drawers and lockers open so the dry air reaches everywhere, and empty the tank whenever you visit.
 
 Q: Will a dehumidifier work in a cold caravan or boat?
-A: A desiccant one will; a compressor one often won't. Caravans and boats sit below 10&deg;C for much of the year, and a compressor dehumidifier loses efficiency below about 15&deg;C and may stall below 5&deg;C. A desiccant unit like the Meaco DD8L or EcoAir DD1 keeps working down to around 1&deg;C and gently warms the air, which is exactly what a cold cabin needs.
+A: A desiccant one will; a compressor one often won't. Caravans and boats sit below 10&deg;C for much of the year, and a compressor dehumidifier loses efficiency below about 15&deg;C and may stall below 5&deg;C. A desiccant unit like the Meaco DD8L Pro or EcoAir DD1 keeps working down to around 1&deg;C and gently warms the air, which is exactly what a cold cabin needs.
 
 Q: What size dehumidifier do I need for a caravan or motorhome?
 A: Small. A caravan or boat cabin is a fraction of a room, so a 1L Peltier mini covers a van in storage, and an 8L-class desiccant is ample for living aboard and drying the odd load of wet gear. A big 20L+ home unit is overkill and wastes power; only a large motorhome kept warm would justify stepping up.
@@ -687,7 +687,7 @@ Q: Does a bedroom dehumidifier help with allergies or dust mites?
 A: Indirectly, and it depends on the model. Dust mites need humidity above about 50 percent, so holding the room at 45 to 50 reduces them over time. For airborne allergens you want a unit with a real filter: the MeacoDry Arete One 12L and 25L carry an H13 HEPA filter, so they dry and filter the same air. A dehumidifier without a HEPA stage does nothing for pollen or pet dander.
 
 Q: What is the best dehumidifier for a cold garage in the UK?
-A: A desiccant dehumidifier, not a compressor. The EcoAir DD1 (7.5L/day, works down to near-freezing, 34dB) is the honest default for a single garage or cold room, and the Meaco DD8L (8L/day desiccant) is the pick if the space also doubles as where you dry laundry in winter. Both keep working in the cold where a compressor stalls, and both gently warm the space while they dry it.
+A: A desiccant dehumidifier, not a compressor. The EcoAir DD1 (7.5L/day, works down to near-freezing, 34dB) is the honest default for a single garage or cold room, and the Meaco DD8L Pro (8L/day desiccant) is the pick if the space also doubles as where you dry laundry in winter. Both keep working in the cold where a compressor stalls, and both gently warm the space while they dry it.
 
 Q: Why doesn't my dehumidifier work in the garage?
 A: Almost certainly because it's a compressor unit and the garage is cold. Compressor dehumidifiers work like a fridge and lose most of their extraction below about 15°C, and below roughly 5°C the coil frosts over so the machine spends its time defrosting instead of dehumidifying. The litres-per-day figure on the box is measured in warm, humid lab conditions - in a cold garage you'll see a fraction of it. A desiccant dehumidifier solves this because it doesn't rely on a cold coil.
@@ -702,7 +702,7 @@ Q: Can you leave a desiccant dehumidifier running in an unheated space in winter
 A: Yes - that's exactly what they're built for. Desiccant dehumidifiers work from near-freezing upward and have overheat and tip-over protection, so they're safe to leave running in a cold garage, caravan or conservatory. Run a drainage hose so it never fills the tank, set a humidistat target of 55-60%, and it cycles on only when it needs to rather than running flat out while you're not there.
 
 Q: What size dehumidifier do I need for a garage?
-A: For a single garage, a 7.5 to 8L/day desiccant (the EcoAir DD1 or Meaco DD8L) is right - don't chase a bigger number. Desiccant capacity is rated honestly at low temperatures, so an 8L desiccant out-performs a 20L compressor in the cold. For a double garage or a very damp, larger cold space, run the desiccant on its higher setting with continuous drainage rather than stepping up to a compressor that won't cope with the temperature.
+A: For a single garage, a 7.5 to 8L/day desiccant (the EcoAir DD1 or Meaco DD8L Pro) is right - don't chase a bigger number. Desiccant capacity is rated honestly at low temperatures, so an 8L desiccant out-performs a 20L compressor in the cold. For a double garage or a very damp, larger cold space, run the desiccant on its higher setting with continuous drainage rather than stepping up to a compressor that won't cope with the temperature.
 
 Q: What is the quietest dehumidifier for a bedroom UK?
 A: The MeacoDry Arete One 12L is the standout for a bedroom: a 35dB night mode that owners say they can genuinely sleep through, plus an H13 HEPA filter and a 5-year warranty. If your room runs cold, the EcoAir DD1 desiccant is even smoother at 34dB because it has no compressor to thump on and off. Both are quiet enough to leave running overnight without it waking you.

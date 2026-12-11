@@ -441,7 +441,7 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Price band: mid-to-premium (check Amazon.co.uk for today's price)
   Buy it if: You want the hands-off life (it empties itself and washes its own mop) without paying flagship money.
   Skip it if: You have very thick carpet and want the absolute strongest suction; the flagships pull harder.
-  Amazon ASIN: B0CPDVV72T
+  Amazon ASIN: B0DJR4YZ14
   Page: https://www.getpickforme.com/product/eufy-x10-pro-omni/
 
 - Roborock Qrevo S Pro
@@ -677,14 +677,14 @@ Shortlist hub: https://www.getpickforme.com/dehumidifiers/
   Amazon ASIN: B008BZVCVM
   Page: https://www.getpickforme.com/product/ecoair-dd1/
 
-- Meaco DD8L
+- Meaco DD8L Pro
   The critics' favourite desiccant. Made for unheated rooms and brilliant at drying laundry fast where a compressor would struggle.
   Type: Desiccant dehumidifier
-  Key spec: 8L/day · unheated rooms · fast on laundry
+  Key spec: 8L/day · unheated rooms · fast on laundry · Wi-Fi app, three power settings
   Price band: mid-to-premium (check Amazon.co.uk for today's price)
   Buy it if: You want to dry washing fast in an unheated room, or tackle damp somewhere cold, from a brand critics rate.
   Skip it if: Your home is warm and you want maximum water pulled per hour; a compressor does that for less.
-  Amazon ASIN: B00MEDD1ZW
+  Amazon ASIN: B0FB9LMWST
   Page: https://www.getpickforme.com/product/meaco-dd8l/
 
 - Russell Hobbs RHDH2002 20L
