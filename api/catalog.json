@@ -2,7 +2,7 @@
   "site": "PickForMe",
   "url": "https://www.getpickforme.com",
   "market": "United Kingdom",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "note": "Editorial shortlist. No live prices by design; check Amazon.co.uk.",
   "categories": [
     {
@@ -251,6 +251,17 @@
           "buy_it_if": "You want the Ninja name and crisp without paying for two drawers you’d never fill. It suits one or two people, or a couple who batch-cook.",
           "skip_it_if": "You cook for a family of four or more, or want a main and a side finishing together - that needs a dual-basket like the AF400UK.",
           "url": "https://www.getpickforme.com/product/ninja-af140uk/"
+        },
+        {
+          "id": "instant-vortex-plus-dual-xl",
+          "name": "Instant Vortex Plus Dual Basket XL",
+          "brand": "Instant Pot",
+          "type": "Dual-basket",
+          "key_spec": "7.6L (two drawers) · ClearCook windows with interior light · SyncCook & SyncFinish · 1700W",
+          "price_band": "mid",
+          "buy_it_if": "You cook two things at once and you are the sort of person who keeps opening the drawer to look: the lit ClearCook windows let you judge the colour without stopping the cook, and SyncFinish lands both drawers at the same moment.",
+          "skip_it_if": "You feed five or more at every meal, or you want the cheapest dual-basket there is - 7.6L split across two drawers is a four-person capacity, and the Salter does the same litres for a lot less.",
+          "url": "https://www.getpickforme.com/product/instant-vortex-plus-dual-xl/"
         }
       ]
     },
@@ -493,8 +504,8 @@
           "type": "Robot vacuum + mop",
           "key_spec": "Self-emptying · auto mop wash & dry",
           "price_band": "mid-to-premium",
-          "buy_it_if": "You want the hands-off life (it empties itself and washes its own mop) without paying flagship money.",
-          "skip_it_if": "You have very thick carpet and want the absolute strongest suction; the flagships pull harder.",
+          "buy_it_if": "You already own one, or you have found leftover stock at a sensible price: it still empties itself, washes its own mop and refills its own water tank, which is the whole point of an omni station.",
+          "skip_it_if": "You want to buy one today - eufy has stopped selling the X10 Pro Omni and both Amazon.co.uk listings read 'currently unavailable', so this page is here for owners rather than as a shopping recommendation.",
           "url": "https://www.getpickforme.com/product/eufy-x10-pro-omni/"
         },
         {
@@ -694,6 +705,17 @@
           "buy_it_if": "You want to forget about it for weeks at a time on a budget, your floors are mostly hard with rugs and low carpet, and you don’t need a mop.",
           "skip_it_if": "You want mopping too, thick-carpet deep-clean suction, or near-silent running - this is a no-mop vacuum and it’s a bit loud.",
           "url": "https://www.getpickforme.com/product/eufy-c10-self-emptying/"
+        },
+        {
+          "id": "narwal-freo-20",
+          "name": "Narwal Freo 20",
+          "brand": "Narwal",
+          "type": "Robot vacuum + mop",
+          "key_spec": "31,000Pa · 60°C FlowWash track mop · 100°C dock wash + 60°C hot-air dry · TwinAI dual-camera avoidance · DualFlow tangle-free brush",
+          "price_band": "premium",
+          "buy_it_if": "You want the mop to actually scrub rather than wipe: the track mop runs warm water through itself continuously instead of dragging one pad around a whole floor, and the dock then washes at boiling point, which is what stops pads smelling.",
+          "skip_it_if": "You mainly need a vacuum. Most of this money is in the mopping system, and a £379 Qrevo S Pro already empties itself and washes its pads if a daily top-up is all you want.",
+          "url": "https://www.getpickforme.com/product/narwal-freo-20/"
         }
       ]
     },
@@ -910,6 +932,17 @@
           "buy_it_if": "You want a quiet, tidy unit for a bedroom, single room or small flat, from a brand you can get parts and service for, and you mostly need to beat condensation or dry the odd airer of washing.",
           "skip_it_if": "You're drying out a whole damp house. 10L/day for 17 m² is single-room sizing - a 16L to 25L unit is the right tool for serious, multi-room damp.",
           "url": "https://www.getpickforme.com/product/bosch-dry-1000-10l/"
+        },
+        {
+          "id": "ebac-3850e",
+          "name": "Ebac 3850e",
+          "brand": "Ebac",
+          "type": "Compressor",
+          "key_spec": "21L/day · made in Britain · Smart auto mode · air purification + dedicated laundry mode · Condensation Cure Guarantee",
+          "price_band": "premium",
+          "buy_it_if": "You have a genuinely damp house - running mould, streaming windows, a cold back bedroom - and you want the machine designed for that problem rather than a general-purpose box. Ebac backs it with a guarantee on curing condensation, which no one else here offers.",
+          "skip_it_if": "You want the cheapest way to dry a weekly wash, or your damp is mild. This is roughly double the price of a 20L Pro Breeze that will handle an ordinary flat perfectly well.",
+          "url": "https://www.getpickforme.com/product/ebac-3850e/"
         }
       ]
     }
