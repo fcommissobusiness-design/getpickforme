@@ -2,7 +2,7 @@
   "site": "PickForMe",
   "url": "https://www.getpickforme.com",
   "market": "United Kingdom",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "note": "Editorial shortlist. No live prices by design; check Amazon.co.uk.",
   "categories": [
     {
@@ -260,8 +260,19 @@
           "key_spec": "7.6L (two drawers) · ClearCook windows with interior light · SyncCook & SyncFinish · 1700W",
           "price_band": "mid",
           "buy_it_if": "You cook two things at once and you are the sort of person who keeps opening the drawer to look: the lit ClearCook windows let you judge the colour without stopping the cook, and SyncFinish lands both drawers at the same moment.",
-          "skip_it_if": "You feed five or more at every meal, or you want the cheapest dual-basket there is - 7.6L split across two drawers is a four-person capacity, and the Salter does the same litres for a lot less.",
+          "skip_it_if": "You feed five or more at every meal, or you just want the cheapest dual-basket there is - 7.6L split across two drawers is a four-person capacity, and both the Salter and the Swan do the same litres for less.",
           "url": "https://www.getpickforme.com/product/instant-vortex-plus-dual-xl/"
+        },
+        {
+          "id": "swan-sd10518blk",
+          "name": "Swan SD10518BLK Dual Basket 7.6L",
+          "brand": "Swan",
+          "type": "Dual-basket",
+          "key_spec": "7.6L (two 3.8L baskets) · 2850W · Smart Finish & Match Cook · 8 presets",
+          "price_band": "budget",
+          "buy_it_if": "You want two baskets and you are not prepared to spend three figures. For around £69.99 you get the thing that actually changes weeknight cooking - chips in one side, chicken in the other, both finishing together - at a price where most brands still sell you one basket.",
+          "skip_it_if": "You want it to last a decade, or you cook for five. Swan build to a price: the shell is light, the baskets are thinner than a Ninja's, and 3.8L a side is two portions each. If the air fryer is going to run most days of the week, the £170 extra for a Ninja buys a machine that survives it.",
+          "url": "https://www.getpickforme.com/product/swan-sd10518blk/"
         }
       ]
     },
@@ -588,7 +599,7 @@
         {
           "id": "dreame-d10-plus-gen2",
           "name": "dreame D10 Plus Gen 2",
-          "brand": "dreame",
+          "brand": "Dreame",
           "type": "Robot vacuum + mop",
           "key_spec": "6,000 Pa · LiDAR · 4L auto-empty dock",
           "price_band": "budget-to-mid",
@@ -716,6 +727,28 @@
           "buy_it_if": "You want the mop to actually scrub rather than wipe: the track mop runs warm water through itself continuously instead of dragging one pad around a whole floor, and the dock then washes at boiling point, which is what stops pads smelling.",
           "skip_it_if": "You mainly need a vacuum. Most of this money is in the mopping system, and a £379 Qrevo S Pro already empties itself and washes its pads if a daily top-up is all you want.",
           "url": "https://www.getpickforme.com/product/narwal-freo-20/"
+        },
+        {
+          "id": "switchbot-k11-plus-pro",
+          "name": "SwitchBot K11+ Pro",
+          "brand": "SwitchBot",
+          "type": "Robot vacuum + mop",
+          "key_spec": "12,000 Pa · 25cm wide, 9cm tall · LiDAR · 4L dock, 90 days",
+          "price_band": "budget-to-mid",
+          "buy_it_if": "You live in a flat or a terrace and the thing stopping you buying a self-emptying robot is where the dock would go. This is the compromise that works: 25cm across and 9cm tall so it clears low furniture, a dock the size of a paper bin, and 90 days before you touch the bag.",
+          "skip_it_if": "You have a big house or a lot of carpet. A small robot carries a small battery and a small bin, so a four-bedroom house means several charge cycles per clean. And the mop here is a damp pad that drags behind, not a self-washing one: it lifts dust off tile, it does not clean a kitchen floor.",
+          "url": "https://www.getpickforme.com/product/switchbot-k11-plus-pro/"
+        },
+        {
+          "id": "switchbot-k10-plus-pro-combo",
+          "name": "SwitchBot K10+ Pro Combo",
+          "brand": "SwitchBot",
+          "type": "Robot vacuum + cordless handheld",
+          "key_spec": "mini robot 3,000 Pa + 20,000 Pa cordless stick · one dock empties both · 70 days",
+          "price_band": "mid",
+          "buy_it_if": "You want the daily floor pass done for you but you still need a vacuum for the stairs, the sofa and the car. Buying both separately costs more and gives you two bins to empty; here the dock swallows the dust from both, and the handheld is the stronger half at 20,000 Pa.",
+          "skip_it_if": "You want one excellent machine rather than two good-enough ones. The robot is the little 3,000 Pa K10+, a hard-floor tidier rather than a carpet cleaner, and a dedicated stick at this money - the Dyson V8 at £229, say - out-cleans the handheld half.",
+          "url": "https://www.getpickforme.com/product/switchbot-k10-plus-pro-combo/"
         }
       ]
     },
