@@ -2,7 +2,7 @@
   "site": "PickForMe",
   "url": "https://www.getpickforme.com",
   "market": "United Kingdom",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "note": "Editorial shortlist. No live prices by design; check Amazon.co.uk.",
   "categories": [
     {
@@ -421,7 +421,7 @@
           "key_spec": "Up to 120 min runtime (2 batteries + dual charger dock), Anti-Hair Wrap Plus, Clean Sense IQ, Anti-Odour",
           "price_band": "premium",
           "buy_it_if": "You have a bigger home (3+ bed), pets or long hair, and you want to clean top to bottom without pausing for a recharge. Clean Sense IQ auto-boosts suction when it detects more dust.",
-          "skip_it_if": "You live in a flat where one battery is plenty — the single-battery Stratos does the same clean for about £140 less.",
+          "skip_it_if": "You live in a flat where one battery is plenty — the single-battery Stratos does the same clean for about £155 less.",
           "url": "https://www.getpickforme.com/product/shark-stratos-pet-pro-iz420ukt/"
         },
         {
@@ -464,7 +464,7 @@
           "type": "Cordless stick",
           "key_spec": "150AW · up to 60 min · anti-tangle · dust light",
           "price_band": "mid-to-premium",
-          "buy_it_if": "You want a real Dyson without V15 money. 150AW of suction, the anti-tangle All Floor Cones head and the green dust light, around £300.",
+          "buy_it_if": "You want a real Dyson without V15 money. 150AW of suction, the anti-tangle All Floor Cones head and the green dust light, around £265.",
           "skip_it_if": "You need genuine whole-home runtime on full power, or an LCD screen and the finest whole-machine HEPA filtration - that's the V12 or V15.",
           "url": "https://www.getpickforme.com/product/dyson-v10-konical/"
         },
@@ -500,6 +500,17 @@
           "buy_it_if": "You want a cheap, light British-brand cordless that doubles as a handheld for stairs, sofas and the car, with a pet tool included.",
           "skip_it_if": "You need a long single-charge run for a big house. The budget battery is short, and owners note it takes a while to recharge.",
           "url": "https://www.getpickforme.com/product/tower-vl50-evo/"
+        },
+        {
+          "id": "tineco-pure-one-station-5",
+          "name": "Tineco Pure ONE Station 5",
+          "brand": "Tineco",
+          "type": "Cordless stick + self-cleaning station",
+          "key_spec": "175W suction · 2.5L auto-empty base · up to 70 min · ZeroTangle brush · iLoop dust sensor",
+          "price_band": "premium",
+          "buy_it_if": "Hair is the thing that ruins a cordless for you. Not the picking up - every anti-tangle brush does that now - but the monthly job of cutting it off the roller with scissors, and the filter that quietly clogs until the suction drops and you assume the battery is dying. This dock does both of those jobs after every clean, which is the one chore nobody else automates.",
+          "skip_it_if": "You carry the vacuum up and down stairs, or your home is a flat where the base has nowhere to live. At 4.3kg with a station that needs floor space and a socket, this is a machine that stays put on one floor. A Dyson V12 at half the weight is the better flat vacuum.",
+          "url": "https://www.getpickforme.com/product/tineco-pure-one-station-5/"
         }
       ]
     },
@@ -749,6 +760,17 @@
           "buy_it_if": "You want the daily floor pass done for you but you still need a vacuum for the stairs, the sofa and the car. Buying both separately costs more and gives you two bins to empty; here the dock swallows the dust from both, and the handheld is the stronger half at 20,000 Pa.",
           "skip_it_if": "You want one excellent machine rather than two good-enough ones. The robot is the little 3,000 Pa K10+, a hard-floor tidier rather than a carpet cleaner, and a dedicated stick at this money - the Dyson V8 at £229, say - out-cleans the handheld half.",
           "url": "https://www.getpickforme.com/product/switchbot-k10-plus-pro-combo/"
+        },
+        {
+          "id": "xiaomi-robot-vacuum-5",
+          "name": "Xiaomi Robot Vacuum 5",
+          "brand": "Xiaomi",
+          "type": "Robot vacuum + mop",
+          "key_spec": "20,000 Pa · retractable dToF turret (fits under 9.5cm) · 80°C mop washing · extending mop and side brush · self-emptying dock",
+          "price_band": "mid-to-premium",
+          "buy_it_if": "You have low furniture - a sofa with a shallow skirt, a bed frame, a fitted kitchen kickboard - and you are tired of hoovering the strip the robot cannot reach. The retractable radar is the whole point: a 9.5cm clearance is lower than almost anything else with proper laser mapping, and you still get 20,000 Pa and an 80°C mop wash rather than a cut-down machine.",
+          "skip_it_if": "You want the app and the after-sales to be the easy part. Xiaomi's ecosystem is built around Xiaomi Home, which is capable but busier than eufy's or Roborock's, and UK service is thinner than Shark's or iRobot's. If you want to ring someone when it stops docking, buy a brand with a UK phone number.",
+          "url": "https://www.getpickforme.com/product/xiaomi-robot-vacuum-5/"
         }
       ]
     },
@@ -976,6 +998,17 @@
           "buy_it_if": "You have a genuinely damp house - running mould, streaming windows, a cold back bedroom - and you want the machine designed for that problem rather than a general-purpose box. Ebac backs it with a guarantee on curing condensation, which no one else here offers.",
           "skip_it_if": "You want the cheapest way to dry a weekly wash, or your damp is mild. This is roughly double the price of a 20L Pro Breeze that will handle an ordinary flat perfectly well.",
           "url": "https://www.getpickforme.com/product/ebac-3850e/"
+        },
+        {
+          "id": "duux-bora-20l",
+          "name": "Duux Bora Smart 20L",
+          "brand": "Duux",
+          "type": "Compressor dehumidifier",
+          "key_spec": "20L/day · 36dB night mode (Quiet Mark certified) · 4L tank · laundry mode · carbon filter · R290 · app and hygrostat",
+          "price_band": "mid",
+          "buy_it_if": "You want one dehumidifier to do the whole house and you do not want to choose between capacity and sleeping through it. Everything else at 20L/day sits at 40dB or worse; this is Quiet Mark certified at 36, with a 4L tank so it runs a full night without the full-tank beep, or a hose if you would rather it never stopped.",
+          "skip_it_if": "Your damp is in a garage, a loft or a caravan. This is a compressor, so below roughly 15°C it slows down and near freezing it will ice up - a desiccant is the only sensible buy for an unheated space. It is also dearer than a Pro Breeze that extracts just as much, and you are paying for the quiet.",
+          "url": "https://www.getpickforme.com/product/duux-bora-20l/"
         }
       ]
     }
