@@ -2,7 +2,7 @@
   "site": "PickForMe",
   "url": "https://www.getpickforme.com",
   "market": "United Kingdom",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "note": "Editorial shortlist. No live prices by design; check Amazon.co.uk.",
   "categories": [
     {
@@ -469,15 +469,15 @@
           "url": "https://www.getpickforme.com/product/dyson-v10-konical/"
         },
         {
-          "id": "ultenic-u12-vesla",
-          "name": "Ultenic U12 Vesla",
+          "id": "ultenic-u18-pro",
+          "name": "Ultenic U18 Pro",
           "brand": "Ultenic",
-          "type": "Cordless stick",
-          "key_spec": "45,000Pa · anti-hair-wrap brush · LED battery display · floor-brush headlight · spare HEPA filter",
-          "price_band": "budget-to-mid",
-          "buy_it_if": "You want strong suction and a floor-head light for a lot less than a Dyson, you're replacing a tired old V6 or V8, and you'll forgive some bulk and a short real-world runtime.",
-          "skip_it_if": "You want the lightest, best-built stick or long single-charge runtime. This is heavier, the bin can be fiddly to re-seat, and real runtime is nearer 30 minutes than the headline.",
-          "url": "https://www.getpickforme.com/product/ultenic-u12-vesla/"
+          "type": "Cordless stick vacuum",
+          "key_spec": "55,000Pa · 600W brushless motor · up to 80 min · 1.8L dust cup · V-shaped anti-tangle roller · self-standing · 3/7 bendable wand · multi-cyclone pre-filtration",
+          "price_band": "budget",
+          "buy_it_if": "You want one battery to cover the whole house without a mid-clean break, and you would rather not buy a spare pack - and you do not mind that the trade for it is weight. The wand folds at two points so it slides under a sofa or bed without you kneeling, and it stands upright on its own when you let go - which sounds like a gimmick until you have hunted for somewhere to lean a vacuum mid-job.",
+          "skip_it_if": "You want something light. At 3.34kg this is one of the heaviest sticks we list, and 80 minutes of runtime is part of why - that is a big battery to hold up. If you have wrists or shoulders that complain, or stairs to carry it up, buy on weight instead and accept a shorter run.",
+          "url": "https://www.getpickforme.com/product/ultenic-u18-pro/"
         },
         {
           "id": "proscenic-p20",
@@ -696,26 +696,26 @@
           "url": "https://www.getpickforme.com/product/tapo-rv30-max-plus/"
         },
         {
-          "id": "irobot-roomba-max-705-vac",
-          "name": "iRobot Roomba Max 705 Vac",
+          "id": "irobot-roomba-max-705-combo",
+          "name": "iRobot Roomba Max 705 Combo",
           "brand": "iRobot",
-          "type": "Robot vacuum (self-emptying dock, no mop)",
-          "key_spec": "Power-lifting suction (iRobot doesn't quote Pa) · anti-tangle dual rubber brushes · LiDAR + PrecisionVision AI · AutoEmpty dock (~75 days) · recognises and avoids cords and pet waste",
+          "type": "Robot vacuum + mop (AutoWash dock, heated wash and dry)",
+          "key_spec": "PowerSpin roller mop that extends for edges · heated mopping with SmartScrub · dual rubber brushes · dual edge-sweeping brushes · ClearView Pro LiDAR · PrecisionVision AI (cables, socks, pet mess) · AutoWash dock: 75 days of auto-emptying, heated roller wash and heated drying",
           "price_band": "mid",
-          "buy_it_if": "You have pets and hard floors or low carpet and want a robot that actually handles hair - the dual rubber brushes don't wrap up - that empties itself for weeks and dodges cables and pet waste. You don't care about mopping.",
-          "skip_it_if": "You want mopping too (this is the Vac, not the Combo), or you want the cheapest option - the Tapo RV30 and budget eufys undercut it.",
-          "url": "https://www.getpickforme.com/product/irobot-roomba-max-705-vac/"
+          "buy_it_if": "You have pets and hard floors and you are tired of both problems at once: the twin rubber brushrolls feed hair through to the bin instead of winding it round a bristle brush, and the roller mop cleans itself continuously rather than smearing a dirty pad around. The dock then empties the bin for about 75 days and - the part cheaper stations do not do - washes and dries the roller in heated water rather than cold.",
+          "skip_it_if": "You want a Pa figure to compare - iRobot refuses to publish one, quoting suction only against its own old 600-series robots, so you are trusting the brand rather than a number. And if your home is mostly carpet, a roller mop plus cover is engineering you are paying for and lifting over every rug.",
+          "url": "https://www.getpickforme.com/product/irobot-roomba-max-705-combo/"
         },
         {
-          "id": "eufy-omni-c20",
-          "name": "eufy Omni C20",
+          "id": "eufy-omni-c30",
+          "name": "eufy Omni C30",
           "brand": "eufy",
           "type": "Robot vacuum + mop (all-in-one auto-wash station)",
-          "key_spec": "7,000Pa · all-in-one station: auto-empty (60 days) plus mop auto-wash and dry · 3.35in ultra-slim · Pro-Detangle comb · mop lifting · carpet detection",
-          "price_band": "mid",
-          "buy_it_if": "You want the whole hands-off package - it empties its bin, then washes and dries its own mop at the dock - for a mostly hard-floor flat or house, without paying C28 or X10 money. The ultra-slim body slips under low furniture.",
-          "skip_it_if": "You have lots of rugs and high thresholds (it hesitates on them), or you want a heavy scrub - the mop is a light daily pass, not a deep clean.",
-          "url": "https://www.getpickforme.com/product/eufy-omni-c20/"
+          "key_spec": "35,000Pa · MopMaster 2.0: 1kg downward pressure, pads spinning at 180rpm · AeroTurbo multi-cyclone pre-filtration · anti-tangle floating brush · carpet detection with 12mm mop auto-lift · iPath 2.0 laser navigation · 6-in-1 station with 2.5L bag (60 days) · 2-year guarantee",
+          "price_band": "mid-to-premium",
+          "buy_it_if": "You have carpet as well as hard floor and want one machine to take both seriously: 35,000Pa is flagship-grade for the money, and the mop pads spin three times a second under a kilo of pressure rather than being dragged. The station empties the bin and washes and dries the pads, and the multi-cyclone pre-filter is what keeps the suction up between filter changes.",
+          "skip_it_if": "You mostly have hard floors and a small flat - you are paying for carpet-depth suction you will not use, and the £389 C28 Omni does the hands-off bit for less. It is also a full-height robot, so it will not follow a slim model under a low sofa.",
+          "url": "https://www.getpickforme.com/product/eufy-omni-c30/"
         },
         {
           "id": "eufy-c10-self-emptying",
@@ -736,7 +736,7 @@
           "key_spec": "31,000Pa · 60°C FlowWash track mop · 100°C dock wash + 60°C hot-air dry · TwinAI dual-camera avoidance · DualFlow tangle-free brush",
           "price_band": "premium",
           "buy_it_if": "You want the mop to actually scrub rather than wipe: the track mop runs warm water through itself continuously instead of dragging one pad around a whole floor, and the dock then washes at boiling point, which is what stops pads smelling.",
-          "skip_it_if": "You mainly need a vacuum. Most of this money is in the mopping system, and a £379 Qrevo S Pro already empties itself and washes its pads if a daily top-up is all you want.",
+          "skip_it_if": "You mainly need a vacuum. Most of this money is in the mopping system, and a £429.99 Qrevo S Pro already empties itself and washes its pads if a daily top-up is all you want.",
           "url": "https://www.getpickforme.com/product/narwal-freo-20/"
         },
         {
