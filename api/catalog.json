@@ -2,7 +2,7 @@
   "site": "PickForMe",
   "url": "https://www.getpickforme.com",
   "market": "United Kingdom",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "note": "Editorial shortlist. No live prices by design; check Amazon.co.uk.",
   "categories": [
     {
@@ -31,6 +31,17 @@
           "buy_it_if": "You're one or two people, you want it to disappear into a cupboard, and you mostly reheat or cook for one.",
           "skip_it_if": "You ever cook for more than two. A 4.7L basket does not do a family roast or a full tray of chips.",
           "url": "https://www.getpickforme.com/product/cosori-lite-38/"
+        },
+        {
+          "id": "tefal-easy-fry-mega-75",
+          "name": "Tefal Easy Fry Mega 7.5L EY8558G0",
+          "brand": "Tefal",
+          "type": "Single-basket",
+          "key_spec": "7.5L single basket · 8 presets plus manual · 80-200°C · dishwasher-safe basket",
+          "price_band": "budget",
+          "buy_it_if": "You cook for four or more and the dual-drawer machines are out of your budget: this is one big 7.5L basket, so a whole tray of chips or a chicken goes in at once.",
+          "skip_it_if": "You want to cook two things at two temperatures at the same time, or you want a viewing window: this is one basket, one knob, and you open it to look.",
+          "url": "https://www.getpickforme.com/product/tefal-easy-fry-mega-75/"
         },
         {
           "id": "tower-vortx-4",
@@ -381,6 +392,17 @@
           "url": "https://www.getpickforme.com/product/dyson-v12-detect-slim/"
         },
         {
+          "id": "gtech-airram-ar50",
+          "name": "Gtech AirRam AR50",
+          "brand": "Gtech",
+          "type": "Cordless upright",
+          "key_spec": "22V · ~30 min runtime · 3.6kg · 0.7L bin · edge-to-edge brush bar",
+          "price_band": "mid-to-premium",
+          "buy_it_if": "You find a stick vacuum heavy to hold at arm's length, or you just want to push something around the house: the AirRam is a floor-head with a handle, so the weight never hangs off your hand.",
+          "skip_it_if": "You need to do stairs, car seats or the top of the curtains: it does not convert to a handheld at all, so plan to keep a second vacuum for the above-floor jobs.",
+          "url": "https://www.getpickforme.com/product/gtech-airram-ar50/"
+        },
+        {
           "id": "henry-quick-hen100",
           "name": "Henry Quick HEN.100",
           "brand": "Numatic",
@@ -421,7 +443,7 @@
           "key_spec": "Up to 120 min runtime (2 batteries + dual charger dock), Anti-Hair Wrap Plus, Clean Sense IQ, Anti-Odour",
           "price_band": "premium",
           "buy_it_if": "You have a bigger home (3+ bed), pets or long hair, and you want to clean top to bottom without pausing for a recharge. Clean Sense IQ auto-boosts suction when it detects more dust.",
-          "skip_it_if": "You live in a flat where one battery is plenty — the single-battery Stratos does the same clean for about £155 less.",
+          "skip_it_if": "You live in a flat where one battery is plenty — the single-battery Stratos does the same clean for about £145 less.",
           "url": "https://www.getpickforme.com/product/shark-stratos-pet-pro-iz420ukt/"
         },
         {
@@ -526,8 +548,8 @@
           "type": "Robot vacuum + mop",
           "key_spec": "Self-emptying · auto mop wash & dry",
           "price_band": "mid-to-premium",
-          "buy_it_if": "You already own one, or you have found leftover stock at a sensible price: it still empties itself, washes its own mop and refills its own water tank, which is the whole point of an omni station.",
-          "skip_it_if": "You want to buy one today - eufy has stopped selling the X10 Pro Omni and both Amazon.co.uk listings read 'currently unavailable', so this page is here for owners rather than as a shopping recommendation.",
+          "buy_it_if": "You want the whole hands-off routine - empties itself, washes its own mop, refills its own water tank - for the least money anyone is asking for it, and you do not mind buying a model eufy has stopped promoting.",
+          "skip_it_if": "You want the newest thing with years of app updates ahead of it, or you have thick carpet: eufy has moved on to the C-series, and this one only lifts its mop about 5mm, so deep pile gets damp edges.",
           "url": "https://www.getpickforme.com/product/eufy-x10-pro-omni/"
         },
         {
@@ -546,7 +568,7 @@
           "name": "Roborock Saros 20",
           "brand": "Roborock",
           "type": "Robot vacuum + mop",
-          "key_spec": "36,000 Pa · self-washing mop · auto-empty",
+          "key_spec": "36,000 Pa · 100°C hot-water mop care · auto-empty · listed on Amazon as the Saros 20 Set",
           "price_band": "premium",
           "buy_it_if": "You want the best clean money can buy: strong suction for carpet, a mop that washes itself, and a base that empties for weeks.",
           "skip_it_if": "You're on a budget. This is flagship money for features you may not fully use.",
@@ -674,6 +696,17 @@
           "url": "https://www.getpickforme.com/product/irobot-roomba-plus-515-combo/"
         },
         {
+          "id": "tapo-rv50-omni",
+          "name": "Tapo RV50 Omni",
+          "brand": "Tapo",
+          "type": "Robot vacuum + mop",
+          "key_spec": "12,000Pa · dual spinning mops · auto mop wash + 50°C warm-air dry · 12mm mop lift · auto mop removal",
+          "price_band": "mid",
+          "buy_it_if": "You want the full hands-off routine - vacuum, mop, empty, wash the pads, dry them - and the £400-plus omni stations are more than you want to spend on a first robot.",
+          "skip_it_if": "You want pads washed in genuinely hot water: this dock washes cold and dries with 50°C air, where the Roborock Qrevo S Pro washes at 75°C, which is what stops pads smelling after a few weeks.",
+          "url": "https://www.getpickforme.com/product/tapo-rv50-omni/"
+        },
+        {
           "id": "eufy-c28-omni",
           "name": "eufy C28 Omni",
           "brand": "eufy",
@@ -683,6 +716,17 @@
           "buy_it_if": "You want a hands-off robot for a mostly hard-floor home - fill the water and empty the bin about once a week and otherwise forget it - without paying flagship money.",
           "skip_it_if": "You have a big home with lots of rugs and awkward layouts, or you want the mop to do a proper scrub. Navigation and mopping here are 'good enough', not flagship.",
           "url": "https://www.getpickforme.com/product/eufy-c28-omni/"
+        },
+        {
+          "id": "tapo-rv30-max-plus-gen2",
+          "name": "Tapo RV30 Max Plus Gen2",
+          "brand": "Tapo",
+          "type": "Robot vacuum + mop",
+          "key_spec": "13,000Pa · self-emptying dock · dToF LiDAR · anti-tangle cutting brush · carpet avoidance",
+          "price_band": "budget",
+          "buy_it_if": "You have a shedding pet and a budget: the cutting brush deals with the hair that normally wraps a budget robot solid, and the dock means you are not emptying a cupful of it every other day.",
+          "skip_it_if": "You want the floor properly washed: the mop here is a damp pad that wipes, there is no dock that rinses it, so you still take it to the sink yourself.",
+          "url": "https://www.getpickforme.com/product/tapo-rv30-max-plus-gen2/"
         },
         {
           "id": "tapo-rv30-max-plus",
