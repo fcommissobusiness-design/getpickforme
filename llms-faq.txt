@@ -235,7 +235,7 @@ Q: Can I use my normal cordless stick vacuum in the car?
 A: Yes, as long as it detaches into a handheld and takes a crevice tool and a brush tool. Most good sticks do. The trick is to remove the long wand and floor head, which are useless in a footwell, and work with the compact motor unit and the small tools instead.
 
 Q: Is a cordless vacuum under £150 any good?
-A: Yes, for a flat or small house. Expect 30 to 45 minutes of real runtime on the low setting and 8 to 12 minutes on boost, plus solid suction on hard floors and short pile. The main thing to check is a removable battery, so the vacuum isn't scrap when the battery fades. The Vax ONEPWR Blade 4 at around £140 is the sensible pick, and the Hoover HF1 Max Pet at about £140 is the best genuinely cheap one.
+A: Yes, for a flat or small house. Expect 30 to 45 minutes of real runtime on the low setting and 8 to 12 minutes on boost, plus solid suction on hard floors and short pile. The main thing to check is a removable battery, so the vacuum isn't scrap when the battery fades. The Vax ONEPWR Blade 4 at around £118 is the sensible pick, and the Hoover HF1 Max Pet at about £140 is the best genuinely cheap one.
 
 Q: What is the best cordless vacuum under £100 in the UK?
 A: On our shortlist only the Tower VL50 Evo at around £90 comes in under that, and it is a real machine rather than a no-name: 2.8 kg, 30 minutes, with a motorised pet tool for sofas and stairs. Be honest with yourself about what that money buys, though. The step up to the Hoover HF1 Max Pet at around £140 adds a battery you can detach and replace instead of scrapping the vacuum, which is the one thing most worth having at this end of the market.
@@ -461,7 +461,7 @@ Q: Is a robot vacuum good for pet allergies?
 A: It helps, if you choose for it. Look for a sealed, higher-grade filter so fine dander is not blown back out of the exhaust, and prioritise a self-emptying dock, ideally a bagged one, so the dusty job of emptying happens inside a sealed dock every few weeks rather than in your hand every day. Keeping the robot running daily also stops dander building up between cleans.
 
 Q: What is the best robot vacuum under £500 in the UK?
-A: The Roborock Qrevo S Pro at around £429.99 is the sensible default: a self-emptying dock, 18,500Pa and mop pads washed in 75C water and dried. Spend £170 more on the Qrevo Edge 2 if you have pets or low furniture, or save with the Dreame L10s Ultra Gen 2 at about £329.
+A: The Roborock Qrevo S Pro at around £429.99 is the sensible default: a self-emptying dock, 18,500Pa and mop pads washed in 75C water and dried. Spend £170 more on the Qrevo Edge 2 if you have pets or low furniture, or save £41 with the eufy C28 Omni at about £389, which washes its roller mop continuously instead of rinsing a flat pad.
 
 Q: Is £500 enough for a self-washing mop robot vacuum?
 A: Yes, and it is now enough for a hot-water one. The Roborock Qrevo S Pro washes its pads at 75C and the Qrevo Edge 2 at 80C, both inside this budget; the eufy C28 Omni and Dreame L10s Ultra Gen 2 wash cold. Hot water plus a drying cycle is what stops pads smelling after a few weeks, so it is the feature worth paying for if you mop weekly.
@@ -530,7 +530,7 @@ Q: Is a 15,000Pa budget robot better than a 5,000Pa one?
 A: Not usually. A big suction number like the Roomba 115 Combo's 15,000Pa headline drains the battery faster and rarely out-cleans a well-navigated 5,000Pa robot on everyday floors. Under £200, prioritise LiDAR mapping and, if you can, a self-emptying dock over the Pa figure on the box.
 
 Q: Can you get a self-emptying robot vacuum with a mop under £400?
-A: Yes - this is the band where it becomes normal. The Roborock Qrevo S Pro (around £429.99) even adds a 75°C hot-water mop self-washing dock, a feature that used to cost £600+. The Dreame L10s Ultra Gen 2 (around £329) manages both for less. The eufy C28 Omni (around £389) does the same job with a bagless station, so there are no bags to buy again.
+A: Yes - this is the band where it becomes normal. The Roborock Qrevo S Pro (around £429.99) even adds a 75°C hot-water mop self-washing dock, a feature that used to cost £600+. Below that, the Tapo RV50 Omni (around £279.99) washes and warm-air dries its pads for the least money anyone is asking, and the eufy C28 Omni (around £389) does the same job with a bagless station, so there are no bags to buy again.
 
 Q: What is the best robot vacuum under £400 in the UK?
 A: For most homes, the Roborock Qrevo S Pro at around £429.99. It's Roborock's best-selling robot and brings flagship-style 75°C hot-water mop washing and 18,500Pa suction down to the sweet spot. Owners rate the daily cleaning and the quiet running highly; the one caveat is the mop is for daily upkeep rather than scrubbing dried-on marks. If you'd rather not wait for a Roborock deal, the eufy C28 Omni (around £389) is the dependable alternative, and it is bagless, so the station costs nothing to run.
@@ -557,7 +557,7 @@ Q: Will a mopping robot ruin my carpet?
 A: Not if the mop pad lifts. Good models raise the pad automatically when they detect carpet, so they vacuum it dry and mop only hard floors. Weaker models simply avoid carpeted rooms entirely, which means those rooms go unvacuumed. The ones to avoid are those that neither lift nor avoid, because they drag a damp pad across your carpet. If your home is mostly carpet, buy for vacuuming first and treat mopping as a bonus.
 
 Q: What is the best robot vacuum for hard floors in the UK?
-A: The Roborock Qrevo S Pro at around £429.99 is the best all-round pick for tile, laminate and wood, because its 75°C hot-water self-washing mop rinses the pad between rooms rather than smearing dirty water across your floors, and it self-empties. If visible dust along skirting boards bothers you, the Roborock Qrevo Edge 2 (around £599.99) adds a swing-out edge mop that reaches into corners. For less money, the Dreame L10s Ultra Gen 2 (around £329) gives a self-washing mop, and the eufy L60 (around £189.99) is the solid value hybrid.
+A: The Roborock Qrevo S Pro at around £429.99 is the best all-round pick for tile, laminate and wood, because its 75°C hot-water self-washing mop rinses the pad between rooms rather than smearing dirty water across your floors, and it self-empties. If visible dust along skirting boards bothers you, the Roborock Qrevo Edge 2 (around £599.99) adds a swing-out edge mop that reaches into corners. For less money, the Dreame L10s Ultra Gen 2 (around £479) gives a self-washing mop, and the eufy L60 (around £189.99) is the solid value hybrid.
 
 Q: Does suction (Pa) matter on hard floors?
 A: Much less than the marketing suggests. On sealed hard floors almost any robot lifts the loose dust and crumbs, so the enormous 25,000 to 36,000 Pa figures on flagship robots make little practical difference there. That suction exists to drag grit out of deep carpet pile. On a hard-floor home you are better off spending the money on mop quality and edge cleaning, which is why a mop-focused robot at around £429.99 beats a suction flagship costing twice as much for this specific job.

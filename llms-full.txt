@@ -291,14 +291,14 @@ Shortlist hub: https://www.getpickforme.com/cordless-vacuums/
   Amazon ASIN: B0B42KZTH2
   Page: https://www.getpickforme.com/product/shark-stratos-cordless/
 
-- Vax Blade 4 Cordless
+- Vax ONEPWR Blade 4 Classic Plus
   The sensible British value pick. Does the job for most homes at a fair price, and the removable battery means a longer life.
   Type: Cordless stick
-  Key spec: Up to ~45 min runtime · removable battery
+  Key spec: Up to 45 min · removable ONEPWR 4.0Ah battery · 3.1kg · 0.6L bin · LED headlights
   Price band: budget-to-mid (check Amazon.co.uk for today's price)
   Buy it if: You want solid cordless cleaning without Dyson money, and you like that the battery lifts out to swap or replace.
   Skip it if: You want the lightest or the plushest. This is sensible and sturdy, not fancy.
-  Amazon ASIN: B083ZY3KFK
+  Amazon ASIN: B0DVGSKZVR
   Page: https://www.getpickforme.com/product/vax-onepwr-blade-4/
 
 - dreame R20
