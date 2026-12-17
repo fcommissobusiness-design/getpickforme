@@ -2,7 +2,7 @@
   "site": "PickForMe",
   "url": "https://www.getpickforme.com",
   "market": "United Kingdom",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "Editorial shortlist. No live prices by design; check Amazon.co.uk.",
   "categories": [
     {
@@ -284,6 +284,17 @@
           "buy_it_if": "You want two baskets and you are not prepared to spend three figures. For around £69.99 you get the thing that actually changes weeknight cooking - chips in one side, chicken in the other, both finishing together - at a price where most brands still sell you one basket.",
           "skip_it_if": "You want it to last a decade, or you cook for five. Swan build to a price: the shell is light, the baskets are thinner than a Ninja's, and 3.8L a side is two portions each. If the air fryer is going to run most days of the week, the £170 extra for a Ninja buys a machine that survives it.",
           "url": "https://www.getpickforme.com/product/swan-sd10518blk/"
+        },
+        {
+          "id": "bosch-series-4-double-flex",
+          "name": "Bosch Series 4 Double-Flex Drawer MAFD490B0G",
+          "brand": "Bosch",
+          "type": "Dual-basket",
+          "key_spec": "2 x 5L drawers, synced into one 10L cook · up to 230°C · 6 presets · 1,500W",
+          "price_band": "mid",
+          "buy_it_if": "You roast more than you chip. Most air fryers stop at 200°C, and that ceiling is the reason chicken skin comes out pale and a tray of roast potatoes never quite catches. This one holds 230°C, and at £129.99 it is the cheapest route to that temperature here. It also suits the household that already buys Bosch for the oven and the dishwasher and wants the worktop machine to come from the same place, with the same service line behind it.",
+          "skip_it_if": "You feed five or more at every meal. Two 5L drawers is a six-portion machine in practice, and if capacity is what you are buying, the <a href=\"/product/ninja-double-stack-xl-sl400uk/\">Ninja Double Stack XL</a> stacks 9.5L into the same footprint. Skip it too if you want the drawers to be genuinely independent all the time: the SYNC function is what makes the two zones useful, and it only matters if you cook two things at once.",
+          "url": "https://www.getpickforme.com/product/bosch-series-4-double-flex/"
         }
       ]
     },
@@ -533,6 +544,17 @@
           "buy_it_if": "Hair is the thing that ruins a cordless for you. Not the picking up - every anti-tangle brush does that now - but the monthly job of cutting it off the roller with scissors, and the filter that quietly clogs until the suction drops and you assume the battery is dying. This dock does both of those jobs after every clean, which is the one chore nobody else automates.",
           "skip_it_if": "You carry the vacuum up and down stairs, or your home is a flat where the base has nowhere to live. At 4.3kg with a station that needs floor space and a socket, this is a machine that stays put on one floor. A Dyson V12 at half the weight is the better flat vacuum.",
           "url": "https://www.getpickforme.com/product/tineco-pure-one-station-5/"
+        },
+        {
+          "id": "vytronix-ebcv6-3in1",
+          "name": "Vytronix EBCV6 3-in-1 Cordless",
+          "brand": "Vytronix",
+          "type": "Cordless stick + handheld",
+          "key_spec": "22.2V · up to 40 min in eco · 2.3kg · 0.5L bin · wall mount included",
+          "price_band": "budget",
+          "buy_it_if": "You want a second vacuum, not your only one. At 2.3kg with a handheld that clicks off, this is the one that lives upstairs, or in the hall for the daily crumbs, or in the boot for the car footwells, so the heavy machine stays in the cupboard. Forty minutes in eco mode is genuinely enough for a flat.",
+          "skip_it_if": "It is the only vacuum in the house, or anyone in it sheds. There is no anti-tangle roller here, so long hair wraps round the brush bar and you will be cutting it off with scissors - that is the job the <a href=\"/product/hoover-hf1-max-pet/\">Hoover HF1 Max Pet</a> exists to avoid. The 0.5L bin also means emptying it two or three times in a proper clean.",
+          "url": "https://www.getpickforme.com/product/vytronix-ebcv6-3in1/"
         }
       ]
     },
@@ -815,6 +837,17 @@
           "buy_it_if": "You have low furniture - a sofa with a shallow skirt, a bed frame, a fitted kitchen kickboard - and you are tired of hoovering the strip the robot cannot reach. The retractable radar is the whole point: a 9.5cm clearance is lower than almost anything else with proper laser mapping, and you still get 20,000 Pa and an 80°C mop wash rather than a cut-down machine.",
           "skip_it_if": "You want the app and the after-sales to be the easy part. Xiaomi's ecosystem is built around Xiaomi Home, which is capable but busier than eufy's or Roborock's, and UK service is thinner than Shark's or iRobot's. If you want to ring someone when it stops docking, buy a brand with a UK phone number.",
           "url": "https://www.getpickforme.com/product/xiaomi-robot-vacuum-5/"
+        },
+        {
+          "id": "xiaomi-h40-self-empty",
+          "name": "Xiaomi H40 with Self-Empty Station",
+          "brand": "Xiaomi",
+          "type": "Robot vacuum (self-emptying dock)",
+          "key_spec": "10,000Pa · LDS laser mapping · 4L bag, up to 90 days · 32.6cm dock · anti-tangle brush",
+          "price_band": "budget",
+          "buy_it_if": "You want the hands-off part of a robot vacuum and none of the plumbing. This one vacuums and empties itself into a 4L bag, and that is all it does - no clean water tank, no dirty water tank, no mop pad left damp in a dock. The station is 32.6cm across, which is why it fits beside a radiator or under a console table where an omni base simply will not go.",
+          "skip_it_if": "You wanted the floors washed. There is no mop here at all, so if sticky kitchen floors are the reason you are shopping, the <a href=\"/product/tapo-rv30-max-plus-gen2/\">Tapo RV30 Max Plus Gen 2</a> adds a mop for about the same money. Thick rugs and high thresholds are also not its ground: 10,000Pa is real suction, but a budget chassis still gets beached.",
+          "url": "https://www.getpickforme.com/product/xiaomi-h40-self-empty/"
         }
       ]
     },
@@ -1053,6 +1086,17 @@
           "buy_it_if": "You want one dehumidifier to do the whole house and you do not want to choose between capacity and sleeping through it. Everything else at 20L/day sits at 40dB or worse; this is Quiet Mark certified at 36, with a 4L tank so it runs a full night without the full-tank beep, or a hose if you would rather it never stopped.",
           "skip_it_if": "Your damp is in a garage, a loft or a caravan. This is a compressor, so below roughly 15°C it slows down and near freezing it will ice up - a desiccant is the only sensible buy for an unheated space. It is also dearer than a Pro Breeze that extracts just as much, and you are paying for the quiet.",
           "url": "https://www.getpickforme.com/product/duux-bora-20l/"
+        },
+        {
+          "id": "meaco-dd8l-junior",
+          "name": "Meaco DD8L Junior",
+          "brand": "Meaco",
+          "type": "Desiccant dehumidifier",
+          "key_spec": "8L/day · 39dB · keeps working below 10°C · laundry mode · continuous drain · 18 x 35 x 50cm",
+          "price_band": "mid",
+          "buy_it_if": "The damp room is cold. A garage, a conservatory, a caravan, a boat, an unheated back bedroom: below about 10°C a compressor dehumidifier ices up and stops collecting, and a desiccant does not, because it dries the air over a wheel instead of chilling it. This one is the cheap end of that technology from a brand that still answers the phone about it, and the warm air it gives back is welcome in a cold room rather than a nuisance.",
+          "skip_it_if": "The damp is in a normal heated house. A desiccant uses more electricity per litre than a compressor, so for a 2-3 bed home at 18°C you want the <a href=\"/product/meaco-arete-one-25l/\">Meaco Arete One 25L</a> or the <a href=\"/product/pro-breeze-20l/\">Pro Breeze 20L</a> instead. Eight litres a day is also a one-room figure, not a whole-house one.",
+          "url": "https://www.getpickforme.com/product/meaco-dd8l-junior/"
         }
       ]
     }
