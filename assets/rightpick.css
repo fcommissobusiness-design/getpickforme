@@ -846,3 +846,8 @@ body.modal-open{overflow:hidden}
 /* 12/12/26: le tabelle scritte nel corpo delle guide scorrono da sole invece
    di allargare la pagina. Senza questo, a 375px il body scrollava di 12px. */
 .tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+
+/* 18/12/26 - marchietto sui link di guida che puntano a un prodotto che Amazon
+   non vende al momento (vedi segnaFuoriVendita in build.js). Deve leggersi
+   come una nota, non come un avviso: la pagina resta utile, il bottone no. */
+.nosale { font-size: .86em; white-space: nowrap; opacity: .8; }

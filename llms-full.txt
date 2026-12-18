@@ -268,6 +268,26 @@ Shortlist hub: https://www.getpickforme.com/air-fryers/
   Amazon ASIN: B0HB7JBX3B
   Page: https://www.getpickforme.com/product/bosch-series-4-double-flex/
 
+- VonShef Pizza Drawer 10-in-1
+  The cheapest honest answer to pizza night. £109.99 buys an 8.5L basket plus a flat 12-inch drawer - buy it for the flat shelf, not for a second full-size zone.
+  Type: Stacked dual air fryer with flat pizza drawer
+  Key spec: 8.5L square basket + 1.5L flat drawer that takes a 12" pizza whole · 2100W · 40-200°C · 10 presets · Sync Finish · viewing window and internal light on both drawers · folding handle · basket, pizza tray and crisping tray all dishwasher safe
+  Price band: mid (check Amazon.co.uk for today's price)
+  Buy it if: The thing your air fryer cannot do is anything flat. A shop pizza, a tray of brownies, four slices of garlic bread, a quiche: in a normal dual-basket they come out bent, half-cooked or cut in two. This stacks a flat 12-inch drawer under an 8.5L basket, so the pizza goes in whole while chips or wings run above it, and Sync Finish lands both at the same time. It is also stacked rather than side by side, so it eats worktop depth instead of worktop width.
+  Skip it if: You want two full portions at once. The lower drawer is 1.5L - a tray, not a second basket - so this is one big basket plus a flat shelf, not a true dual. Anyone feeding five from two independent zones wants the <a href="/product/ninja-af400uk/">Ninja AF400UK</a> instead. It is also a tall machine, so measure the gap under your wall units before you buy.
+  Amazon ASIN: B0HJ8S834V
+  Page: https://www.getpickforme.com/product/vonshef-pizza-drawer-10in1/
+
+- Instant Pot Vortex VersaZone 12L
+  The convertible to buy when it is capacity you actually want. At £199.99 nothing else here opens into a single 12L chamber, and the coating is PFAS-free - just do not buy it to cook for two.
+  Type: Convertible single/dual air fryer
+  Key spec: 12L as one chamber or two 6L zones · 8-in-1: air fry, roast, grill, bake, dehydrate, reheat, SyncCook, SyncFinish · PFAS-free ceramic coating · ClearCook window with internal light · all cooking parts dishwasher safe
+  Price band: premium (check Amazon.co.uk for today's price)
+  Buy it if: You keep running out of room in one direction only. A whole chicken, a full tray of roast potatoes, a joint: those need one big space, and most dual-baskets cap a single zone at about 5L. Pull the divider and this is 12 litres in one go, which is more than the Ninja FlexDrawer's 10.4L or the Breville Halo Flexi's 11L. Put the divider back and it is two honest 6L zones. The ceramic coating also matters if PFAS is the reason you have been putting off replacing an old air fryer.
+  Skip it if: You cook for one or two. Twelve litres is a lot of metal to heat for two chicken thighs, and the <a href="/product/ninja-af140uk/">Ninja AF140UK</a> does that job for a quarter of the money. Instant Pot's UK support is also the thinnest of the big names here - two of its other listings have gone quiet on Amazon in the last month - so if the after-sales line is what you are paying for, Ninja is the duller, safer buy.
+  Amazon ASIN: B0G96QJ9T7
+  Page: https://www.getpickforme.com/product/instant-vortex-versazone-12l/
+
 ## Cordless vacuums
 Shortlist hub: https://www.getpickforme.com/cordless-vacuums/
 
@@ -764,6 +784,16 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Amazon ASIN: B0F4X6QFSD
   Page: https://www.getpickforme.com/product/xiaomi-h40-self-empty/
 
+- dreame L40 Ultra AE
+  Hot-water mop washing for under £300. At £283 the L40 Ultra AE is the cheapest station here that washes the pad in 75°C water and dries it - the feature that decides whether a mopping robot is still pleasant to own in six months.
+  Type: Robot vacuum + mop (hot-water auto-wash station)
+  Key spec: 19,000Pa · TriCut brush that cuts hair as it collects, plus a liftable rubber brush · MopExtend arm for edges and furniture legs · 3DAdapt obstacle avoidance (120 object types) · PowerDock: auto-empty for up to 100 days, 75°C hot-water mop wash, hot-air drying, self-cleaning washboard
+  Price band: mid (check Amazon.co.uk for today's price)
+  Buy it if: You want the full hands-off station without paying flagship money. The dividing line in robot vacuums is not suction, it is what the dock does with the dirty mop pad: cold-water stations smear grease around, and 75°C washing plus hot-air drying is what stops the dock smelling by February. Here that comes in at under £300. The TriCut brush is the other half of it - it cuts long hair while it collects, so the weekly scissors job largely goes away.
+  Skip it if: Your floors are mostly carpet. At 19,000Pa this is mid-table for pile, and the <a href="/product/eufy-omni-c30/">eufy Omni C30</a> brings 35,000Pa and a mop under real downward pressure for £479. Skip it too if you have nowhere to plumb or park a full-size station: the PowerDock is a tall unit that needs its own corner, and the "AE" is a market-specific trim, so accessories can be fiddlier to source than for the L10s.
+  Amazon ASIN: B0FJ2FWR8B
+  Page: https://www.getpickforme.com/product/dreame-l40-ultra-ae/
+
 ## Dehumidifiers
 Shortlist hub: https://www.getpickforme.com/dehumidifiers/
 
@@ -986,3 +1016,13 @@ Shortlist hub: https://www.getpickforme.com/dehumidifiers/
   Skip it if: The damp is in a normal heated house. A desiccant uses more electricity per litre than a compressor, so for a 2-3 bed home at 18°C you want the <a href="/product/meaco-arete-one-25l/">Meaco Arete One 25L</a> or the <a href="/product/pro-breeze-20l/">Pro Breeze 20L</a> instead. Eight litres a day is also a one-room figure, not a whole-house one.
   Amazon ASIN: B0060MY2KQ
   Page: https://www.getpickforme.com/product/meaco-dd8l-junior/
+
+- MeacoDry ABC 10L
+  The sensible Meaco. At £129.99 you get the laundry mode, the humidistat and the 35dB quietness, and you give up the app and the extra litres - for one or two rooms that is the right trade.
+  Type: Compressor dehumidifier
+  Key spec: 10L/day · 35dB, Quiet Mark awarded · about 3p an hour to run at 24.5p/kWh · one-button laundry mode that runs six hours then stops · digital humidistat with target humidity · 2.6L tank with auto-off · hose spout for continuous drainage · 24h timer, child lock, auto-defrost · 2-year warranty
+  Price band: budget (check Amazon.co.uk for today's price)
+  Buy it if: You want the brand that the damp-and-mould crowd actually recommends, in a flat or a two-bed house, without spending £180. This is the plain one: no app, no fancy screen, one button for laundry mode and a humidistat that shuts the machine off when the room hits target. The 35dB figure is the reason it earns its keep in a bedroom - most dehumidifiers at this money sit in the mid-40s, which is the difference between background noise and a thing you switch off to watch television.
+  Skip it if: The damp room is cold, or it is big. Ten litres a day is a one-or-two-room figure, so a whole 3-bed with condensation on every window wants the <a href="/product/meaco-arete-one-25l/">Arete One 25L</a>; and in a garage or conservatory below about 10°C a compressor ices up and a desiccant like the <a href="/product/ecoair-dd1/">EcoAir DD1</a> keeps working. The laundry mode is also a fixed six hours, with no way to extend it in one press.
+  Amazon ASIN: B07DFPH8PD
+  Page: https://www.getpickforme.com/product/meacodry-abc-10l/
