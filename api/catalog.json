@@ -1184,8 +1184,8 @@
           "id": "xiaomi-h40-self-empty",
           "name": "Xiaomi H40 with Self-Empty Station",
           "brand": "Xiaomi",
-          "type": "Robot vacuum (self-emptying dock)",
-          "key_spec": "10,000Pa · LDS laser mapping · 4L bag, up to 90 days · 32.6cm dock · anti-tangle brush",
+          "type": "Robot vacuum + mop (self-emptying dock)",
+          "key_spec": "10,000Pa · LDS laser mapping · 210ml water tank, three flow levels · 4L bag, up to 90 days · 32.6cm dock · anti-tangle brush",
           "price_band": "budget",
           "price": 155.99,
           "priceCurrency": "GBP",
@@ -1193,8 +1193,8 @@
           "priceSource": "Amazon partner API",
           "soldBy": "Amazon",
           "asin": "B0F4X6QFSD",
-          "buy_it_if": "You want the hands-off part of a robot vacuum and none of the plumbing. This one vacuums and empties itself into a 4L bag, and that is all it does - no clean water tank, no dirty water tank, no mop pad left damp in a dock. The station is 32.6cm across, which is why it fits beside a radiator or under a console table where an omni base simply will not go.",
-          "skip_it_if": "You wanted the floors washed. There is no mop here at all, so if sticky kitchen floors are the reason you are shopping, the <a href=\"/product/tapo-rv30-max-plus-gen2/\">Tapo RV30 Max Plus Gen 2</a> adds a mop for about the same money. Thick rugs and high thresholds are also not its ground: 10,000Pa is real suction, but a budget chassis still gets beached.",
+          "buy_it_if": "You want the hands-off part of a robot vacuum without an omni base taking over a corner. This one vacuums, mops with a 210ml tank at three flow levels, and empties its dust into a 4L bag the station holds for weeks. The station is 32.6cm across, which is why it fits beside a radiator or under a console table where a full omni base simply will not go.",
+          "skip_it_if": "You want the mop looked after for you. It mops, but the station only empties dust: the pad is yours to rinse and dry, and the 210ml tank runs dry before a two-bedroom flat is finished, so this is wiping rather than washing. For a floor that needs a proper scrub, a station that washes the pad starts at the <a href=\"/product/tapo-rv50-omni/\">Tapo RV50 Omni</a>. Thick rugs and high thresholds are also not its ground: 10,000Pa is real suction, but a budget chassis still gets beached.",
           "url": "https://www.getpickforme.com/product/xiaomi-h40-self-empty/"
         },
         {
