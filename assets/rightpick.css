@@ -615,6 +615,12 @@ section{padding:34px 0}section.tight{padding:18px 0}
 .buy-note{font-size:12px;line-height:1.5;color:var(--muted);margin:10px 0 0;padding-left:22px;position:relative}
 .buy-note:before{content:"";position:absolute;left:0;top:1px;width:15px;height:15px;border-radius:50%;background:var(--fit-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%231f8a5b' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 8.5l3.2 3.2L13 5'/%3E%3C/svg%3E") center/9px no-repeat}
 .buy-note b{color:var(--ink-2)}
+/* 19/12/2026. La nota sotto il prezzo aveva SEMPRE una spunta verde. Quando
+   diceva "controlliamo il prezzo a mano" era solo strana; da quando dice che
+   il prezzo non viene da una lettura di oggi, e a volte che non si puo'
+   pagare, una spunta verde afferma il contrario del testo che accompagna.
+   La variante .buy-note-attesa mette un punto interrogativo grigio. */
+.buy-note.buy-note-attesa:before{background:var(--line) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%237a8394' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5.6 5.6a2.5 2.5 0 1 1 3 3.3V11'/%3E%3Ccircle cx='8' cy='13.2' r='.8' fill='%237a8394' stroke='none'/%3E%3C/svg%3E") center/10px no-repeat}
 
 /* ---- pulsante "metti da parte" sulle card ---- */
 .psave{position:absolute;right:8px;bottom:8px;z-index:3;width:34px;height:34px;border-radius:50%;background:#fff;border:1px solid var(--line);box-shadow:0 2px 8px rgba(16,24,40,.14);color:var(--ink);font-size:20px;font-weight:400;line-height:1;display:grid;place-items:center;cursor:pointer;transition:.14s}
