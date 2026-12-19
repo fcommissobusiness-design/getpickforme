@@ -695,7 +695,7 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Page: https://www.getpickforme.com/product/tapo-rv30-max-plus-gen2/
 
 - Tapo RV30 Max Plus
-  The hands-off robot that also wipes. A LiDAR-mapping, self-emptying vacuum at around £279 with a damp mop pad on the back - treat it as a vacuum first and the mop as a bonus, and know that it was a £80-cheaper machine earlier in the year.
+  The hands-off robot that also wipes. A LiDAR-mapping, self-emptying vacuum at around £279 with a damp mop pad on the back - treat it as a vacuum first and the mop as a bonus, and know that it was a £129-cheaper machine earlier in the year.
   Type: Robot vacuum + mop (self-emptying dock)
   Key spec: 5,300Pa · LiDAR + IMU navigation · 3L auto-empty dock (~2 months) · app + Alexa/Google · 22mm climbing
   Price band: budget (check Amazon.co.uk for today's price)
@@ -903,7 +903,7 @@ Shortlist hub: https://www.getpickforme.com/dehumidifiers/
   Key spec: 25L/day · 40dB whisper mode · H13 HEPA · 4.8L front-loading tank · 5-year warranty
   Price band: premium (check Amazon.co.uk for today's price)
   Buy it if: You have a big or very damp house (3-5 bedrooms, cold walls, condensation on windows every morning) and want ONE unit that silently handles everything, built to last.
-  Skip it if: You have a flat or a single damp room. This is overkill at £299; the Pro Breeze 12L or 20L does the job for a lot less.
+  Skip it if: You have a flat or a single damp room. This is overkill at £299.99; the Pro Breeze 12L or 20L does the job for a lot less.
   Amazon ASIN: B093TLCDVC
   Page: https://www.getpickforme.com/product/meaco-arete-one-25l/
 
@@ -912,8 +912,8 @@ Shortlist hub: https://www.getpickforme.com/dehumidifiers/
   Type: Compressor dehumidifier + H13 HEPA purifier
   Key spec: 12L/day · 35dB night mode · H13 HEPA air purifier · 2.5L front-loading tank · 5-year warranty · laundry mode · child lock
   Price band: mid-to-premium (check Amazon.co.uk for today's price)
-  Buy it if: You have a 1-2 bed flat or a smaller UK home (up to ~50m²), and you want the Meaco quality (ultra-quiet, HEPA purifier, 5-year warranty) without paying £299 for the 25L flagship which would be overkill for your space.
-  Skip it if: You have a 3-5 bed house with cold walls and streaming windows every morning — 12L/day won't keep up, stretch to the Arete One 25L. Or you have a single damp bedroom corner — the Pro Breeze 12L does the job for £61 less.
+  Buy it if: You have a 1-2 bed flat or a smaller UK home (up to ~50m²), and you want the Meaco quality (ultra-quiet, HEPA purifier, 5-year warranty) without paying £299.99 for the 25L flagship which would be overkill for your space.
+  Skip it if: You have a 3-5 bed house with cold walls and streaming windows every morning — 12L/day won't keep up, stretch to the Arete One 25L. Or you have a single damp bedroom corner — the Pro Breeze 12L does the job for £82 less.
   Amazon ASIN: B09TBKCCSS
   Page: https://www.getpickforme.com/product/meaco-arete-one-12l/
 
@@ -1018,7 +1018,7 @@ Shortlist hub: https://www.getpickforme.com/dehumidifiers/
   Page: https://www.getpickforme.com/product/meaco-dd8l-junior/
 
 - MeacoDry ABC 10L
-  The sensible Meaco. At £129.99 you get the laundry mode, the humidistat and the 35dB quietness, and you give up the app and the extra litres - for one or two rooms that is the right trade.
+  The sensible Meaco. At £99.99 you get the laundry mode, the humidistat and the 35dB quietness, and you give up the app and the extra litres - for one or two rooms that is the right trade.
   Type: Compressor dehumidifier
   Key spec: 10L/day · 35dB, Quiet Mark awarded · about 3p an hour to run at 24.5p/kWh · one-button laundry mode that runs six hours then stops · digital humidistat with target humidity · 2.6L tank with auto-off · hose spout for continuous drainage · 24h timer, child lock, auto-defrost · 2-year warranty
   Price band: budget (check Amazon.co.uk for today's price)
