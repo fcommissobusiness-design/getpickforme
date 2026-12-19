@@ -334,23 +334,6 @@
           "url": "https://www.getpickforme.com/product/philips-4000-stacked-dual/"
         },
         {
-          "id": "hamilton-beach-visioncook-11l",
-          "name": "Hamilton Beach VisionCook 11L Dual",
-          "brand": "Hamilton Beach",
-          "type": "Dual-basket",
-          "key_spec": "11L (two 5.5L zones) · 2400W · lit vision windows · 10 presets · Match Cook + Smart Finish · 2 racks, 2 baskets, 2 drip trays included",
-          "price_band": "budget-to-mid",
-          "price": null,
-          "priceCurrency": null,
-          "priceAsOf": null,
-          "priceSource": "editorial guide price, not read from Amazon",
-          "soldBy": null,
-          "asin": "B0D3M9LRN2",
-          "buy_it_if": "You want to watch the food cook through a window, feed a family of five or six, and not pay a premium. It comes with racks and trays in the box.",
-          "skip_it_if": "You need it quiet. With both zones running it's genuinely loud - the one thing owners warn about most.",
-          "url": "https://www.getpickforme.com/product/hamilton-beach-visioncook-11l/"
-        },
-        {
           "id": "cosori-dualblaze-86l",
           "name": "Cosori DualBlaze 8.6L TwinFry",
           "brand": "Cosori",
@@ -545,23 +528,6 @@
           "url": "https://www.getpickforme.com/product/dreame-r20/"
         },
         {
-          "id": "halo-capsule-x",
-          "name": "Halo Capsule X Pets",
-          "brand": "Halo",
-          "type": "Cordless stick (bagged)",
-          "key_spec": "Bagged · 2.6kg · HEPA · Which? Best Buy 2025",
-          "price_band": "mid",
-          "price": null,
-          "priceCurrency": null,
-          "priceAsOf": null,
-          "priceSource": "editorial guide price, not read from Amazon",
-          "soldBy": null,
-          "asin": "B0CVH4GQPR",
-          "buy_it_if": "You're sick of washing filters and emptying a dusty bin; the sealed bag is cleaner and better for allergies and pet hair.",
-          "skip_it_if": "You want the full quoted runtime from one battery, or the very lightest stick; usable runtime is nearer 25 minutes and it's an average 2.6kg.",
-          "url": "https://www.getpickforme.com/product/halo-capsule-x/"
-        },
-        {
           "id": "shark-powerdetect-clean-empty",
           "name": "Shark PowerDetect Clean & Empty",
           "brand": "Shark",
@@ -747,23 +713,6 @@
           "buy_it_if": "You want a real Dyson without V15 money. 150AW of suction, the anti-tangle All Floor Cones head and the green dust light, around £259.99.",
           "skip_it_if": "You need genuine whole-home runtime on full power, or an LCD screen and the finest whole-machine HEPA filtration - that's the V12 or V15.",
           "url": "https://www.getpickforme.com/product/dyson-v10-konical/"
-        },
-        {
-          "id": "ultenic-u18-pro",
-          "name": "Ultenic U18 Pro",
-          "brand": "Ultenic",
-          "type": "Cordless stick vacuum",
-          "key_spec": "55,000Pa · 600W brushless motor · up to 80 min · 1.8L dust cup · V-shaped anti-tangle roller · self-standing · 3/7 bendable wand · multi-cyclone pre-filtration",
-          "price_band": "budget",
-          "price": null,
-          "priceCurrency": null,
-          "priceAsOf": null,
-          "priceSource": "editorial guide price, not read from Amazon",
-          "soldBy": null,
-          "asin": "B0G4VNL2W9",
-          "buy_it_if": "You want one battery to cover the whole house without a mid-clean break, and you would rather not buy a spare pack - and you do not mind that the trade for it is weight. The wand folds at two points so it slides under a sofa or bed without you kneeling, and it stands upright on its own when you let go - which sounds like a gimmick until you have hunted for somewhere to lean a vacuum mid-job.",
-          "skip_it_if": "You want something light. At 3.34kg this is one of the heaviest sticks we list, and 80 minutes of runtime is part of why - that is a big battery to hold up. If you have wrists or shoulders that complain, or stairs to carry it up, buy on weight instead and accept a shorter run.",
-          "url": "https://www.getpickforme.com/product/ultenic-u18-pro/"
         },
         {
           "id": "proscenic-p20",
