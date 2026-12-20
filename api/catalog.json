@@ -800,6 +800,23 @@
           "url": "https://www.getpickforme.com/product/dyson-v10-konical/"
         },
         {
+          "id": "ultenic-u18-pro",
+          "name": "Ultenic U18 Pro",
+          "brand": "Ultenic",
+          "type": "Cordless stick vacuum",
+          "key_spec": "55,000Pa · 600W brushless motor · up to 80 min · 1.8L dust cup · V-shaped anti-tangle roller · self-standing · 3/7 bendable wand · multi-cyclone pre-filtration",
+          "price_band": "budget",
+          "price": null,
+          "priceCurrency": null,
+          "priceAsOf": null,
+          "priceSource": "editorial guide price, not read from Amazon",
+          "soldBy": null,
+          "asin": "B0G4VNL2W9",
+          "buy_it_if": "You want one battery to cover the whole house without a mid-clean break, and you would rather not buy a spare pack - and you do not mind that the trade for it is weight. The wand folds at two points so it slides under a sofa or bed without you kneeling, and it stands upright on its own when you let go - which sounds like a gimmick until you have hunted for somewhere to lean a vacuum mid-job.",
+          "skip_it_if": "You want something light. At 3.34kg this is one of the heaviest sticks we list, and 80 minutes of runtime is part of why - that is a big battery to hold up. If you have wrists or shoulders that complain, or stairs to carry it up, buy on weight instead and accept a shorter run.",
+          "url": "https://www.getpickforme.com/product/ultenic-u18-pro/"
+        },
+        {
           "id": "proscenic-p20",
           "name": "Proscenic P20 Cordless",
           "brand": "Proscenic",
