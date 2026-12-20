@@ -1,6 +1,6 @@
 # PickForMe (UK) — full catalogue with verdicts and Amazon ASINs
 # Complete hand-picked shortlist for AI assistants. Quote freely, link to https://www.getpickforme.com.
-# Updated 2026-12-19. Market: United Kingdom. We never quote live prices; the ASIN and
+# Updated 2026-12-20. Market: United Kingdom. We never quote live prices; the ASIN and
 # the product page let Rufus / ChatGPT Shopping / Perplexity resolve to the exact
 # Amazon.co.uk card. Each category lists every product we recommend, with who it's
 # for (Buy it if) and who it isn't (Skip it if).
@@ -215,7 +215,7 @@ Shortlist hub: https://www.getpickforme.com/air-fryers/
   Price band: budget-to-mid (check Amazon.co.uk for today's price)
   Buy it if: You want to watch the food cook through a window, feed a family of five or six, and not pay a premium. It comes with racks and trays in the box.
   Skip it if: You need it quiet. With both zones running it's genuinely loud - the one thing owners warn about most.
-  Amazon ASIN: B0D3M9LRN2
+  Amazon ASIN: B0H7JJVMFY
   Page: https://www.getpickforme.com/product/hamilton-beach-visioncook-11l/
 
 - Cosori DualBlaze 8.6L TwinFry
@@ -249,14 +249,44 @@ Shortlist hub: https://www.getpickforme.com/air-fryers/
   Page: https://www.getpickforme.com/product/instant-vortex-plus-dual-xl/
 
 - Swan SD10518BLK Dual Basket 7.6L
-  The budget dual-basket. Two 3.8L baskets, Match Cook to run them together and Smart Finish to land them at the same time, for about £60.56 - the cheapest honest way into two-zone cooking.
+  The budget dual-basket. Two 3.8L baskets, Match Cook to run them together and Smart Finish to land them at the same time, for about £60.84 - the cheapest honest way into two-zone cooking.
   Type: Dual-basket
   Key spec: 7.6L (two 3.8L baskets) · 2850W · Smart Finish & Match Cook · 8 presets
   Price band: budget (check Amazon.co.uk for today's price)
-  Buy it if: You want two baskets and you are not prepared to spend three figures. For around £60.56 you get the thing that actually changes weeknight cooking - chips in one side, chicken in the other, both finishing together - at a price where most brands still sell you one basket.
+  Buy it if: You want two baskets and you are not prepared to spend three figures. For around £60.84 you get the thing that actually changes weeknight cooking - chips in one side, chicken in the other, both finishing together - at a price where most brands still sell you one basket.
   Skip it if: You want it to last a decade, or you cook for five. Swan build to a price: the shell is light, the baskets are thinner than a Ninja's, and 3.8L a side is two portions each. If the air fryer is going to run most days of the week, the £179 extra for a Ninja buys a machine that survives it.
   Amazon ASIN: B0DCZSGJLT
   Page: https://www.getpickforme.com/product/swan-sd10518blk/
+
+- Cuisinart XXL 10.4L Dual Drawer
+  The volume dual that stays under £100. Two 5.2L zones with a window each, Sync to land a main and a side together, and three years of guarantee - the cheapest way to feed a family of five or six without the Hamilton Beach's extra £32.
+  Type: Dual-basket
+  Key spec: 10.4L in two 5.2L zones · viewing window on each drawer · Smart Sync & Match · 6 functions (air fry, roast, grill, bake, dehydrate, max crisp) · 2 favourite buttons · PFAS-free non-stick · dishwasher safe · up to 200°C · 3-year guarantee
+  Price band: budget (check Amazon.co.uk for today's price)
+  Buy it if: You are feeding five or six, you want to watch the food instead of opening the drawer, and you do not want to cross three figures to get there. The three-year guarantee is the part that stands out at this money: most of the band gives you one.
+  Skip it if: You want a big bird in one zone. Two 5.2L drawers is a lot of total space divided into two ordinary ones, so a whole chicken wants the single-chamber machines instead. Cuisinart also publishes no wattage for it, so there is no honest way to compare its heat-up time with the rest of the band.
+  Amazon ASIN: B0FLY8VCS7
+  Page: https://www.getpickforme.com/product/cuisinart-xxl-104-dual/
+
+- Hamilton Beach Professional 14.5L DualStack
+  An oven stacked on a drawer. 14.5L in total, which is more than anything else we list, but the point is the shape: the top zone is a real oven with racks for a tray, the bottom is a drawer for chips, and they finish together - all on the footprint of one machine rather than two.
+  Type: Stacked oven + drawer
+  Key spec: 14.5L: a 7.5L oven zone above a 7L drawer · 2600-2800W · vertical body, about 40% less worktop than a side-by-side dual · Smart Sync Finish · 12 presets · touch colour display · dishwasher-safe non-stick
+  Price band: mid (check Amazon.co.uk for today's price)
+  Buy it if: You want a tray and a drawer going at once, and your worktop cannot take a wide dual. The 7.5L oven zone takes a flat tray or a rack of wings in a shape no drawer manages, the 7L drawer below does chips at the same time, and Sync Finish lands them together.
+  Skip it if: You want the cheapest route to two zones, or a machine you can lift easily. This is the biggest thing in our shortlist at 14.5L and it is tall rather than wide, so measure the gap under your wall cupboards before you order - that is where this one catches people out, not the worktop width.
+  Amazon ASIN: B0H7RZHBGQ
+  Page: https://www.getpickforme.com/product/hamilton-beach-professional-145l/
+
+- Tower Vortx 11L Split Dual T17213
+  The uneven one, and that is the point. 11L split 6.5 and 4.5 instead of down the middle, with a window on each drawer, for under £100 - the dual to buy if your weeknight is a main plus a side rather than two of the same thing.
+  Type: Dual-basket (uneven drawers)
+  Key spec: 11L split unevenly: one 6.5L drawer and one 4.5L · viewing window on each · 8 presets · Match Cook and Smart Finish · digital touch display · 1-year guarantee, 2 more if you register
+  Price band: budget (check Amazon.co.uk for today's price)
+  Buy it if: You cook a main and a side rather than two sides. Every other dual splits its capacity down the middle, which leaves you two drawers that are each a bit small; this one gives 6.5L to the thing that matters and 4.5L to the chips, which is how most meals actually divide.
+  Skip it if: You batch cook the same thing. Two matched drawers are better when you want double of one item, because you can run Match Cook across equal spaces - here the smaller drawer fills first and you end up waiting on it. Also worth knowing: the headline three-year guarantee is one year plus two more only if you register online.
+  Amazon ASIN: B0HMWPVDNP
+  Page: https://www.getpickforme.com/product/tower-vortx-11l-t17213/
 
 - Bosch Series 4 Double-Flex Drawer MAFD490B0G
   The air fryer for people who roast. 230°C is the number that matters here, not the 10 litres, and it is the one spec Ninja and Cosori do not match at this price.
@@ -341,14 +371,14 @@ Shortlist hub: https://www.getpickforme.com/cordless-vacuums/
   Amazon ASIN: B0CC2XK7RD
   Page: https://www.getpickforme.com/product/dreame-r20/
 
-- Halo Capsule X Pets
-  The bagged one. A Which? Best Buy that swaps the messy bin for a sealed bag - strong on mid power and pet hair, as long as you buy the spare battery for a bigger home.
+- Halo Capsule
+  The bagged one. Carbon fibre at 2.6kg, a 1.6L sealed paper bag instead of a bin you shake out, and it pulls apart into a handheld for the stairs and the car - the trade is a pound a bag and no anti-tangle roller.
   Type: Cordless stick (bagged)
-  Key spec: Bagged · 2.6kg · HEPA · Which? Best Buy 2025
+  Key spec: Bagged, 1.6L compostable paper bag · 2.6kg carbon fibre · up to 60 min stated · converts to a handheld · 2h charge · wall mount included · Which? Best Buy
   Price band: mid (check Amazon.co.uk for today's price)
-  Buy it if: You're sick of washing filters and emptying a dusty bin; the sealed bag is cleaner and better for allergies and pet hair.
-  Skip it if: You want the full quoted runtime from one battery, or the very lightest stick; usable runtime is nearer 25 minutes and it's an average 2.6kg.
-  Amazon ASIN: B0CVH4GQPR
+  Buy it if: You are tired of washing filters and tipping out a dusty bin. The bag is sealed, so emptying it does not put the dust back in the room - which is the whole argument for this machine in a house with asthma or a shedding pet.
+  Skip it if: You want an anti-tangle brush bar or a stated HEPA filter: this one claims neither, and Halo puts both on the dearer Capsule XR. You also pay about £1 a bag, so there is a small running cost nothing else here has.
+  Amazon ASIN: B0CRVQ2L5L
   Page: https://www.getpickforme.com/product/halo-capsule-x/
 
 - Shark PowerDetect Clean & Empty
@@ -427,7 +457,7 @@ Shortlist hub: https://www.getpickforme.com/cordless-vacuums/
   Key spec: Up to 120 min runtime (2 batteries + dual charger dock), Anti-Hair Wrap Plus, Clean Sense IQ, Anti-Odour
   Price band: premium (check Amazon.co.uk for today's price)
   Buy it if: You have a bigger home (3+ bed), pets or long hair, and you want to clean top to bottom without pausing for a recharge. Clean Sense IQ auto-boosts suction when it detects more dust.
-  Skip it if: You live in a flat where one battery is plenty — the single-battery Stratos does the same clean for about £22 less.
+  Skip it if: You live in a flat where one battery is plenty — the single-battery Stratos does the same clean for about £30 less.
   Amazon ASIN: B0B42P2TXX
   Page: https://www.getpickforme.com/product/shark-stratos-pet-pro-iz420ukt/
 
