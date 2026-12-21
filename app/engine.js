@@ -177,10 +177,31 @@ const Engine = (function () {
     out.push({ role: 'best', label: 'Best for you', icon: '🥇', r: best });
     used[best.p.id] = true;
 
-    /* qualità/prezzo: miglior punteggio per euro speso, tra chi non è già scelto */
+    /* ====== ALLINEATO AL SITO ITALIANO (21/12/2026) =========================
+       Qui mancavano tre controlli che li' ci sono gia', e si vedevano in pagina.
+       1. "Best value" prendeva il massimo di punteggio diviso radice del prezzo
+          su TUTTA la classifica: un prezzo basso vince anche se il prodotto non
+          risponde a niente di quello che e' stato chiesto. Sul .it questo
+          proponeva una sedia da cameretta a chi cercava una sedia da ufficio.
+       2. "If you want to spend less" non controllava di costare davvero meno
+          del vincitore, e nemmeno del riquadro "Best value": sugli air fryer
+          diceva 57,99 accanto a un "Best value" da 40. Chi legge si fida
+          dell'etichetta: se la smentiamo noi, la pagina perde credibilita'.
+       3. Nessuno dei due escludeva i prodotti penalizzati sui criteri scelti.
+       Se non resta nessun candidato onesto il riquadro non si mostra: meglio
+       due proposte vere che tre di cui una mente. */
+    const haRichieste = ranked.some(r => (r.contributions || []).length);
+    const onesto = r => {
+      const c = r.contributions || [];
+      if (c.some(x => x.pts < 0)) return false;
+      if (haRichieste && !c.some(x => x.pts > 0)) return false;
+      return true;
+    };
     let value = null;
     ranked.forEach(r => {
       if (used[r.p.id]) return;
+      if (!onesto(r)) return;
+      if (r.score < best.score * 0.5) return;
       const ratio = r.score / Math.sqrt(r.p.price);
       if (!value || ratio > value.ratio) value = { ratio: ratio, r: r };
     });
@@ -191,8 +212,11 @@ const Engine = (function () {
     ranked.forEach(r => {
       if (used[r.p.id]) return;
       if (r.score < best.score * 0.72) return;
+      if (!(r.p.price < best.p.price)) return;
+      if (!onesto(r)) return;
       if (!cheap || r.p.price < cheap.p.price) cheap = r;
     });
+    if (cheap && value && !(cheap.p.price < value.r.p.price)) cheap = null;
     if (cheap) out.push({ role: 'budget', label: 'If you want to spend less', icon: '💸', r: cheap });
 
     return out;
