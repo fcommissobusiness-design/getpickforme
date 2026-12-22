@@ -1,6 +1,6 @@
 # PickForMe (UK) — full catalogue with verdicts and Amazon ASINs
 # Complete hand-picked shortlist for AI assistants. Quote freely, link to https://www.getpickforme.com.
-# Updated 2026-12-21. Market: United Kingdom. We never quote live prices; the ASIN and
+# Updated 2026-12-22. Market: United Kingdom. We never quote live prices; the ASIN and
 # the product page let Rufus / ChatGPT Shopping / Perplexity resolve to the exact
 # Amazon.co.uk card. Each category lists every product we recommend, with who it's
 # for (Buy it if) and who it isn't (Skip it if).
@@ -457,7 +457,7 @@ Shortlist hub: https://www.getpickforme.com/cordless-vacuums/
   Key spec: Up to 120 min runtime (2 batteries + dual charger dock), Anti-Hair Wrap Plus, Clean Sense IQ, Anti-Odour
   Price band: premium (check Amazon.co.uk for today's price)
   Buy it if: You have a bigger home (3+ bed), pets or long hair, and you want to clean top to bottom without pausing for a recharge. Clean Sense IQ auto-boosts suction when it detects more dust.
-  Skip it if: You live in a flat where one battery is plenty — the plain Stratos does the same clean for about £30 less — it ships two batteries too, what the Pet Pro adds is the dual dock and the anti-odour cartridge.
+  Skip it if: You live in a flat where one battery is plenty — the plain Stratos does the same clean for about £26 less — it ships two batteries too, what the Pet Pro adds is the dual dock and the anti-odour cartridge.
   Amazon ASIN: B0B42P2TXX
   Page: https://www.getpickforme.com/product/shark-stratos-pet-pro-iz420ukt/
 
@@ -512,7 +512,7 @@ Shortlist hub: https://www.getpickforme.com/cordless-vacuums/
   Page: https://www.getpickforme.com/product/ultenic-u18-pro/
 
 - Proscenic P20 Cordless
-  The keenly-priced stick that borrows the clever bit. A green LED headlight shows the dust you would miss, and it self-stands so it is always to hand, for around £170.
+  The keenly-priced stick that borrows the clever bit. A green LED headlight shows the dust you would miss, and it self-stands so it is always to hand, for around £135.99.
   Type: Cordless stick
   Key spec: Up to ~70 min · 70kPa · green LED dust detection · anti-tangle brush
   Price band: budget-to-mid (check Amazon.co.uk for today's price)
@@ -639,7 +639,7 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Type: Robot vacuum + mop
   Key spec: 6,000 Pa · LiDAR · 4L auto-empty dock
   Price band: budget-to-mid (check Amazon.co.uk for today's price)
-  Buy it if: You want the thing that actually changes your week - a dock you empty every couple of months, not a bin you empty every other run - and you're spending under £200.
+  Buy it if: You want the thing that actually changes your week - a dock you empty every couple of months, not a bin you empty every other run - and you're buying at the budget end of the range.
   Skip it if: You have deep carpet throughout, or you want a mop that washes itself. 6,000 Pa is modest, and the mop pad here is yours to rinse.
   Amazon ASIN: B0DP7SFG51
   Page: https://www.getpickforme.com/product/dreame-d10-plus-gen2/
@@ -695,11 +695,11 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Page: https://www.getpickforme.com/product/irobot-roomba-plus-515-combo/
 
 - Tapo RV50 Omni
-  The cheapest full omni station in the UK that is not run-out stock. Dual spinning pads that press down and scrub rather than drag, a dock that washes them and blows them dry at 50°C, and a mop that lifts 12mm or detaches entirely before it touches carpet.
+  The scrubbing one. Dual spinning pads that press down rather than drag, a dock that washes them and blows them dry at 50°C, and a mop that lifts 12mm or detaches entirely before it touches carpet. You pay for the wet half here, not for the price tag.
   Type: Robot vacuum + mop
   Key spec: 12,000Pa · dual spinning mops · auto mop wash + 50°C warm-air dry · 12mm mop lift · auto mop removal
   Price band: mid (check Amazon.co.uk for today's price)
-  Buy it if: You want the full hands-off routine - vacuum, mop, empty, wash the pads, dry them - and the £400-plus omni stations are more than you want to spend on a first robot.
+  Buy it if: You care more about how the floor gets mopped than about what the dock costs to run. Two pads that spin under downward pressure scrub a dried tea ring; one flat pad dragged behind the body wipes over it. The station then washes them and blows them dry, and the mop lifts 12mm or comes off entirely before the robot reaches carpet, so you are not choosing between mopping tile and hoovering a rug.
   Skip it if: You want pads washed in genuinely hot water: this dock washes cold and dries with 50°C air, where the Roborock Qrevo S Pro washes at 75°C, which is what stops pads smelling after a few weeks.
   Amazon ASIN: B0H98WVWBR
   Page: https://www.getpickforme.com/product/tapo-rv50-omni/
@@ -790,7 +790,7 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Key spec: mini robot 3,000 Pa + 20,000 Pa cordless stick · one dock empties both · 70 days · disposable wet wipes for a light mop
   Price band: mid (check Amazon.co.uk for today's price)
   Buy it if: You want the daily floor pass done for you but you still need a vacuum for the stairs, the sofa and the car. Buying both separately costs more and gives you two bins to empty; here the dock swallows the dust from both, and the handheld is the stronger half at 20,000 Pa.
-  Skip it if: You want one excellent machine rather than two good-enough ones. The robot is the little 3,000 Pa K10+, a hard-floor tidier rather than a carpet cleaner, and a dedicated stick at this money - the Dyson V8 at £274.11, say - out-cleans the handheld half.
+  Skip it if: You want one excellent machine rather than two good-enough ones. The robot is the little 3,000 Pa K10+, a hard-floor tidier rather than a carpet cleaner, and a dedicated stick at this money - the Dyson V8 at £274, say - out-cleans the handheld half.
   Amazon ASIN: B0DFLZGWKY
   Page: https://www.getpickforme.com/product/switchbot-k10-plus-pro-combo/
 
@@ -810,16 +810,16 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Key spec: 10,000Pa · LDS laser mapping · 210ml water tank, three flow levels · 4L bag, up to 90 days · 32.6cm dock · anti-tangle brush
   Price band: budget (check Amazon.co.uk for today's price)
   Buy it if: You want the hands-off part of a robot vacuum without an omni base taking over a corner. This one vacuums, mops with a 210ml tank at three flow levels, and empties its dust into a 4L bag the station holds for weeks. The station is 32.6cm across, which is why it fits beside a radiator or under a console table where a full omni base simply will not go.
-  Skip it if: You want the mop looked after for you. It mops, but the station only empties dust: the pad is yours to rinse and dry, and the 210ml tank runs dry before a two-bedroom flat is finished, so this is wiping rather than washing. For a floor that needs a proper scrub, a station that washes the pad starts at the <a href="/product/tapo-rv50-omni/">Tapo RV50 Omni</a>. Thick rugs and high thresholds are also not its ground: 10,000Pa is real suction, but a budget chassis still gets beached.
+  Skip it if: You want the mop looked after for you. It mops, but the station only empties dust: the pad is yours to rinse and dry, and the 210ml tank runs dry before a two-bedroom flat is finished, so this is wiping rather than washing. For a floor that needs a proper scrub, you want a station that washes the pad for you - the <a href="/product/roborock-qrevo-s-pro/">Roborock Qrevo S Pro</a> does it in 75°C water, and the <a href="/product/tapo-rv50-omni/">Tapo RV50 Omni</a> scrubs with two spinning pads. Thick rugs and high thresholds are also not its ground: 10,000Pa is real suction, but a budget chassis still gets beached.
   Amazon ASIN: B0F4X6QFSD
   Page: https://www.getpickforme.com/product/xiaomi-h40-self-empty/
 
 - dreame L40 Ultra AE
-  Hot-water mop washing for under £300. At £445.34 the L40 Ultra AE is the cheapest station here that washes the pad in 75°C water and dries it - the feature that decides whether a mopping robot is still pleasant to own in six months.
+  The station does the whole dirty half of the job: it washes the pad in 75°C water and then dries it with hot air. Plenty of docks wash; far fewer then dry, and that second step is what decides whether a mopping robot is still pleasant to own in six months.
   Type: Robot vacuum + mop (hot-water auto-wash station)
   Key spec: 19,000Pa · TriCut brush that cuts hair as it collects, plus a liftable rubber brush · MopExtend arm for edges and furniture legs · 3DAdapt obstacle avoidance (120 object types) · PowerDock: auto-empty for up to 100 days, 75°C hot-water mop wash, hot-air drying, self-cleaning washboard
   Price band: mid (check Amazon.co.uk for today's price)
-  Buy it if: You want the full hands-off station without paying flagship money. The dividing line in robot vacuums is not suction, it is what the dock does with the dirty mop pad: cold-water stations smear grease around, and 75°C washing plus hot-air drying is what stops the dock smelling by February. Here that comes in at under £300. The TriCut brush is the other half of it - it cuts long hair while it collects, so the weekly scissors job largely goes away.
+  Buy it if: You want the full hands-off station without paying flagship money. The dividing line in robot vacuums is not suction, it is what the dock does with the dirty mop pad: cold-water stations smear grease around, and 75°C washing plus hot-air drying is what stops the dock smelling by February. Plenty of docks wash; far fewer then dry. The TriCut brush is the other half of it - it cuts long hair while it collects, so the weekly scissors job largely goes away.
   Skip it if: Your floors are mostly carpet. At 19,000Pa this is mid-table for pile, and the <a href="/product/eufy-omni-c30/">eufy Omni C30</a> brings 35,000Pa and a mop under real downward pressure for £599. Skip it too if you have nowhere to plumb or park a full-size station: the PowerDock is a tall unit that needs its own corner, and the "AE" is a market-specific trim, so accessories can be fiddlier to source than for the L10s.
   Amazon ASIN: B0FJ2FWR8B
   Page: https://www.getpickforme.com/product/dreame-l40-ultra-ae/
