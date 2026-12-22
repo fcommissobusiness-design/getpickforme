@@ -857,3 +857,25 @@ body.modal-open{overflow:hidden}
    non vende al momento (vedi segnaFuoriVendita in build.js). Deve leggersi
    come una nota, non come un avviso: la pagina resta utile, il bottone no. */
 .nosale { font-size: .86em; white-space: nowrap; opacity: .8; }
+
+/* La tabella dei costruttori, con il suo selettore (22/12/2026).
+   La genera bloccoEstrazione() in build.js leggendo data/extraction_rates.json:
+   nessun numero di quella pagina e' scritto a mano. Senza JavaScript il
+   selettore resta inerte e la tabella si legge tutta, che e' il motivo per cui
+   i dati stanno nell'HTML e non in uno script. */
+.extract{margin:22px 0;padding:16px;border:1px solid #e3e6ea;border-radius:12px;background:#fbfcfd}
+.extract p{margin:0 0 10px}
+.ex-pick{display:flex;flex-wrap:wrap;gap:14px;margin:14px 0 8px;font-size:14px;font-weight:600}
+.ex-pick label{display:flex;align-items:center;gap:6px}
+.ex-pick select{padding:6px 8px;border:1px solid #c9ced6;border-radius:8px;background:#fff;font:inherit}
+.ex-out{min-height:20px;margin:0 0 12px;padding:9px 11px;background:#eef6ff;border-left:3px solid #2f6fd0;border-radius:0 6px 6px 0;font-size:14px}
+.ex-out:empty{display:none}
+.ex-tbl{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
+.ex-tbl th,.ex-tbl td{border:1px solid #e3e6ea;padding:7px 9px;text-align:left;white-space:nowrap}
+.ex-tbl thead th{background:#f2f4f7;font-size:13px}
+.ex-tbl tbody th{font-weight:600;background:#fafbfc}
+.ex-tbl .ex-w{display:block;color:#6b7280;font-size:12px;font-weight:400}
+.ex-tbl .ex-na{color:#9aa1ab;font-style:italic}
+.ex-tbl tr.ex-on td,.ex-tbl tr.ex-on th{background:#eef6ff}
+p.ex-src,ul.ex-src{margin:10px 0 0;color:#6b7280;font-size:12.5px}
+ul.ex-src{padding-left:18px}
