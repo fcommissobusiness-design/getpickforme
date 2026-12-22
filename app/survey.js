@@ -241,19 +241,40 @@ window.Survey = (function () {
       body += '<div class="fv-reasons">' + r + '</div>';
     }
 
-    const card = '<article class="fv-prod ' + tone + '"><div class="fv-media">' + media(p) + '</div><div class="fv-b"><h3><a href="' + opts.productUrl(p) + '">' + esc(fullName(p)) + '</a></h3>' + stars(p) + '<div class="fv-fit">' + esc(p.tagline) + '</div>' + priceLine(p) + '<div class="handoff">' + handoff(p) + '<a class="btn btn-quiet" href="' + opts.productUrl(p) + '">Full details</a></div></div></article>';
+    const card = '<article class="fv-prod ' + tone + '"><div class="fv-media">' + media(p) + '</div><div class="fv-b"><h3><a href="' + opts.productUrl(p) + '">' + esc(fullName(p)) + '</a></h3>' + stars(p) + '<div class="fv-fit">' + esc(p.tagline) + '</div>' + priceLine(p) + '<div class="handoff">' + (drop ? '' : handoff(p)) + '<a class="btn btn-quiet" href="' + opts.productUrl(p) + '">Full details</a></div></div></article>';
 
     const altsArr = rs.map(x => x.r.p).filter(q => q.id !== p.id).slice(0, 3);
-    const altsHtml = altsArr.map(q => { const diff = q.price - p.price;
-      const trade = q.tagline;
-      return '<a class="alt" href="' + opts.productUrl(q) + '"><span class="m">' + media(q) + '</span><span><span class="n">' + esc(fullName(q)) + '</span>' + stars(q) + '<span class="t">' + esc(trade) + '</span></span></a>'; }).join('');
+
+    /* THE COMMERCIAL ACTION FOLLOWS THE VERDICT (22/12/2026, found by Astra on
+       the Italian site by walking it as a customer). The Amazon button used to
+       sit on the examined product even when the verdict was "Not for you", so
+       the engine ruled it out and the page still pushed it, while the suitable
+       alternatives had internal links only.
+         For you      -> buy the examined product
+         Might do     -> the examined product AND the best pick, kept distinct
+         Not for you  -> buy the first suitable alternative; the excluded
+                         product's own page stays reachable
+         no alts.     -> invite the reader to change an answer */
+    const altPrim = (!isWinner && altsArr.length) ? altsArr[0] : null;
+    const altResto = altPrim ? altsArr.slice(1) : altsArr;
+
+    const altsHtml = altResto.map(q =>
+      '<a class="alt" href="' + opts.productUrl(q) + '"><span class="m">' + media(q) + '</span><span><span class="n">' + esc(fullName(q)) + '</span>' + stars(q) + '<span class="t">' + esc(q.tagline) + '</span></span></a>').join('');
+
+    const primHtml = altPrim
+      ? '<article class="fv-prod yes"><div class="fv-media">' + media(altPrim) + '</div><div class="fv-b"><h3><a href="' + opts.productUrl(altPrim) + '">' + esc(fullName(altPrim)) + '</a></h3>' + stars(altPrim) + '<div class="fv-fit">' + esc(altPrim.tagline) + '</div>' + priceLine(altPrim) + '<div class="handoff">' + handoff(altPrim) + '<a class="btn btn-quiet" href="' + opts.productUrl(altPrim) + '">Full details</a></div></div></article>'
+      : '';
+
+    const nessuna = (drop && !altPrim)
+      ? '<div class="fv-reasons"><div class="reason meh"><span class="ico">-</span><div><b>No model in this category meets all your answers</b><span>Try changing one answer: widening the budget or dropping one requirement is usually enough.</span></div></div></div>'
+      : '';
 
     let whynot = '';
     ev.dropped.filter(d => d.p.id !== p.id).slice(0, 4).forEach(d => { whynot += '<div class="excl"><div><b>' + esc(fullName(d.p)) + '</b><span class="r hard">' + esc(d.by.reason) + '</span></div><a href="' + opts.productUrl(d.p) + '">details</a></div>'; });
 
     const altTitle = drop ? 'What does suit you, then' : (isWinner ? 'If priorities change' : 'The best pick for you');
-    return '<div class="fverdict ' + tone + '">' + head + '</div>' + body + '<div class="fv-card">' + card + '</div>' +
-      (altsHtml ? '<div class="alts"><h2>' + altTitle + '</h2><div class="altgrid">' + altsHtml + '</div></div>' : '') +
+    return '<div class="fverdict ' + tone + '">' + head + '</div>' + body + '<div class="fv-card">' + card + '</div>' + nessuna +
+      (primHtml || altsHtml ? '<div class="alts"><h2>' + altTitle + '</h2>' + (primHtml ? '<div class="fv-card">' + primHtml + '</div>' : '') + (altsHtml ? '<div class="altgrid">' + altsHtml + '</div>' : '') + '</div>' : '') +
       (whynot ? '<div class="whynot"><h2>Why not the others</h2>' + whynot + '</div>' : '') +
       '<div class="ffoot"><button data-sv="reset">Redo the questions</button></div>';
   }
