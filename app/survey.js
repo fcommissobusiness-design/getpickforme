@@ -167,7 +167,22 @@ window.Survey = (function () {
     const vincoli = Object.keys(st.answers).map(fid => Engine.option(v, fid, st.answers[fid])).filter(o => o && o.must && !gia[o.reason]).map(o => o.reason);
     let ragioni = contr.map(c => '<div class="reason"><span class="ico">✓</span><div><b>' + esc(cap(c.reason)) + '</b><span>Of the models left, it fits this need best.</span></div></div>').join('');
     vincoli.slice(0, 2).forEach(r => { ragioni += '<div class="reason"><span class="ico">✓</span><div><b>' + esc(cap(r)) + '</b><span>It meets the condition you set as a must.</span></div></div>'; });
-    if (!ragioni) ragioni = '<div class="reason"><span class="ico">✓</span><div><b>Overall quality</b><span>You didn\'t set hard limits, so the most solid model in the category wins.</span></div></div>';
+    /* HONESTY ABOUT THE WINNER (22/12/2026), same fix as the Italian site.
+       This branch used to say "You didn't set hard limits" even to people who
+       HAD set them: it was enough that none of the remaining models scored a
+       point on those answers. On the Italian site audit/audit_ruoli.js counts
+       162 of 1,713 combinations where that happens. The pick stays what it is,
+       the most solid of those left; what changes is that the page says so. */
+    if (!ragioni) {
+      const haRisposto = Object.keys(st.answers || {}).length > 0;
+      ragioni = haRisposto
+        ? '<div class="reason"><span class="ico">✓</span><div><b>Overall quality</b><span>None of the models left really stands out on what you asked for, so the most solid one in the category wins.</span></div></div>'
+        : '<div class="reason"><span class="ico">✓</span><div><b>Overall quality</b><span>You didn\'t set hard limits, so the most solid model in the category wins.</span></div></div>';
+    }
+    /* The winner's weak points on what was asked are shown, as they already
+       are for the models behind it. */
+    (win.contributions || []).filter(c => c.pts < 0).sort((a, b) => a.pts - b.pts).slice(0, 2)
+      .forEach(c => { ragioni += '<div class="reason"><span class="ico">!</span><div><b>' + esc(cap('gives ground on ' + c.reason)) + '</b><span>We say it because you asked for it: other models do better on this point, but overall it is still the best of those left.</span></div></div>'; });
     const dietro = ev.ranked.slice(1).filter(r => !rs.some(x => x.r.p.id === r.p.id)).slice(0, 4);
     let whynot = '';
     ev.dropped.slice(0, 5).forEach(d => { whynot += '<div class="excl"><div><b>' + esc(fullName(d.p)) + '</b><span class="r hard">' + esc(d.by.reason) + '</span></div><a href="' + opts.productUrl(d.p) + '">details</a></div>'; });
