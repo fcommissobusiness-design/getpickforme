@@ -1,6 +1,6 @@
 # PickForMe (UK) — full catalogue with verdicts and Amazon ASINs
 # Complete hand-picked shortlist for AI assistants. Quote freely, link to https://www.getpickforme.com.
-# Updated 2026-12-22. Market: United Kingdom. We never quote live prices; the ASIN and
+# Updated 2026-12-23. Market: United Kingdom. We never quote live prices; the ASIN and
 # the product page let Rufus / ChatGPT Shopping / Perplexity resolve to the exact
 # Amazon.co.uk card. Each category lists every product we recommend, with who it's
 # for (Buy it if) and who it isn't (Skip it if).
@@ -259,7 +259,7 @@ Shortlist hub: https://www.getpickforme.com/air-fryers/
   Page: https://www.getpickforme.com/product/swan-sd10518blk/
 
 - Cuisinart XXL 10.4L Dual Drawer
-  The volume dual that stays under £100. Two 5.2L zones with a window each, Sync to land a main and a side together, and three years of guarantee - the cheapest way to feed a family of five or six without the Hamilton Beach's extra £32.
+  The volume dual that stays under £100. Two 5.2L zones with a window each, Sync to land a main and a side together, and three years of guarantee - the cheapest way to feed a family of five or six without the Hamilton Beach's extra £50.
   Type: Dual-basket
   Key spec: 10.4L in two 5.2L zones · viewing window on each drawer · Smart Sync & Match · 6 functions (air fry, roast, grill, bake, dehydrate, max crisp) · 2 favourite buttons · PFAS-free non-stick · dishwasher safe · up to 200°C · 3-year guarantee
   Price band: budget (check Amazon.co.uk for today's price)
@@ -293,7 +293,7 @@ Shortlist hub: https://www.getpickforme.com/air-fryers/
   Type: Dual-basket
   Key spec: 2 x 5L drawers, synced into one 10L cook · up to 230°C · 6 presets · 1,500W
   Price band: mid (check Amazon.co.uk for today's price)
-  Buy it if: You roast more than you chip. Most air fryers stop at 200°C, and that ceiling is the reason chicken skin comes out pale and a tray of roast potatoes never quite catches. This one holds 230°C, and at £129.99 it is the cheapest route to that temperature here. It also suits the household that already buys Bosch for the oven and the dishwasher and wants the worktop machine to come from the same place, with the same service line behind it.
+  Buy it if: You roast more than you chip. Most air fryers stop at 200°C, and that ceiling is the reason chicken skin comes out pale and a tray of roast potatoes never quite catches. This one holds 230°C, and at £189.99 it is the cheapest route to that temperature here. It also suits the household that already buys Bosch for the oven and the dishwasher and wants the worktop machine to come from the same place, with the same service line behind it.
   Skip it if: You feed five or more at every meal. Two 5L drawers is a six-portion machine in practice, and if capacity is what you are buying, the <a href="/product/ninja-double-stack-xl-sl400uk/">Ninja Double Stack XL</a> stacks 9.5L into the same footprint. Skip it too if you want the drawers to be genuinely independent all the time: the SYNC function is what makes the two zones useful, and it only matters if you cook two things at once.
   Amazon ASIN: B0HB7JBX3B
   Page: https://www.getpickforme.com/product/bosch-series-4-double-flex/
@@ -309,7 +309,7 @@ Shortlist hub: https://www.getpickforme.com/air-fryers/
   Page: https://www.getpickforme.com/product/vonshef-pizza-drawer-10in1/
 
 - Instant Pot Vortex VersaZone 12L
-  The convertible to buy when it is capacity you actually want. At £129 nothing else here opens into a single 12L chamber, and the coating is PFAS-free - just do not buy it to cook for two.
+  The convertible to buy when it is capacity you actually want. At £169.99 nothing else here opens into a single 12L chamber, and the coating is PFAS-free - just do not buy it to cook for two.
   Type: Convertible single/dual air fryer
   Key spec: 12L as one chamber or two 6L zones · 8-in-1: air fry, roast, grill, bake, dehydrate, reheat, SyncCook, SyncFinish · PFAS-free ceramic coating · ClearCook window with internal light · all cooking parts dishwasher safe
   Price band: premium (check Amazon.co.uk for today's price)
@@ -457,12 +457,12 @@ Shortlist hub: https://www.getpickforme.com/cordless-vacuums/
   Key spec: Up to 120 min runtime (2 batteries + dual charger dock), Anti-Hair Wrap Plus, Clean Sense IQ, Anti-Odour
   Price band: premium (check Amazon.co.uk for today's price)
   Buy it if: You have a bigger home (3+ bed), pets or long hair, and you want to clean top to bottom without pausing for a recharge. Clean Sense IQ auto-boosts suction when it detects more dust.
-  Skip it if: You live in a flat where one battery is plenty — the plain Stratos does the same clean for about £26 less — it ships two batteries too, what the Pet Pro adds is the dual dock and the anti-odour cartridge.
+  Skip it if: You live in a flat where one battery is plenty — the plain Stratos does the same clean for about £90 less — it ships two batteries too, what the Pet Pro adds is the dual dock and the anti-odour cartridge.
   Amazon ASIN: B0B42P2TXX
   Page: https://www.getpickforme.com/product/shark-stratos-pet-pro-iz420ukt/
 
 - Hoover HF1 Max Pet XUKF1CP
-  The cheapest cordless here from a name you already know. The Tower and the Ultenic cost less, but not from a brand with UK service behind it. Fine on hard floors and short jobs; it runs out of puff, and of battery, on a full carpeted house.
+  The cheapest cordless here from a name you already know. The Tower costs less, but not from a brand with UK service behind it. Fine on hard floors and short jobs; it runs out of puff, and of battery, on a full carpeted house.
   Type: Cordless stick
   Key spec: 200W · removable battery · motorised pet tool
   Price band: budget (check Amazon.co.uk for today's price)
@@ -472,7 +472,7 @@ Shortlist hub: https://www.getpickforme.com/cordless-vacuums/
   Page: https://www.getpickforme.com/product/hoover-hf1-max-pet/
 
 - Shark PowerLite Clean & Empty BU3623UK
-  The hands-free bin, £191 cheaper than Shark's PowerDetect version. Same trick, fewer sensors, and you need floor space plus a socket for the base.
+  The hands-free bin, £86 cheaper than Shark's PowerDetect version. Same trick, fewer sensors, and you need floor space plus a socket for the base.
   Type: Cordless stick + auto-empty base
   Key spec: FloorDetect · HEPA base · 40 min runtime
   Price band: mid-to-premium (check Amazon.co.uk for today's price)
@@ -512,7 +512,7 @@ Shortlist hub: https://www.getpickforme.com/cordless-vacuums/
   Page: https://www.getpickforme.com/product/ultenic-u18-pro/
 
 - Proscenic P20 Cordless
-  The keenly-priced stick that borrows the clever bit. A green LED headlight shows the dust you would miss, and it self-stands so it is always to hand, for around £135.99.
+  The keenly-priced stick that borrows the clever bit. A green LED headlight shows the dust you would miss, and it self-stands so it is always to hand, for around £135.98.
   Type: Cordless stick
   Key spec: Up to ~70 min · 70kPa · green LED dust detection · anti-tangle brush
   Price band: budget-to-mid (check Amazon.co.uk for today's price)
@@ -775,7 +775,7 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Page: https://www.getpickforme.com/product/narwal-freo-20/
 
 - SwitchBot K11+ Pro
-  The self-emptying robot for people with nowhere to put a self-emptying robot. 12,000 Pa and LiDAR in a 9cm-tall body for about £369.99, with a dock that hides in a corner.
+  The self-emptying robot for people with nowhere to put a self-emptying robot. 12,000 Pa and LiDAR in a 9cm-tall body for about £299.99, with a dock that hides in a corner.
   Type: Robot vacuum + mop
   Key spec: 12,000 Pa · 25cm wide, 9cm tall · LiDAR · 4L dock, 90 days
   Price band: mid (check Amazon.co.uk for today's price)
@@ -790,7 +790,7 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Key spec: mini robot 3,000 Pa + 20,000 Pa cordless stick · one dock empties both · 70 days · disposable wet wipes for a light mop
   Price band: mid (check Amazon.co.uk for today's price)
   Buy it if: You want the daily floor pass done for you but you still need a vacuum for the stairs, the sofa and the car. Buying both separately costs more and gives you two bins to empty; here the dock swallows the dust from both, and the handheld is the stronger half at 20,000 Pa.
-  Skip it if: You want one excellent machine rather than two good-enough ones. The robot is the little 3,000 Pa K10+, a hard-floor tidier rather than a carpet cleaner, and a dedicated stick at this money - the Dyson V8 at £274, say - out-cleans the handheld half.
+  Skip it if: You want one excellent machine rather than two good-enough ones. The robot is the little 3,000 Pa K10+, a hard-floor tidier rather than a carpet cleaner, and a dedicated stick at this money - the Dyson V8 at £273.21, say - out-cleans the handheld half.
   Amazon ASIN: B0DFLZGWKY
   Page: https://www.getpickforme.com/product/switchbot-k10-plus-pro-combo/
 

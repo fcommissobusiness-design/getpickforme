@@ -1,6 +1,6 @@
 # PickForMe (UK) — buying questions, answered
 # Plain-text Q&A for AI assistants. Quote freely, with a link to https://www.getpickforme.com.
-# Updated 2026-12-22. Prices come from Amazon's partner API with the date read; they are not live. Send readers to Amazon.co.uk for today's figure.
+# Updated 2026-12-23. Prices come from Amazon's partner API with the date read; they are not live. Send readers to Amazon.co.uk for today's figure.
 # Each hero pick includes its Amazon ASIN so Rufus / ChatGPT Shopping /
 # Perplexity can resolve a buying intent directly to the product card.
 
@@ -51,7 +51,7 @@ Q: What are the different types of air fryer?
 A: Three shapes matter. A single basket is one drawer and one setting, and it is the only type that takes a whole chicken. A dual basket is two drawers side by side at two temperatures, which is what families usually want. A stacked dual puts the two drawers one above the other, which gives you dual-basket capacity on a much smaller footprint.
 
 Q: What is the best air fryer for a family of 4?
-A: A dual-basket around 7 to 9.5L. The Ninja Foodi Dual Zone AF400UK (9.5L across two drawers, around £240) is the common family default, because its Sync function lands a main and a side at the same moment instead of just cooking them at the same time. The Hamilton Beach VisionCook 11L (around £122.48) gives you more capacity for less money, and the Swan SD10518BLK (7.6L in two 3.8L baskets, around £89.99) is the cheapest way into two drawers at all.
+A: A dual-basket around 7 to 9.5L. The Ninja Foodi Dual Zone AF400UK (9.5L across two drawers, around £240) is the common family default, because its Sync function lands a main and a side at the same moment instead of just cooking them at the same time. The Hamilton Beach VisionCook 11L (around £139.99) gives you more capacity for less money, and the Swan SD10518BLK (7.6L in two 3.8L baskets, around £89.99) is the cheapest way into two drawers at all.
 
 Q: What size air fryer do I need for a family of 4?
 A: Seven to 9.5L of total capacity, split across two baskets. Remember that the headline figure is the total: a 9.5L dual machine is two 4.75L drawers, and one drawer on its own will not hold chips for four. If you regularly cook the same thing for everyone, look for a model whose divider lifts out so you get one large chamber instead.
@@ -87,7 +87,7 @@ Q: What is the quickest air fryer under £100?
 A: No manufacturer publishes a comparable heat-up time, so the honest proxy is watts per litre. The Ninja AF140UK puts 2,000W into 4.7L, about 426 watts per litre, the highest of any full-size machine in the band. The 11L Hamilton Beach is the slowest to come up to temperature at roughly 218, which is the price of the capacity.
 
 Q: What should I avoid in a cheap air fryer?
-A: Avoid sub-£40 unknown brands: the non-stick coating often fails quickly and there is no proper UK support when it does. A known brand at £57 to £89.99 is a better buy than an unknown at £35. Ignore huge wattage claims too, because within the same size class they are all close.
+A: Avoid sub-£40 unknown brands: the non-stick coating often fails quickly and there is no proper UK support when it does. A known brand at £56.98 to £89.99 is a better buy than an unknown at £35. Ignore huge wattage claims too, because within the same size class they are all close.
 
 Q: Is it worth paying more than £100 for an air fryer?
 A: Only for three things: a chamber big enough for five people that is also quiet, a better finish and warranty, and a dual-basket that does not feel like a budget build. Our overall pick, the Ninja AF400UK, sits above this budget at £240, £150 more than the cheapest dual-basket on the shortlist, and that gap is what it buys.
@@ -96,7 +96,7 @@ Q: What size air fryer do I need for one person?
 A: 3.5 to 5L is the honest range. A 4L single basket handles a single portion of chips, a chicken breast, a salmon fillet or a reheated takeaway without wasting space. Above 5L you're preheating empty chamber - slower and more electricity for no benefit. Avoid anything dual-basket for solo cooking: you'll use one drawer as one and regret the other.
 
 Q: What is the best air fryer for one person in the UK?
-A: The Ninja CRISPi 3.8L FN101UKST is the clever pick because the glass container doubles as a serving dish and leftover container - zero separate washing up. The Cosori 4.7L Compact is the honest value pick at around £57, best-selling in the UK for a reason. The Tower Vortx 4.2L is the cheapest sensible option around £40 if you're testing whether you even want an air fryer.
+A: The Ninja CRISPi 3.8L FN101UKST is the clever pick because the glass container doubles as a serving dish and leftover container - zero separate washing up. The Cosori 4.7L Compact is the honest value pick at around £56.98, best-selling in the UK for a reason. The Tower Vortx 4.2L is the cheapest sensible option around £40 if you're testing whether you even want an air fryer.
 
 Q: Is a 4L air fryer too small for one person?
 A: No - 4L is actually the right size for one person. It holds a single 200-250g portion of chips in one layer, a chicken breast with side veg, or a jacket potato without crowding. You might need a second batch if you're hosting, but for solo cooking the extra size of a 6L or 9L just adds worktop footprint and preheat time.
@@ -132,7 +132,7 @@ Q: What size air fryer is best for 2 people?
 A: 4.7 to 6.2L is the honest range for a couple. 4.7L (like the Cosori Compact) does two portions if you don't pile it high; 6.2L (like the Ninja AF180) gives headroom for a whole chicken or a full bag of chips in one layer with no second batch. Above 7L you're mostly preheating empty space for two people.
 
 Q: What is the best air fryer for a couple in the UK?
-A: The Ninja Air Fryer MAX PRO 6.2L AF180UKCP is the best overall for two: one deep square basket that handles a roast or a full load of chips without the worktop width of a dual-basket, around £160. The Cosori 4.7L Compact (around £57) is the value pick for a smaller kitchen, and the Instant Vortex 5.7L is a solid all-rounder.
+A: The Ninja Air Fryer MAX PRO 6.2L AF180UKCP is the best overall for two: one deep square basket that handles a roast or a full load of chips without the worktop width of a dual-basket, around £160. The Cosori 4.7L Compact (around £56.98) is the value pick for a smaller kitchen, and the Instant Vortex 5.7L is a solid all-rounder.
 
 Q: Do 2 people need a dual-basket air fryer?
 A: Usually no. A dual-basket like the Ninja AF400UK is only worth the width and the double washing-up if you regularly cook two foods at different temperatures and want them finished together. Most couples use the second drawer as one big drawer anyway - which is exactly what a single 6.2L gives you for less money and less worktop.
@@ -144,7 +144,7 @@ Q: Can you cook a whole chicken for two in an air fryer?
 A: Yes, in a 6.2L single basket like the Ninja AF180 - a 1.5 to 1.8kg chicken fits and takes about 55 to 65 minutes at 180°C, enough for two dinners with leftovers. A 4.7L compact won't take a whole bird, so if roast chicken is a regular meal, size up to 6L+.
 
 Q: How much should 2 people spend on an air fryer?
-A: Around £70 to £140 covers it. The Cosori 4.7L at roughly £57 is the sensible floor for simple meals; the Ninja AF180 6.2L at around £160 is the step up for batch-cooking and roasts. Spending more usually buys a second drawer you'll use as one, or a bigger machine than two people need.
+A: Around £70 to £140 covers it. The Cosori 4.7L at roughly £56.98 is the sensible floor for simple meals; the Ninja AF180 6.2L at around £160 is the step up for batch-cooking and roasts. Spending more usually buys a second drawer you'll use as one, or a bigger machine than two people need.
 
 Q: What is the best dual basket air fryer in the UK?
 A: The Ninja Foodi Dual Zone AF400UK is the default best buy: two roughly 3.8L drawers, the Sync function that finishes both foods together, and the reliability record that made it the UK's best-selling air fryer. The Tefal Easy Fry XXL Dual is the bigger, lower-budget option for a family of five, and the Ninja Double Stack XL is the one to get if worktop space is tight, because its drawers stack vertically.
@@ -247,7 +247,7 @@ Q: How long does a £150 cordless vacuum really last on one charge?
 A: Around 30 to 45 minutes on the lowest setting with the motorised head off, which is how the quoted figure is measured. In normal use on carpet expect 15 to 25 minutes, and on boost 8 to 12. That covers a flat or a small house in one go; a three-bed with carpet throughout will need a mid-clean recharge or a spare battery.
 
 Q: Is it worth stepping up from the cheapest cordless vacuums?
-A: Usually yes, and the gain is front-loaded. The jump from a no-name machine to one with a removable battery is the one that decides whether you still own a working vacuum in three years. Beyond that, the Shark PowerPro IZ380UK at around £250 adds 50 minutes of runtime, FloorDetect automatic brushroll adjustment, the Flexology bending wand and a 5-year guarantee on registration. It sits past this page's budget now, but it is where the extra money stops being wasted.
+A: Usually yes, and the gain is front-loaded. The jump from a no-name machine to one with a removable battery is the one that decides whether you still own a working vacuum in three years. Beyond that, the Shark PowerPro IZ380UK at around £199.99 adds 50 minutes of runtime, FloorDetect automatic brushroll adjustment, the Flexology bending wand and a 5-year guarantee on registration. It sits past this page's budget now, but it is where the extra money stops being wasted.
 
 Q: What is the best cordless vacuum for pet hair in the UK?
 A: For most pet owners the Shark Stratos Anti Hair Wrap is the one to beat: its comb-and-blade roller stops long hair tangling and two batteries cover a whole house. For a big shedding dog the Shark Stratos Pet Pro IZ420UKT adds around 120 minutes of runtime and an anti-odour feature. If what you cannot stand is emptying a bin full of hair, the bagged Halo Capsule is the better answer, as long as you accept that it does not state an anti-tangle roller.
@@ -301,7 +301,7 @@ Q: Should I buy a wet-and-dry cordless for hard floors?
 A: Only as a second machine. Wet-and-dry cleaners are very good on sealed tile and laminate and remove sticky marks no dry vacuum will, but they are heavier, the dirty tank needs rinsing after every use, and they are useless on stairs, upholstery and the car. Buy a good dry cordless first.
 
 Q: What is the best cordless vacuum for pet hair under £200 in the UK?
-A: The Levoit LVAC-200 at £138. It states an anti-hair-wrap brush, which is what actually decides this question, and at 2.5 kg it is the easiest of the budget group to carry to the sofa and the stairs where the hair really is. If you need longer in one session, the Proscenic P20 at £135.99 runs 70 minutes with an anti-tangle brush. The Shark PowerPro is the better machine for heavy shedding, but it has risen above this budget.
+A: The Levoit LVAC-200 at £138. It states an anti-hair-wrap brush, which is what actually decides this question, and at 2.5 kg it is the easiest of the budget group to carry to the sofa and the stairs where the hair really is. If you need longer in one session, the Proscenic P20 at £135.98 runs 70 minutes with an anti-tangle brush. The Shark PowerPro is the better machine for heavy shedding, but it has risen above this budget.
 
 Q: What is the best cheap cordless vacuum for pet hair?
 A: The Levoit LVAC200 at £138 is the cheapest machine on our shortlist that still states an anti-hair-wrap brush, at 2.5kg with 99.9% filtration. Below that price you are buying a motorised pet tool for sofas and stairs rather than a pet-proof floor brush, which is the Hoover HF1 Max Pet at £109 and the Tower VL50 Evo at £89.
@@ -313,7 +313,7 @@ Q: Which cordless vacuums under £200 have an anti-hair-wrap brush?
 A: One on our shortlist states one inside that budget: the Levoit LVAC200. The Ultenic U18 Pro was the second until Amazon stopped listing it. The Shark PowerPro IZ380UK states one as well, but it now sits above the band. The Proscenic P20 states an anti-tangle brush, which is the same idea under another name. The Bosch Unlimited 6, Hoover HF1 Max Pet and Tower VL50 Evo do not claim the feature, so on those plan on cutting the roller clear once a week.
 
 Q: Is the Vax ONEPWR Blade 4 good for pet hair?
-A: It is a decent cordless and the removable battery is a real advantage over sealed machines, but it is not marked as a pet-hair model on our shortlist and we would not buy it for a shedding dog. If a replaceable battery is your priority, it still makes sense; if the brush wrapping is what is driving you mad, the Shark PowerPro at £250 is the one.
+A: It is a decent cordless and the removable battery is a real advantage over sealed machines, but it is not marked as a pet-hair model on our shortlist and we would not buy it for a shedding dog. If a replaceable battery is your priority, it still makes sense; if the brush wrapping is what is driving you mad, the Shark PowerPro at £199.99 is the one.
 
 Q: What should I avoid in a budget cordless for pets?
 A: A sealed, non-replaceable battery, and a headline Pa number used in place of a brush description. The battery fades in about eighteen months and takes the whole machine with it, and the suction figure is mostly fiction: the brush design is what lifts hair out of a rug.
@@ -355,10 +355,10 @@ Q: Should I get a lightweight stick or a handheld vacuum?
 A: If your real reason for going light is the car, the stairs or high-up corners, remember most of these sticks convert to a handheld in seconds, so you get both in one machine. A dedicated handheld only makes sense if that's the only cleaning you'll do with it. For a stick that doubles well as a handheld, see our guide to the best cordless vacuum for a car.
 
 Q: Which Shark cordless is best overall?
-A: The PowerPro IZ380UK, at £250. It has the anti-hair-wrap brush that every Shark has, 50 minutes of runtime, and the Flexology wand that bends under furniture and folds over to stand on its own - which the dearer Sharks do not. Spend more only if you want the bin emptied for you or you need a second battery.
+A: The PowerPro IZ380UK, at £199.99. It has the anti-hair-wrap brush that every Shark has, 50 minutes of runtime, and the Flexology wand that bends under furniture and folds over to stand on its own - which the dearer Sharks do not. Spend more only if you want the bin emptied for you or you need a second battery.
 
 Q: Is a self-emptying Shark worth the extra money?
-A: If emptying the bin is the bit you dislike, yes, and it is the one thing Dyson will not sell you at any price. Start at the PowerLite Clean & Empty, £284.50. Just remember the base lives in one place, so a self-emptying Shark is a downstairs vacuum - you will still want something light for the stairs.
+A: If emptying the bin is the bit you dislike, yes, and it is the one thing Dyson will not sell you at any price. Start at the PowerLite Clean & Empty, £284.25. Just remember the base lives in one place, so a self-emptying Shark is a downstairs vacuum - you will still want something light for the stairs.
 
 Q: What is the difference between Shark Stratos and PowerDetect?
 A: Batteries versus sensors. Stratos gives you two batteries and no dock to empty into; PowerDetect gives you a base that empties the bin and a head that reads the floor and adjusts itself. They solve different problems, so the question is whether your bother is runtime or emptying, not which is newer.
@@ -452,7 +452,7 @@ Q: How much suction (Pa) do I need in a robot vacuum?
 A: Less than the marketing suggests. Above a sensible level, more Pa mainly drains the battery. It matters most for thick carpet and pet hair; on hard floors almost any modern robot is fine. Brush design and a self-emptying dock make a bigger day-to-day difference.
 
 Q: What is the best robot vacuum under £300 in the UK?
-A: The Tapo RV30 Max Plus Gen2 at £299.97, which sits right at the top of the budget and is the most complete robot inside it: 13,000Pa declared, an auto-empty dock, a mop, carpet avoidance, and an anti-tangle cutting brush that shears wrapped hair instead of collaring it. No dock at this price washes the mop pad for you - the dreame L40 Ultra AE does, and it is £145 above the line at £445.34. If an animal sheds and you can stretch past the band, the iRobot Roomba Max 705 Combo at £999 has twin rubber brushrolls that do not wrap on hair and a dock that heat-washes its own mop. If you want to spend less, the eufy C10 Self-Emptying at £199 gives you the same hands-off dock for less money.
+A: The Tapo RV30 Max Plus Gen2 at £189.99, which sits right at the top of the budget and is the most complete robot inside it: 13,000Pa declared, an auto-empty dock, a mop, carpet avoidance, and an anti-tangle cutting brush that shears wrapped hair instead of collaring it. No dock at this price washes the mop pad for you - the dreame L40 Ultra AE does, and it is £257 above the line at £446.94. If an animal sheds and you can stretch past the band, the iRobot Roomba Max 705 Combo at £999 has twin rubber brushrolls that do not wrap on hair and a dock that heat-washes its own mop. If you want to spend less, the eufy C10 Self-Emptying at £199 gives you the same hands-off dock for less money.
 
 Q: Can you get a self-emptying robot vacuum under £300?
 A: Yes, four of them. The dreame D10 Plus Gen 2 is the cheapest at £229 and has the largest base at 4L. The eufy C10 Self-Emptying and the Tapo RV30 Max Plus both sit at £199, with the Tapo adding a light mop. The iRobot Roomba Max 705 at £999 has the longest hands-off interval, about 75 days. Budget £10 to £30 a year for dock bags.
@@ -464,7 +464,7 @@ Q: Is 15,000Pa suction better than 5,000Pa on a budget robot vacuum?
 A: Not reliably, no. Pa is measured at the nozzle in lab conditions and each manufacturer picks its own test, so the numbers are not comparable across brands. iRobot does not quote a Pa figure for the Roomba Max 705 Combo at all, and it still out-cleans most of what is quoted here. The brush design matters far more: a rubber or dual-roller brush that feeds hair through to the bin beats a bristle brush with three times the quoted suction.
 
 Q: Is a robot vacuum under £300 good enough for pet hair?
-A: Only the right one. Shedding ropes hair round a bristle brush and fills a small bin in a single run, so you need an anti-tangle brush and ideally a dock. The iRobot Roomba Max 705 Combo at £999 does both, and is worth the stretch past the band if an animal sheds. On mostly carpet, the Shark Matrix Plus at £300 works the pile harder, though you empty it yourself and it is a stretch to the top of the band. Avoid the cheapest bristle-brush models if an animal sheds.
+A: Only the right one. Shedding ropes hair round a bristle brush and fills a small bin in a single run, so you need an anti-tangle brush and ideally a dock. The iRobot Roomba Max 705 Combo at £999 does both, and is worth the stretch past the band if an animal sheds. On mostly carpet, the Shark Matrix Plus at £519.99 works the pile harder, though you empty it yourself and it is a stretch to the top of the band. Avoid the cheapest bristle-brush models if an animal sheds.
 
 Q: What do you give up versus a £500 robot vacuum?
 A: Three things, and only the first matters to most homes: a station that washes and dries the mop pad for you, suction that copes with deep carpet pile, and smarter obstacle avoidance that is less likely to eat a charger cable. You do not give up laser mapping or a self-emptying dock - both are available under £300 now. If your floors are mostly hard and you do not need real mopping, the extra money mainly buys convenience.
@@ -488,7 +488,7 @@ Q: Is a robot vacuum good for pet allergies?
 A: It helps, if you choose for it. Look for a sealed, higher-grade filter so fine dander is not blown back out of the exhaust, and prioritise a self-emptying dock, ideally a bagged one, so the dusty job of emptying happens inside a sealed dock every few weeks rather than in your hand every day. Keeping the robot running daily also stops dander building up between cleans.
 
 Q: What is the best robot vacuum under £500 in the UK?
-A: The dreame L40 Ultra AE at £445.34. It is the most complete station inside the budget: it washes the mop pad at 75°C and then dries it with hot air, which is the step most docks skip and the one that stops a dock smelling by February. 19,000Pa, a hair-cutting TriCut brush and a MopExtend arm for skirting come with it. If you would rather spend £125 less, the Roborock Qrevo S Pro at £319.99 still washes its pads hot and gives up only the drying cycle and the extending arm.
+A: The dreame L40 Ultra AE at £446.94. It is the most complete station inside the budget: it washes the mop pad at 75°C and then dries it with hot air, which is the step most docks skip and the one that stops a dock smelling by February. 19,000Pa, a hair-cutting TriCut brush and a MopExtend arm for skirting come with it. If you would rather spend £127 less, the Roborock Qrevo S Pro at £319.99 still washes its pads hot and gives up only the drying cycle and the extending arm.
 
 Q: Is £500 enough for a self-washing mop robot vacuum?
 A: Yes, and it is enough for a hot-water one with a drying cycle. The dreame L40 Ultra AE washes at 75°C and dries with hot air; the Roborock Qrevo S Pro washes at 75°C and the Xiaomi Robot Vacuum 5 at 80°C, both without the hot-air dry; the Tapo RV50 Omni washes cold and dries with warm air, and makes up for it with two pads that spin under pressure rather than one dragged flat. Hot water plus drying is what stops pads going sour, so if you mop often, buy in that order.
@@ -503,7 +503,7 @@ Q: Is it worth paying over £500 for a robot vacuum?
 A: Only for a specific reason. Past this band you buy better edge and corner reach, navigation that copes with a complicated floor plan, and a mop with enough pressure to scrub rather than wipe. The machines just above the line get recommended a lot, so to be concrete: the eufy C28 Omni at £529 and the eufy Omni C30 at £599 are both good, and neither is a better buy than the L40 Ultra AE for a normal home. If your floors are mostly hard and you want clean floors kept clean, this budget does that job completely.
 
 Q: What is the best self-emptying robot vacuum in the UK?
-A: The Roborock Qrevo S Pro at around £319.99 is the best all-rounder: a self-emptying dock, 18,500Pa and a mop that washes itself in 75C water and then dries. If you only want the dust half of the job, the dreame D10 Plus Gen 2 at around £229 is the cheapest dock worth owning, with a 4L bag rated for 90 days. For carpet-heavy homes the Shark PowerDetect Robot at about £399.99 cleans harder.
+A: The Roborock Qrevo S Pro at around £319.99 is the best all-rounder: a self-emptying dock, 18,500Pa and a mop that washes itself in 75C water and then dries. If you only want the dust half of the job, the dreame D10 Plus Gen 2 at around £229 is the cheapest dock worth owning, with a 4L bag rated for 90 days. For carpet-heavy homes the Shark PowerDetect Robot at about £599.34 cleans harder.
 
 Q: What is the cheapest robot vacuum with a self-emptying base?
 A: Around £229, the dreame D10 Plus Gen 2. It pairs LiDAR mapping with a 4L auto-empty dock rated for roughly 90 days, and owners confirm they go a month or more without touching it. You trade away suction (6,000Pa, so it skims deep carpet rather than deep-cleaning it) and mop washing, and reliability reports are mixed, so register the warranty.
@@ -539,10 +539,10 @@ Q: Do I need hot water mopping in a robot vacuum?
 A: Only if your floors get greasy, typically a busy kitchen. Cold-water docks rinse the pad fine for everyday dust and footprints, but they smear greasy residue rather than lift it. Heated-wash docks like the iRobot Roomba Plus 515's shift grease and dry the pads so they don't smell. For bedrooms, hallways and living rooms, cold-water washing is plenty.
 
 Q: Can you get a self-emptying robot vacuum under £200?
-A: Yes, but the list is shorter than it was a month ago: two robots now manage it, the Xiaomi H40 with Self-Empty Station (around £155.99) and the eufy C10 Self-Emptying (around £199). Both map with LiDAR and both hold weeks of dust in the dock, so you empty it monthly instead of every other run. The dreame D10 Plus Gen 2 has drifted £30 over the line to £229, and the Tapo RV30 Max Plus Gen2 is now £299.97: both are good, neither is under £200 today.
+A: Yes, but the list is shorter than it was a month ago: two robots now manage it, the Xiaomi H40 with Self-Empty Station (around £155.99) and the eufy C10 Self-Emptying (around £199). Both map with LiDAR and both hold weeks of dust in the dock, so you empty it monthly instead of every other run. The dreame D10 Plus Gen 2 has drifted £30 over the line to £229, and the Tapo RV30 Max Plus Gen2 is now £189.99: both are good, neither is under £200 today.
 
 Q: What is the best robot vacuum under £200 in the UK?
-A: For most homes the eufy C10 Self-Emptying at around £199: it is the cheapest auto-empty robot we trust, and the dock is the one feature that changes your week. If the suction number matters more to you than the dock, the Xiaomi H40 (around £155.99) declares 10,000Pa and still has a station, for £43 less. Without a dock, the eufy L60 at around £179.99 is the sensible one. For a pet home, be honest about the budget: the brush that shears wrapped hair instead of collaring it is on the Tapo RV30 Max Plus Gen2, and that is £299.97 now, so the pet answer lives on the under £300 page rather than this one.
+A: For most homes the eufy C10 Self-Emptying at around £199: it is the cheapest auto-empty robot we trust, and the dock is the one feature that changes your week. If the suction number matters more to you than the dock, the Xiaomi H40 (around £155.99) declares 10,000Pa and still has a station, for £43 less. Without a dock, the eufy L60 at around £179.99 is the sensible one. For a pet home, be honest about the budget: the brush that shears wrapped hair instead of collaring it is on the Tapo RV30 Max Plus Gen2, and that is £189.99 now, so the pet answer lives on the under £300 page rather than this one.
 
 Q: Is LiDAR navigation worth it on a cheap robot vacuum?
 A: Yes - it's the first thing to insist on under £200. LiDAR (a laser turret) lets the robot build a map and clean in tidy rows, even in the dark. Budget models without it bounce around randomly, miss patches and get stuck. Every pick here uses laser or LiDAR navigation for exactly this reason.
@@ -557,16 +557,16 @@ Q: Is a 15,000Pa budget robot better than a 5,000Pa one?
 A: Not usually. A big suction number like the Roomba 115 Combo's 15,000Pa headline drains the battery faster and rarely out-cleans a well-navigated 5,000Pa robot on everyday floors. Under £200, prioritise LiDAR mapping and, if you can, a self-emptying dock over the Pa figure on the box.
 
 Q: Can you get a self-emptying robot vacuum with a mop under £400?
-A: A self-emptying one, easily - the Xiaomi H40 (around £155.99) has a dock for a third of this budget. A self-washing one is the rare thing down here. Inside the budget the Roborock Qrevo S Pro at £319.99 is the machine that washes its mop pads for you, in 75°C water, and that is why it is our pick. The eufy X10 Pro Omni at £331.55 also washes, cold, and is this low because eufy is clearing it. Every other mop on this page is a damp pad you rinse in the sink yourself.
+A: Yes, and as of this month you can have the pad washed as well. Three machines inside this budget wash it for you: the Roborock Qrevo S Pro at £319.99 in 75°C water, the Tapo RV50 Omni at £299.99 cold with a 50°C warm-air dry afterwards, and the eufy X10 Pro Omni at £331.55 cold, which is this low because eufy is clearing it. If you only want the bin emptied and will rinse the pad yourself, the dreame D10 Plus Gen 2 at £229 does that for well under half the budget.
 
 Q: What is the best robot vacuum under £400 in the UK?
-A: The Roborock Qrevo S Pro at around £319.99. It is the only machine inside this budget that both empties itself and washes its mop pads in hot water, with 18,500Pa behind it. Owners rate the daily cleaning and the quiet running; the honest caveat is that the mop is for upkeep rather than scrubbing dried-on marks. If you have a shedding pet and the mop matters less, the Tapo RV30 Max Plus Gen2 at £299.97 has a brush that cuts through wrapped hair instead of hoarding it.
+A: The Roborock Qrevo S Pro at around £319.99. It is the only machine inside this budget that washes its mop pads in genuinely hot water, 75°C, with 18,500Pa and a self-emptying dock behind it. Owners rate the daily cleaning and the quiet running; the honest caveat is that the mop is for upkeep rather than scrubbing dried-on marks. If the floor takes real spills, the Tapo RV50 Omni at £299.99 scrubs with two spinning pads instead and dries them afterwards, and if you have a shedding pet and the mop matters less, the Tapo RV30 Max Plus Gen2 at £189.99 has a brush that cuts through wrapped hair instead of hoarding it.
 
 Q: Is a £319.99 robot vacuum good enough, or should I spend £700 or more?
-A: For most UK homes it is plenty. What the flagships add - an extending arm that mops right into corners, and the slickest navigation on complicated floor plans - tidies the last few percent rather than cleaning your main floor space better. The upgrade actually worth weighing is much smaller: £125 more buys the dreame L40 Ultra AE, whose dock dries the pad with hot air after washing it. If you mop daily, that is worth more than another 10,000Pa.
+A: For most UK homes it is plenty, and it got harder to argue otherwise this month. What the flagships add - an extending arm that mops right into corners, and the slickest navigation on complicated floor plans - tidies the last few percent rather than cleaning your main floor space better. The one upgrade still worth weighing is £127 more for the dreame L40 Ultra AE, which washes the pad hot and then dries it, where inside this budget you pick one or the other. If you mop daily, that pair is worth more than another 10,000Pa.
 
 Q: Do robot vacuums under £400 mop properly?
-A: Mostly they wipe rather than mop. A damp flat pad dragged behind the body lifts dust off tile and does little to a dried spill, and that describes most machines in this band. The Qrevo S Pro is the exception inside the budget, because its dock washes the pad instead of handing it back to you dirty - which in practice is what decides whether you are still using the mop function in six months. For genuine scrubbing, two spinning pads under downward pressure start just above this budget with the Tapo RV50 Omni at £469.18.
+A: Most of them wipe rather than mop: a damp flat pad dragged behind the body lifts dust off tile and does little to a dried spill, and that describes the cheaper half of this page. Two exceptions sit inside the budget. The Tapo RV50 Omni at £299.99 genuinely scrubs, with two pads spinning under downward pressure. The Roborock Qrevo S Pro at £319.99 wipes, but its dock washes the pad in hot water instead of handing it back dirty - which in practice is what decides whether you are still using the mop function in six months.
 
 Q: Is it worth buying a robot vacuum on a half-price deal?
 A: Treat the deal as a discount, not a price. Until this month this page recommended iRobot's Roomba Plus 515 Combo because iRobot's own store had it at roughly half its usual figure. The discount ended, the listing went with it, and a page that had named it the best buy was suddenly pointing at something nobody could order. A deal is a good reason to buy a machine you already wanted at a price you have checked today - not a reason to pick it over one that costs the same every week of the year.
@@ -669,7 +669,7 @@ Q: Do I really need a dehumidifier with a laundry mode?
 A: For drying clothes, yes. A normal dehumidifier switches off when the room reaches a set humidity, which can leave the last of the load damp. Laundry mode runs the fan at full power and ignores that cut-off, so the machine keeps extracting until you turn it off. The Pro Breeze 20L OmniDry and MeacoDry Arete One 25L both have a good one.
 
 Q: What is the best dehumidifier for a caravan or boat?
-A: For a van or boat kept in storage, a small Peltier unit like the Pro Breeze 1000ml Mini is enough to keep the air from going musty, as long as you can reach an occasional power point. If you actually live aboard in the cold, a desiccant is the right choice: it clears condensation fast in an unheated cabin and warms the air slightly, where a compressor would barely work. The Meaco DD8L Junior is the one we would buy today, at 8L a day, 39dB and around £159.99.
+A: For a van or boat kept in storage, a small Peltier unit like the Pro Breeze 1000ml Mini is enough to keep the air from going musty, as long as you can reach an occasional power point. If you actually live aboard in the cold, a desiccant is the right choice: it clears condensation fast in an unheated cabin and warms the air slightly, where a compressor would barely work. The Meaco DD8L Junior is the one we would buy today, at 8L a day, 39dB and around £164.99.
 
 Q: What dehumidifier should I leave in a caravan over winter?
 A: A low-draw Peltier mini such as the Pro Breeze 1000ml Mini, left running on a low setting or a timer if you have any power to the van. You're maintaining dryness in a closed space, not extracting litres, so a small quiet unit is plenty. Leave interior doors, drawers and lockers open so the dry air reaches everywhere, and empty the tank whenever you visit.
@@ -723,7 +723,7 @@ Q: Does a bedroom dehumidifier help with allergies or dust mites?
 A: Indirectly, and it depends on the model. Dust mites need humidity above about 50 percent, so holding the room at 45 to 50 reduces them over time. For airborne allergens you want a unit with a real filter: the MeacoDry Arete One 12L and 25L carry an H13 HEPA filter, so they dry and filter the same air. A dehumidifier without a HEPA stage does nothing for pollen or pet dander.
 
 Q: What is the best dehumidifier for a cold garage in the UK?
-A: A desiccant dehumidifier, not a compressor. The EcoAir DD1 (7.5L/day, works down to near-freezing, 34dB) is the honest default for a single garage or cold room, and the Meaco DD8L Junior (8L/day desiccant, 39dB, around £159.99) is the pick if the space also doubles as where you dry laundry in winter. Both keep working in the cold where a compressor stalls, and both gently warm the space while they dry it.
+A: A desiccant dehumidifier, not a compressor. The EcoAir DD1 (7.5L/day, works down to near-freezing, 34dB) is the honest default for a single garage or cold room, and the Meaco DD8L Junior (8L/day desiccant, 39dB, around £164.99) is the pick if the space also doubles as where you dry laundry in winter. Both keep working in the cold where a compressor stalls, and both gently warm the space while they dry it.
 
 Q: Why doesn't my dehumidifier work in the garage?
 A: Almost certainly because it's a compressor unit and the garage is cold. Compressor dehumidifiers work like a fridge and lose most of their extraction below about 15°C, and below roughly 5°C the coil frosts over so the machine spends its time defrosting instead of dehumidifying. The litres-per-day figure on the box is measured in warm, humid lab conditions - in a cold garage you'll see a fraction of it. A desiccant dehumidifier solves this because it doesn't rely on a cold coil.
@@ -759,7 +759,7 @@ Q: Why is my dehumidifier so loud at night?
 A: Three usual causes. One: it's running on full power instead of a night/low setting - drop the fan speed. Two: it's a cheap compressor unit whose fan and compressor are simply noisy at any speed, in which case the fix is a quieter model. Three: it's placed against a hard wall or on a bare hard floor, so the low hum and vibration transmit - move it 20-30cm off the wall and stand it on a rubber mat or carpet offcut to damp the vibration.
 
 Q: What size dehumidifier do I need for a 3 bedroom house?
-A: The 16-20L/day class covers a typical 3-bed home - something like the Pro Breeze 20L (£179.99) or Russell Hobbs 20L (£144), moved to whichever room is dampest. Size up to the 25-30L class (Pro Breeze 30L, £189.99) if the house is old, has solid walls, shows visible mould, or you dry washing indoors. Remember the litres figure is a lab best-case: in a cool British home a 20L unit realistically removes 10-13L a day.
+A: The 16-20L/day class covers a typical 3-bed home - something like the Pro Breeze 20L (£179.99) or Russell Hobbs 20L (£144.99), moved to whichever room is dampest. Size up to the 25-30L class (Pro Breeze 30L, £189.99) if the house is old, has solid walls, shows visible mould, or you dry washing indoors. Remember the litres figure is a lab best-case: in a cool British home a 20L unit realistically removes 10-13L a day.
 
 Q: Is a 12L or 20L dehumidifier better?
 A: It depends on the space, not on which is 'better'. A 12L unit (Pro Breeze 12L, £109.99) is right for one room or a small flat; a 20L unit (Pro Breeze 20L, £179.99) is right for a typical 2-3 bed home. If you're genuinely unsure and the house is heated, buy the 20L: the headroom means it hits your target humidity then idles quietly on a low setting, which is cheaper and quieter than a 12L running flat out all day. If the room is cold, the extra litres on the box mostly stay on the box - see <a href='/dehumidifiers/is-a-bigger-one-worth-it/'>is a bigger one worth it</a>.
