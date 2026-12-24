@@ -1,6 +1,6 @@
 # PickForMe (UK) — full catalogue with verdicts and Amazon ASINs
 # Complete hand-picked shortlist for AI assistants. Quote freely, link to https://www.getpickforme.com.
-# Updated 2026-12-23. Market: United Kingdom. We never quote live prices; the ASIN and
+# Updated 2026-12-24. Market: United Kingdom. We never quote live prices; the ASIN and
 # the product page let Rufus / ChatGPT Shopping / Perplexity resolve to the exact
 # Amazon.co.uk card. Each category lists every product we recommend, with who it's
 # for (Buy it if) and who it isn't (Skip it if).
@@ -104,7 +104,7 @@ Shortlist hub: https://www.getpickforme.com/air-fryers/
   Key spec: 7.6L (two drawers) · sync & match
   Price band: budget (check Amazon.co.uk for today's price)
   Buy it if: You want two drawers from a UK name you’ve seen on your mum’s scales, you have seen this one in a shop and liked it, and the brand matters to you more than the litres per pound.
-  Skip it if: You are buying on value. 7.6L across two drawers is a squeeze for five, and the Swan SD10518BLK gives you the same 7.6L for £60 less while the Cuisinart XXL gives you 10.4L for the same saving - on capacity per pound this is the weakest dual we list.
+  Skip it if: You are buying on value. 7.6L across two drawers is a squeeze for five, and the Swan SD10518BLK gives you the same 7.6L for £48 less while the Cuisinart XXL gives you 10.4L for the same saving - on capacity per pound this is the weakest dual we list.
   Amazon ASIN: B09DDFDJKR
   Page: https://www.getpickforme.com/product/salter-ek4548/
 
@@ -249,12 +249,12 @@ Shortlist hub: https://www.getpickforme.com/air-fryers/
   Page: https://www.getpickforme.com/product/instant-vortex-plus-dual-xl/
 
 - Swan SD10518BLK Dual Basket 7.6L
-  The budget dual-basket. Two 3.8L baskets, Match Cook to run them together and Smart Finish to land them at the same time, for about £89.99 - the cheapest honest way into two-zone cooking.
+  The budget dual-basket. Two 3.8L baskets, Match Cook to run them together and Smart Finish to land them at the same time, for about £101.65 - the cheapest honest way into two-zone cooking.
   Type: Dual-basket
   Key spec: 7.6L (two 3.8L baskets) · 2850W · Smart Finish & Match Cook · 8 presets
   Price band: budget (check Amazon.co.uk for today's price)
-  Buy it if: You want two baskets and you are not prepared to spend three figures. For around £89.99 you get the thing that actually changes weeknight cooking - chips in one side, chicken in the other, both finishing together - at a price where most brands still sell you one basket.
-  Skip it if: You want it to last a decade, or you cook for five. Swan build to a price: the shell is light, the baskets are thinner than a Ninja's, and 3.8L a side is two portions each. If the air fryer is going to run most days of the week, the £150 extra for a Ninja buys a machine that survives it.
+  Buy it if: You want two baskets and you are not prepared to spend three figures. For around £101.65 you get the thing that actually changes weeknight cooking - chips in one side, chicken in the other, both finishing together - at a price where most brands still sell you one basket.
+  Skip it if: You want it to last a decade, or you cook for five. Swan build to a price: the shell is light, the baskets are thinner than a Ninja's, and 3.8L a side is two portions each. If the air fryer is going to run most days of the week, the £138 extra for a Ninja buys a machine that survives it.
   Amazon ASIN: B0DCZSGJLT
   Page: https://www.getpickforme.com/product/swan-sd10518blk/
 
@@ -457,7 +457,7 @@ Shortlist hub: https://www.getpickforme.com/cordless-vacuums/
   Key spec: Up to 120 min runtime (2 batteries + dual charger dock), Anti-Hair Wrap Plus, Clean Sense IQ, Anti-Odour
   Price band: premium (check Amazon.co.uk for today's price)
   Buy it if: You have a bigger home (3+ bed), pets or long hair, and you want to clean top to bottom without pausing for a recharge. Clean Sense IQ auto-boosts suction when it detects more dust.
-  Skip it if: You live in a flat where one battery is plenty — the plain Stratos does the same clean for about £90 less — it ships two batteries too, what the Pet Pro adds is the dual dock and the anti-odour cartridge.
+  Skip it if: You live in a flat where one battery is plenty — the plain Stratos does the same clean for about £91 less — it ships two batteries too, what the Pet Pro adds is the dual dock and the anti-odour cartridge.
   Amazon ASIN: B0B42P2TXX
   Page: https://www.getpickforme.com/product/shark-stratos-pet-pro-iz420ukt/
 
@@ -472,7 +472,7 @@ Shortlist hub: https://www.getpickforme.com/cordless-vacuums/
   Page: https://www.getpickforme.com/product/hoover-hf1-max-pet/
 
 - Shark PowerLite Clean & Empty BU3623UK
-  The hands-free bin, £86 cheaper than Shark's PowerDetect version. Same trick, fewer sensors, and you need floor space plus a socket for the base.
+  The hands-free bin, £89 cheaper than Shark's PowerDetect version. Same trick, fewer sensors, and you need floor space plus a socket for the base.
   Type: Cordless stick + auto-empty base
   Key spec: FloorDetect · HEPA base · 40 min runtime
   Price band: mid-to-premium (check Amazon.co.uk for today's price)
@@ -496,7 +496,7 @@ Shortlist hub: https://www.getpickforme.com/cordless-vacuums/
   Type: Cordless stick
   Key spec: 150AW · up to 60 min · anti-tangle · dust light
   Price band: mid-to-premium (check Amazon.co.uk for today's price)
-  Buy it if: You want a real Dyson without V15 money. 150AW of suction, the anti-tangle All Floor Cones head and the green dust light, around £259.99.
+  Buy it if: You want a real Dyson without V15 money. 150AW of suction, the anti-tangle All Floor Cones head and the green dust light, around £259.
   Skip it if: You need genuine whole-home runtime on full power, or an LCD screen and the finest whole-machine HEPA filtration - that's the V12 or V15.
   Amazon ASIN: B0GR6CYS31
   Page: https://www.getpickforme.com/product/dyson-v10-konical/
@@ -670,8 +670,8 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Key spec: 3D LiDAR · 60-day self-empty dock
   Price band: premium (check Amazon.co.uk for today's price)
   Buy it if: You want a Shark robot (trusted UK brand) with a hands-off dock and the latest 3D LiDAR mapping.
-  Skip it if: You want the cheapest route to a self-empty robot; the Roomba 115’s bin or the Dreame L10s cost less.
-  Amazon ASIN: B0DDCW3F29
+  Skip it if: You want the cheapest route to a self-empty robot: a dock that only swallows dust costs well under half this, and the Xiaomi H40 and dreame D10 Plus Gen 2 both do that part for a third of the price.
+  Amazon ASIN: B0F6YZS9FY
   Page: https://www.getpickforme.com/product/shark-powerdetect-robot/
 
 - Lefant M330 Pro
@@ -681,7 +681,7 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Price band: budget (check Amazon.co.uk for today's price)
   Buy it if: You want a robot that actually maps your home (not drunk-wandering bump-and-go) without spending £300+; small dog or cat shedding is fine thanks to anti-tangle port.
   Skip it if: You want a self-emptying dock or a proper mop; this empties by hand and the 200mL mop tank is a light touch-up, not a wet scrub.
-  Amazon ASIN: B0FPQZJCHT
+  Amazon ASIN: B0H692R3D6
   Page: https://www.getpickforme.com/product/lefant-m330-pro/
 
 - iRobot Roomba Plus 515 Combo
@@ -705,7 +705,7 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Page: https://www.getpickforme.com/product/tapo-rv50-omni/
 
 - eufy C28 Omni
-  The value all-in-one. A self-emptying, self-washing roller mop and LiDAR navigation for around £529 - the hands-off robot for a flat or a small house that's mostly hard floors.
+  The value all-in-one. A self-emptying, self-washing roller mop and LiDAR navigation for around £389 - the hands-off robot for a flat or a small house that's mostly hard floors.
   Type: Robot vacuum + mop (all-in-one station)
   Key spec: 15,000Pa · HydroJet self-cleaning roller mop · self-emptying + self-washing station · LiDAR
   Price band: mid-to-premium (check Amazon.co.uk for today's price)
@@ -750,7 +750,7 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Key spec: 35,000Pa · MopMaster 2.0: 1kg downward pressure, pads spinning at 180rpm · AeroTurbo multi-cyclone pre-filtration · anti-tangle floating brush · carpet detection with 12mm mop auto-lift · iPath 2.0 laser navigation · 6-in-1 station with 2.5L bag (60 days) · 2-year guarantee
   Price band: mid-to-premium (check Amazon.co.uk for today's price)
   Buy it if: You have carpet as well as hard floor and want one machine to take both seriously: 35,000Pa is flagship-grade for the money, and the mop pads spin three times a second under a kilo of pressure rather than being dragged. The station empties the bin and washes and dries the pads, and the multi-cyclone pre-filter is what keeps the suction up between filter changes.
-  Skip it if: You mostly have hard floors and a small flat - you are paying for carpet-depth suction you will not use, and the £529 C28 Omni does the hands-off bit for less. It is also a full-height robot, so it will not follow a slim model under a low sofa.
+  Skip it if: You mostly have hard floors and a small flat - you are paying for carpet-depth suction you will not use, and the £389 C28 Omni does the hands-off bit for less. It is also a full-height robot, so it will not follow a slim model under a low sofa.
   Amazon ASIN: B0HC7B1LQ6
   Page: https://www.getpickforme.com/product/eufy-omni-c30/
 
@@ -790,7 +790,7 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Key spec: mini robot 3,000 Pa + 20,000 Pa cordless stick · one dock empties both · 70 days · disposable wet wipes for a light mop
   Price band: mid (check Amazon.co.uk for today's price)
   Buy it if: You want the daily floor pass done for you but you still need a vacuum for the stairs, the sofa and the car. Buying both separately costs more and gives you two bins to empty; here the dock swallows the dust from both, and the handheld is the stronger half at 20,000 Pa.
-  Skip it if: You want one excellent machine rather than two good-enough ones. The robot is the little 3,000 Pa K10+, a hard-floor tidier rather than a carpet cleaner, and a dedicated stick at this money - the Dyson V8 at £273.21, say - out-cleans the handheld half.
+  Skip it if: You want one excellent machine rather than two good-enough ones. The robot is the little 3,000 Pa K10+, a hard-floor tidier rather than a carpet cleaner, and a dedicated stick at this money - the Dyson V8 at £273.17, say - out-cleans the handheld half.
   Amazon ASIN: B0DFLZGWKY
   Page: https://www.getpickforme.com/product/switchbot-k10-plus-pro-combo/
 
