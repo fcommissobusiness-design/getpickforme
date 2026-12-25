@@ -455,7 +455,7 @@ Q: What is the best robot vacuum under £300 in the UK?
 A: The Tapo RV30 Max Plus Gen2 at £189.99, which sits right at the top of the budget and is the most complete robot inside it: 13,000Pa declared, an auto-empty dock, a mop, carpet avoidance, and an anti-tangle cutting brush that shears wrapped hair instead of collaring it. No dock at this price washes the mop pad for you - the dreame L40 Ultra AE does, and it is £255 above the line at £445.41. If an animal sheds and you can stretch past the band, the iRobot Roomba Max 705 Combo at £999 has twin rubber brushrolls that do not wrap on hair and a dock that heat-washes its own mop. If you want to spend less, the eufy C10 Self-Emptying at £199 gives you the same hands-off dock for less money.
 
 Q: Can you get a self-emptying robot vacuum under £300?
-A: Yes, four of them. The dreame D10 Plus Gen 2 is the cheapest at £229 and has the largest base at 4L. The eufy C10 Self-Emptying and the Tapo RV30 Max Plus both sit at £199, with the Tapo adding a light mop. The iRobot Roomba Max 705 at £999 has the longest hands-off interval, about 75 days. Budget £10 to £30 a year for dock bags.
+A: Yes, four of them. The dreame D10 Plus Gen 2 is the cheapest at £229 and has the largest base at 4L. The eufy C10 Self-Emptying is £199 and the Tapo RV30 Max Plus Gen2 is £189.99, with the Tapo adding a light mop and a brush that cuts through wrapped hair. The iRobot Roomba Max 705 at £999 has the longest hands-off interval, about 75 days. Budget £10 to £30 a year for dock bags.
 
 Q: Do cheap robot vacuums mop properly?
 A: Lightly, not deeply. Under £300 a mop is a damp pad dragged behind the vacuum: it lifts fresh dust and light marks from a hard floor but will not scrub a dried spill or reach into grout, and you rinse the pad yourself. A station that washes and dries the pad for you starts around £400. Buy at this price for the vacuuming and treat the mop as a bonus.
@@ -527,7 +527,7 @@ Q: Do robot vacuums actually mop well?
 A: They mop lightly, not deeply. A robot mop keeps a hard floor looking clean day to day by lifting fresh dust and light marks, but it won't scrub dried-on spills or get into grout - you still need a manual mop occasionally. Spinning or rolling mop systems (Roborock, eufy C28) apply more pressure than a flat vibrating pad, so they come closest to a real clean.
 
 Q: What's the difference between a robot that mops and one that washes its own mop?
-A: Every mopping robot drags a damp pad. The ones worth buying have a dock that washes that pad for you between runs, so you're not rinsing a filthy cloth in the sink. Cheaper robots (like the Tapo RV30 Max Plus) mop but leave you to rinse the pad; mid-price stations (eufy C28 Omni) wash and dry it with cold water and air; premium docks (Roomba Plus 515) use heated water.
+A: Every mopping robot drags a damp pad. The ones worth buying have a dock that washes that pad for you between runs, so you're not rinsing a filthy cloth in the sink. Cheaper robots (like the Tapo RV30 Max Plus Gen2) mop but leave you to rinse the pad; mid-price stations (eufy C28 Omni) wash and dry it with cold water and air; premium docks (Roomba Plus 515) use heated water.
 
 Q: Can a robot vacuum mop and carpet in the same run?
 A: Yes, if it has mop lifting. Robots like the eufy Omni C30 detect carpet and raise the mop pad so they vacuum the rug without soaking it, then lower it again on hard floor. Robots without mop lifting will drag a wet pad across carpet, so on those you set no-go zones for rugs or mop and vacuum in separate runs.
@@ -551,7 +551,7 @@ Q: Should I pay extra for a self-emptying dock or more suction?
 A: If you have pets or carpet, pay for the dock: without one, a shedding home means emptying a tiny bin almost daily. If your home is small and hard-floored, skip the dock - the eufy L60 (around £179.99) gives you more suction for the money, and the bin fills slowly enough that emptying it isn't a burden.
 
 Q: Do cheap robot vacuums mop properly?
-A: Lightly, not deeply. Under £200 a mop (on the Roomba 115 Combo or Tapo RV30 Max Plus) is a damp pad that lifts fresh dust and light marks from a hard floor - handy day to day, but it won't scrub dried spills or get into grout. Buy at this price for the vacuuming and treat the mop as a bonus, not a replacement for a manual one.
+A: Lightly, not deeply. Under £200 a mop (on the Roomba 115 Combo or Tapo RV30 Max Plus Gen2) is a damp pad that lifts fresh dust and light marks from a hard floor - handy day to day, but it won't scrub dried spills or get into grout. Buy at this price for the vacuuming and treat the mop as a bonus, not a replacement for a manual one.
 
 Q: Is a 15,000Pa budget robot better than a 5,000Pa one?
 A: Not usually. A big suction number like the Roomba 115 Combo's 15,000Pa headline drains the battery faster and rarely out-cleans a well-navigated 5,000Pa robot on everyday floors. Under £200, prioritise LiDAR mapping and, if you can, a self-emptying dock over the Pa figure on the box.

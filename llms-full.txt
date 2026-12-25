@@ -244,7 +244,7 @@ Shortlist hub: https://www.getpickforme.com/air-fryers/
   Key spec: 7.6L (two drawers) · ClearCook windows with interior light · SyncCook & SyncFinish · 1700W
   Price band: mid (check Amazon.co.uk for today's price)
   Buy it if: You cook two things at once and you are the sort of person who keeps opening the drawer to look: the lit ClearCook windows let you judge the colour without stopping the cook, and SyncFinish lands both drawers at the same moment.
-  Skip it if: You feed five or more at every meal, or you just want the cheapest dual-basket there is - 7.6L split across two drawers is a four-person capacity, and the Swan does the same 7.6L for about half the money.
+  Skip it if: You feed five or more at every meal, or the price is what decides it - 7.6L split across two drawers is a four-person capacity, and the Swan SD10518BLK does the same 7.6L for £101.65.
   Amazon ASIN: B09CLGK3G5
   Page: https://www.getpickforme.com/product/instant-vortex-plus-dual-xl/
 
@@ -723,16 +723,6 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Skip it if: You want the floor properly washed: the mop here is a damp pad that wipes, there is no dock that rinses it, so you still take it to the sink yourself.
   Amazon ASIN: B0HDDGN9MQ
   Page: https://www.getpickforme.com/product/tapo-rv30-max-plus-gen2/
-
-- Tapo RV30 Max Plus
-  The hands-off robot that also wipes. A LiDAR-mapping, self-emptying vacuum at around £279 with a damp mop pad on the back - treat it as a vacuum first and the mop as a bonus, and know that it was a £80-cheaper machine earlier in the year.
-  Type: Robot vacuum + mop (self-emptying dock)
-  Key spec: 5,300Pa · LiDAR + IMU navigation · 3L auto-empty dock (~2 months) · app + Alexa/Google · 22mm climbing
-  Price band: budget (check Amazon.co.uk for today's price)
-  Buy it if: You want weeks of hands-off vacuuming without spending £400-plus. For a flat or small house that's mostly hard floors with a bit of low-pile carpet, this maps the home well, lets you clean room by room, and empties its own bin into the dock.
-  Skip it if: You're buying it mainly to mop - the mop here is a light wet wipe, not a scrub - or you have thick rugs and high thresholds it can get beached on.
-  Amazon ASIN: B0DGV8GTZY
-  Page: https://www.getpickforme.com/product/tapo-rv30-max-plus/
 
 - iRobot Roomba Max 705 Combo
   The hands-off pet-and-hard-floor pick. At £999 the Max 705 Combo pairs twin rubber brushes that hair cannot wrap with a roller mop the dock washes in hot water and dries, and then leaves you alone for about 75 days - as close to forgetting about it as this money buys.
