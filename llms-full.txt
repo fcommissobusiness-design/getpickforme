@@ -949,7 +949,7 @@ Shortlist hub: https://www.getpickforme.com/dehumidifiers/
 
 - Bosch Dry 4000
   The quiet one you can leave on at night. Three one-click modes instead of a menu, and the laundry cycle dries a full airer load in about eight hours.
-  Type: compressor
+  Type: Compressor dehumidifier
   Key spec: 16L/day · 33 m² · 38 dB night mode · 2.5L tank
   Price band: mid-to-premium (check Amazon.co.uk for today's price)
   Buy it if: You want it running in a bedroom or a hallway overnight and you don't want to hear it, and you'd rather buy a brand you can get parts and service for than the cheapest 20L on the page.
@@ -979,7 +979,7 @@ Shortlist hub: https://www.getpickforme.com/dehumidifiers/
 
 - EcoAir DD2 Simple Desiccant
   The cold-room desiccant, a size up from the DD1. If your damp problem is an unheated garage, loft or boat in winter, this keeps pulling water at low temperatures and gently warms the air while it works.
-  Type: Desiccant
+  Type: Desiccant dehumidifier
   Key spec: 9L/day desiccant · electronic control · laundry mode · 6.7kg
   Price band: mid (check Amazon.co.uk for today's price)
   Buy it if: You’re drying out a cold space - a garage, loft, conservatory, caravan or boat - where a compressor dehumidifier goes slow or freezes up, and you want something light to carry between rooms.
@@ -989,8 +989,8 @@ Shortlist hub: https://www.getpickforme.com/dehumidifiers/
 
 - Devola 12L Low Energy
   The value pick that keeps turning up in Which? Great Value lists. It pulls a room from clammy to comfortable, dries washing overnight for less than a tumble dryer, and owners checking their smart meter put the running cost near 5p an hour.
-  Type: compressor
-  Key spec: 12L/day · about 5p/hour to run · laundry mode · WHICH? Great Value
+  Type: Compressor dehumidifier
+  Key spec: 12L/day · about 5p/hour to run · laundry mode · Which? Great Value
   Price band: budget (check Amazon.co.uk for today's price)
   Buy it if: You want to kill condensation and dry the odd load of washing in a flat or a couple of rooms without watching the electricity meter - and you'd rather spend around £139.95 than £200.
   Skip it if: You've got a big or very damp house to dry out. 12L/day and a small tank is one-or-two-room territory, not whole-home kit.
@@ -999,7 +999,7 @@ Shortlist hub: https://www.getpickforme.com/dehumidifiers/
 
 - Bosch Dry 1000
   The little Bosch that surprises people. Rated for 17 m² and 34 dB on night mode, it clears a bedroom's humidity in minutes, wheels between rooms on its castors, and dries a load of washing overnight - the small end of a trusted range.
-  Type: compressor
+  Type: Compressor dehumidifier
   Key spec: 10L/day · 17 m² · 34 dB night mode · castors
   Price band: mid (check Amazon.co.uk for today's price)
   Buy it if: You want a quiet, tidy unit for a bedroom, single room or small flat, from a brand you can get parts and service for, and you mostly need to beat condensation or dry the odd airer of washing.
@@ -1009,7 +1009,7 @@ Shortlist hub: https://www.getpickforme.com/dehumidifiers/
 
 - Ebac 3850e
   The British answer to a British problem. A 21L/day compressor built for cold, wet rooms, with a guarantee aimed at condensation rather than a spec sheet - the one to buy when the damp is real.
-  Type: Compressor
+  Type: Compressor dehumidifier
   Key spec: 21L/day · made in Britain · Smart auto mode · air purification + dedicated laundry mode · Condensation Cure Guarantee
   Price band: premium (check Amazon.co.uk for today's price)
   Buy it if: You have a genuinely damp house - running mould, streaming windows, a cold back bedroom - and you want the machine designed for that problem rather than a general-purpose box. Ebac backs it with a guarantee on curing condensation, which no one else here offers.

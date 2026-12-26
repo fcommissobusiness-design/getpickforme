@@ -443,7 +443,7 @@ Q: I need a robot vacuum and you want the whole hands-off routine - empties itse
 A: The eufy X10 Pro Omni (Amazon ASIN B0F8NV2PJ5). The cheapest full omni station in the UK right now, because it is on the way out. eufy has moved to the C-series, and its own UK store is clearing the X10 Pro Omni at around £331.99 - £12 less than the Roborock Qrevo S Pro, which washes its pads in hot water where this one washes cold.
 
 Q: What is the best robot vacuum in the UK?
-A: There's no single best; it depends on budget. For most people the Roborock Qrevo S Pro is the sensible default: it empties itself and washes its own mop in 75C water, which is a flagship feature at a mid-range price. On a budget, the dreame D10 Plus Gen 2 gives you a self-emptying dock cheaply; for the very best clean, the Roborock Saros 20 leads on suction and mopping.
+A: There's no single best; it depends on budget. For most people the Roborock Qrevo S Pro is the sensible default: it empties itself and washes its own mop in 75°C water, which is a flagship feature at a mid-range price. On a budget, the dreame D10 Plus Gen 2 gives you a self-emptying dock cheaply; for the very best clean, the Roborock Saros 20 leads on suction and mopping.
 
 Q: Is a self-emptying robot vacuum worth it?
 A: For most people, yes. A self-emptying base means weeks of hands-off cleaning instead of emptying a small bin every day or two. It's the feature most worth paying for, more so than extra suction. Budget models under about £300 usually skip it.
@@ -503,7 +503,7 @@ Q: Is it worth paying over £500 for a robot vacuum?
 A: Only for a specific reason. Past this band you buy better edge and corner reach, navigation that copes with a complicated floor plan, and a mop with enough pressure to scrub rather than wipe. The machines just above the line get recommended a lot, so to be concrete: the eufy C28 Omni at £389 and the eufy Omni C30 at £599 are both good, and neither is a better buy than the L40 Ultra AE for a normal home. If your floors are mostly hard and you want clean floors kept clean, this budget does that job completely.
 
 Q: What is the best self-emptying robot vacuum in the UK?
-A: The Roborock Qrevo S Pro at around £319.99 is the best all-rounder: a self-emptying dock, 18,500Pa and a mop that washes itself in 75C water and then dries. If you only want the dust half of the job, the dreame D10 Plus Gen 2 at around £163.81 is the cheapest dock worth owning, with a 4L bag rated for 90 days. For carpet-heavy homes the Shark PowerDetect Robot at about £399.99 cleans harder.
+A: The Roborock Qrevo S Pro at around £319.99 is the best all-rounder: a self-emptying dock, 18,500Pa and a mop that washes itself in 75°C water and then dries. If you only want the dust half of the job, the dreame D10 Plus Gen 2 at around £163.81 is the cheapest dock worth owning, with a 4L bag rated for 90 days. For carpet-heavy homes the Shark PowerDetect Robot at about £399.99 cleans harder.
 
 Q: What is the cheapest robot vacuum with a self-emptying base?
 A: Around £163.81, the dreame D10 Plus Gen 2. It pairs LiDAR mapping with a 4L auto-empty dock rated for roughly 90 days, and owners confirm they go a month or more without touching it. You trade away suction (6,000Pa, so it skims deep carpet rather than deep-cleaning it) and mop washing, and reliability reports are mixed, so register the warranty.
