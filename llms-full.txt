@@ -496,13 +496,13 @@ Shortlist hub: https://www.getpickforme.com/cordless-vacuums/
   Type: Cordless stick
   Key spec: 150AW · up to 60 min · anti-tangle · dust light
   Price band: mid-to-premium (check Amazon.co.uk for today's price)
-  Buy it if: You want a real Dyson without V15 money. 150AW of suction, the anti-tangle All Floor Cones head and the green dust light, around £265.
+  Buy it if: You want a real Dyson without V15 money. 150AW of suction, the anti-tangle All Floor Cones head and the green dust light.
   Skip it if: You need genuine whole-home runtime on full power, or an LCD screen and the finest whole-machine HEPA filtration - that's the V12 or V15.
   Amazon ASIN: B0GR6CYS31
   Page: https://www.getpickforme.com/product/dyson-v10-konical/
 
 - Ultenic U18 Pro
-  The long-runtime budget pick. For £129 the U18 Pro states 80 minutes, 55,000Pa and a V-shaped anti-tangle roller, and it stands up on its own between rooms - the one to get if you want to finish the whole house on one charge without buying a second battery.
+  The long-runtime budget pick. The U18 Pro states 80 minutes, 55,000Pa and a V-shaped anti-tangle roller, and it stands up on its own between rooms - the one to get if you want to finish the whole house on one charge without buying a second battery.
   Type: Cordless stick vacuum
   Key spec: 55,000Pa · 600W brushless motor · up to 80 min · 1.8L dust cup · V-shaped anti-tangle roller · self-standing · 3/7 bendable wand · multi-cyclone pre-filtration
   Price band: budget (check Amazon.co.uk for today's price)
@@ -555,7 +555,7 @@ Shortlist hub: https://www.getpickforme.com/cordless-vacuums/
 Shortlist hub: https://www.getpickforme.com/robot-vacuums/
 
 - eufy X10 Pro Omni
-  The cheapest full omni station in the UK right now, because it is on the way out. eufy has moved to the C-series, and its own UK store is clearing the X10 Pro Omni at around £331.99 - £12 less than the Roborock Qrevo S Pro, which washes its pads in hot water where this one washes cold.
+  The cheapest full omni station in the UK right now, because it is on the way out. 
   Type: Robot vacuum + mop
   Key spec: Self-emptying · auto mop wash & dry
   Price band: mid-to-premium (check Amazon.co.uk for today's price)
@@ -705,7 +705,7 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Page: https://www.getpickforme.com/product/tapo-rv50-omni/
 
 - eufy C28 Omni
-  The value all-in-one. A self-emptying, self-washing roller mop and LiDAR navigation for around £389 - the hands-off robot for a flat or a small house that's mostly hard floors.
+  The value all-in-one. A self-emptying, self-washing roller mop and LiDAR navigation - the hands-off robot for a flat or a small house that's mostly hard floors.
   Type: Robot vacuum + mop (all-in-one station)
   Key spec: 15,000Pa · HydroJet self-cleaning roller mop · self-emptying + self-washing station · LiDAR
   Price band: mid-to-premium (check Amazon.co.uk for today's price)
@@ -740,7 +740,7 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Key spec: 35,000Pa · MopMaster 2.0: 1kg downward pressure, pads spinning at 180rpm · AeroTurbo multi-cyclone pre-filtration · anti-tangle floating brush · carpet detection with 12mm mop auto-lift · iPath 2.0 laser navigation · 6-in-1 station with 2.5L bag (60 days) · 2-year guarantee
   Price band: mid-to-premium (check Amazon.co.uk for today's price)
   Buy it if: You have carpet as well as hard floor and want one machine to take both seriously: 35,000Pa is flagship-grade for the money, and the mop pads spin three times a second under a kilo of pressure rather than being dragged. The station empties the bin and washes and dries the pads, and the multi-cyclone pre-filter is what keeps the suction up between filter changes.
-  Skip it if: You mostly have hard floors and a small flat - you are paying for carpet-depth suction you will not use, and the £389 C28 Omni does the hands-off bit for less. It is also a full-height robot, so it will not follow a slim model under a low sofa.
+  Skip it if: You mostly have hard floors and a small flat - you are paying for carpet-depth suction you will not use, and the C28 Omni does the hands-off bit for less. It is also a full-height robot, so it will not follow a slim model under a low sofa.
   Amazon ASIN: B0HC7B1LQ6
   Page: https://www.getpickforme.com/product/eufy-omni-c30/
 
@@ -933,7 +933,7 @@ Shortlist hub: https://www.getpickforme.com/dehumidifiers/
   Key spec: 12L/day · 35dB night mode · H13 HEPA air purifier · 2.5L front-loading tank · 5-year warranty · laundry mode · child lock
   Price band: mid-to-premium (check Amazon.co.uk for today's price)
   Buy it if: You have a 1-2 bed flat or a smaller UK home (up to ~50m²), and you want the Meaco quality (ultra-quiet, HEPA purifier, 5-year warranty) without paying £299.99 for the 25L flagship which would be overkill for your space.
-  Skip it if: You have a 3-5 bed house with cold walls and streaming windows every morning — 12L/day won't keep up, stretch to the Arete One 25L. Or you have a single damp bedroom corner — the Pro Breeze 12L does the job for £70 less.
+  Skip it if: You have a 3-5 bed house with cold walls and streaming windows every morning — 12L/day won't keep up, stretch to the Arete One 25L. 
   Amazon ASIN: B09TBKCCSS
   Page: https://www.getpickforme.com/product/meaco-arete-one-12l/
 
@@ -1042,7 +1042,7 @@ Shortlist hub: https://www.getpickforme.com/dehumidifiers/
   Type: Compressor dehumidifier
   Key spec: 10L/day · 35dB, Quiet Mark awarded · about 3p an hour to run at 24.5p/kWh · one-button laundry mode that runs six hours then stops · digital humidistat with target humidity · 2.6L tank with auto-off · hose spout for continuous drainage · 24h timer, child lock, auto-defrost · 2-year warranty
   Price band: budget (check Amazon.co.uk for today's price)
-  Buy it if: You want the brand that the damp-and-mould crowd actually recommends, in a flat or a two-bed house, without spending £180. This is the plain one: no app, no fancy screen, one button for laundry mode and a humidistat that shuts the machine off when the room hits target. The 35dB figure is the reason it earns its keep in a bedroom - most dehumidifiers at this money sit in the mid-40s, which is the difference between background noise and a thing you switch off to watch television.
+  Buy it if: This is the plain one: no app, no fancy screen, one button for laundry mode and a humidistat that shuts the machine off when the room hits target. The 35dB figure is the reason it earns its keep in a bedroom - most dehumidifiers at this money sit in the mid-40s, which is the difference between background noise and a thing you switch off to watch television.
   Skip it if: The damp room is cold, or it is big. Ten litres a day is a one-or-two-room figure, so a whole 3-bed with condensation on every window wants the Arete One 25L; and in a garage or conservatory below about 10°C a compressor ices up and a desiccant like the EcoAir DD1 keeps working. The laundry mode is also a fixed six hours, with no way to extend it in one press.
   Amazon ASIN: B07DFPH8PD
   Page: https://www.getpickforme.com/product/meacodry-abc-10l/

@@ -792,10 +792,10 @@
           "price": null,
           "priceCurrency": null,
           "priceAsOf": null,
-          "priceSource": "editorial guide price, not read from Amazon",
+          "priceSource": null,
           "soldBy": null,
           "asin": "B0GR6CYS31",
-          "buy_it_if": "You want a real Dyson without V15 money. 150AW of suction, the anti-tangle All Floor Cones head and the green dust light, around £265.",
+          "buy_it_if": "You want a real Dyson without V15 money. 150AW of suction, the anti-tangle All Floor Cones head and the green dust light.",
           "skip_it_if": "You need genuine whole-home runtime on full power, or an LCD screen and the finest whole-machine HEPA filtration - that's the V12 or V15.",
           "url": "https://www.getpickforme.com/product/dyson-v10-konical/"
         },
@@ -809,7 +809,7 @@
           "price": null,
           "priceCurrency": null,
           "priceAsOf": null,
-          "priceSource": "editorial guide price, not read from Amazon",
+          "priceSource": null,
           "soldBy": null,
           "asin": "B0G4VNL2W9",
           "buy_it_if": "You want one battery to cover the whole house without a mid-clean break, and you would rather not buy a spare pack - and you do not mind that the trade for it is weight. The wand folds at two points so it slides under a sofa or bed without you kneeling, and it stands upright on its own when you let go - which sounds like a gimmick until you have hunted for somewhere to lean a vacuum mid-job.",
@@ -901,7 +901,7 @@
           "price": null,
           "priceCurrency": null,
           "priceAsOf": null,
-          "priceSource": "editorial guide price, not read from Amazon",
+          "priceSource": null,
           "soldBy": null,
           "asin": "B0F8NV2PJ5",
           "buy_it_if": "You want the whole hands-off routine - empties itself, washes its own mop, refills its own water tank - for the least money anyone is asking for it, and you do not mind buying a model eufy has stopped promoting.",
@@ -1156,7 +1156,7 @@
           "price": null,
           "priceCurrency": null,
           "priceAsOf": null,
-          "priceSource": "editorial guide price, not read from Amazon",
+          "priceSource": null,
           "soldBy": null,
           "asin": "B0FPQCY9NG",
           "buy_it_if": "You want a hands-off robot for a mostly hard-floor home - fill the water and empty the bin about once a week and otherwise forget it - without paying flagship money.",
@@ -1211,7 +1211,7 @@
           "soldBy": "AnkerDirect UK",
           "asin": "B0HC7B1LQ6",
           "buy_it_if": "You have carpet as well as hard floor and want one machine to take both seriously: 35,000Pa is flagship-grade for the money, and the mop pads spin three times a second under a kilo of pressure rather than being dragged. The station empties the bin and washes and dries the pads, and the multi-cyclone pre-filter is what keeps the suction up between filter changes.",
-          "skip_it_if": "You mostly have hard floors and a small flat - you are paying for carpet-depth suction you will not use, and the £389 C28 Omni does the hands-off bit for less. It is also a full-height robot, so it will not follow a slim model under a low sofa.",
+          "skip_it_if": "You mostly have hard floors and a small flat - you are paying for carpet-depth suction you will not use, and the C28 Omni does the hands-off bit for less. It is also a full-height robot, so it will not follow a slim model under a low sofa.",
           "url": "https://www.getpickforme.com/product/eufy-omni-c30/"
         },
         {
@@ -1486,11 +1486,11 @@
           "price": null,
           "priceCurrency": null,
           "priceAsOf": null,
-          "priceSource": "editorial guide price, not read from Amazon",
+          "priceSource": null,
           "soldBy": null,
           "asin": "B09TBKCCSS",
           "buy_it_if": "You have a 1-2 bed flat or a smaller UK home (up to ~50m²), and you want the Meaco quality (ultra-quiet, HEPA purifier, 5-year warranty) without paying £299.99 for the 25L flagship which would be overkill for your space.",
-          "skip_it_if": "You have a 3-5 bed house with cold walls and streaming windows every morning — 12L/day won't keep up, stretch to the Arete One 25L. Or you have a single damp bedroom corner — the Pro Breeze 12L does the job for £70 less.",
+          "skip_it_if": "You have a 3-5 bed house with cold walls and streaming windows every morning — 12L/day won't keep up, stretch to the Arete One 25L. ",
           "url": "https://www.getpickforme.com/product/meaco-arete-one-12l/"
         },
         {
@@ -1625,7 +1625,7 @@
           "priceSource": "Amazon partner API",
           "soldBy": "Meaco (UK)",
           "asin": "B07DFPH8PD",
-          "buy_it_if": "You want the brand that the damp-and-mould crowd actually recommends, in a flat or a two-bed house, without spending £180. This is the plain one: no app, no fancy screen, one button for laundry mode and a humidistat that shuts the machine off when the room hits target. The 35dB figure is the reason it earns its keep in a bedroom - most dehumidifiers at this money sit in the mid-40s, which is the difference between background noise and a thing you switch off to watch television.",
+          "buy_it_if": "This is the plain one: no app, no fancy screen, one button for laundry mode and a humidistat that shuts the machine off when the room hits target. The 35dB figure is the reason it earns its keep in a bedroom - most dehumidifiers at this money sit in the mid-40s, which is the difference between background noise and a thing you switch off to watch television.",
           "skip_it_if": "The damp room is cold, or it is big. Ten litres a day is a one-or-two-room figure, so a whole 3-bed with condensation on every window wants the Arete One 25L; and in a garage or conservatory below about 10°C a compressor ices up and a desiccant like the EcoAir DD1 keeps working. The laundry mode is also a fixed six hours, with no way to extend it in one press.",
           "url": "https://www.getpickforme.com/product/meacodry-abc-10l/"
         }

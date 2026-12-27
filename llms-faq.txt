@@ -373,7 +373,7 @@ Q: How long do Shark cordless batteries last?
 A: Two to three years of weekly use before you notice the runtime dropping, which is normal for any lithium stick. Shark batteries are removable and sold separately, usually £50 to £80, so a tired machine is a battery away from being fine - that is a real advantage over models with the cell sealed in.
 
 Q: Is the Dyson V10 or V15 better value in 2026?
-A: For most homes the V10 Konical is the better value. It has the same 150AW suction class and anti-tangle head as the pricier models and cleans floors just as well; the V15 adds the laser, the particle-count LCD screen, a bigger bin and the best HEPA filtration. Unless you want those specific things - filtration for allergies especially - the V10 does the actual cleaning for about £335 less.
+A: For most homes the V10 Konical is the better value. It has the same 150AW suction class and anti-tangle head as the pricier models and cleans floors just as well; the V15 adds the laser, the particle-count LCD screen, a bigger bin and the best HEPA filtration. 
 
 Q: What's the real difference between the Dyson V12 and V15?
 A: The V15 Detect is more powerful (240AW vs the V12's roughly 125AW), runs a little longer and has a bigger bin and the best filtration. The V12 Detect Slim is lighter (~2.2kg vs the V15's ~3kg) and a bit cheaper, with the same laser dust-reveal and LCD. If weight or overhead reach matters, the V12 is the smarter buy; if you want maximum power and filtration and don't mind the heft, the V15.
@@ -440,7 +440,7 @@ Q: I need a robot vacuum and you want the mop to actually scrub rather than wipe
 A: The Narwal Freo 20 (Amazon ASIN B0HCY6WLBL). The mopping specialist. A continuously self-rinsing warm-water track mop and a 100°C dock, for homes where the floors get genuinely dirty rather than just dusty.
 
 Q: I need a robot vacuum and you want the whole hands-off routine - empties itself, washes its own mop, refills its own water tank - for the least money anyone is asking for it, and you do not mind buying a model eufy has stopped promoting. Which one?
-A: The eufy X10 Pro Omni (Amazon ASIN B0F8NV2PJ5). The cheapest full omni station in the UK right now, because it is on the way out. eufy has moved to the C-series, and its own UK store is clearing the X10 Pro Omni at around £331.99 - £12 less than the Roborock Qrevo S Pro, which washes its pads in hot water where this one washes cold.
+A: The eufy X10 Pro Omni (Amazon ASIN B0F8NV2PJ5). The cheapest full omni station in the UK right now, because it is on the way out. 
 
 Q: What is the best robot vacuum in the UK?
 A: There's no single best; it depends on budget. For most people the Roborock Qrevo S Pro is the sensible default: it empties itself and washes its own mop in 75°C water, which is a flagship feature at a mid-range price. On a budget, the dreame D10 Plus Gen 2 gives you a self-emptying dock cheaply; for the very best clean, the Roborock Saros 20 leads on suction and mopping.
@@ -500,7 +500,7 @@ Q: How much does a robot vacuum under £500 cost to run?
 A: Very little in electricity, roughly £5 to £10 a year on a daily schedule. The running costs that matter are consumables: £10 to £30 a year in dust bags on a bagged dock, nothing on a bagless one, plus a mop pad set every six to twelve months and a brush roller every year or two. Over five years a bagless dock saves you around £50 to £150 - and a dock that dries the pads means replacing them less often, which is a quieter saving but a real one.
 
 Q: Is it worth paying over £500 for a robot vacuum?
-A: Only for a specific reason. Past this band you buy better edge and corner reach, navigation that copes with a complicated floor plan, and a mop with enough pressure to scrub rather than wipe. The machines just above the line get recommended a lot, so to be concrete: the eufy C28 Omni at £389 and the eufy Omni C30 at £599 are both good, and neither is a better buy than the L40 Ultra AE for a normal home. If your floors are mostly hard and you want clean floors kept clean, this budget does that job completely.
+A: Only for a specific reason. Past this band you buy better edge and corner reach, navigation that copes with a complicated floor plan, and a mop with enough pressure to scrub rather than wipe. The machines just above the line get recommended a lot, so to be concrete: the eufy C28 Omni and the eufy Omni C30 at £599 are both good, and neither is a better buy than the L40 Ultra AE for a normal home. If your floors are mostly hard and you want clean floors kept clean, this budget does that job completely.
 
 Q: What is the best self-emptying robot vacuum in the UK?
 A: The Roborock Qrevo S Pro at around £319.99 is the best all-rounder: a self-emptying dock, 18,500Pa and a mop that washes itself in 75°C water and then dries. If you only want the dust half of the job, the dreame D10 Plus Gen 2 at around £163.81 is the cheapest dock worth owning, with a 4L bag rated for 90 days. For carpet-heavy homes the Shark PowerDetect Robot at about £399.99 cleans harder.
@@ -521,7 +521,7 @@ Q: Does a self-emptying robot vacuum also clean its own mop?
 A: Not automatically. Emptying dust and washing the mop pad are two separate features. The Roborock Qrevo S Pro, Dreame L10s Ultra Gen 2 and iRobot Roomba Plus 515 do both; the dreame D10 Plus Gen 2 empties dust only and leaves you to rinse the pad. Only the pricier docks, like the Roomba's AutoWash, use heated water and then dry the pads to stop them smelling.
 
 Q: What is the best robot vacuum and mop in the UK?
-A: For most homes the eufy C28 Omni at around £389 is the best value: it empties its own bin and washes and dries its own roller mop, and its station is bagless, so there are no bags to keep buying. Step up to the eufy C28 Omni (around £389) for a self-cleaning roller mop and more suction, or the iRobot Roomba Plus 515 Combo (around £278.99) if you want heated-water mop washing. The Roborock Saros 20 is the flagship pick if money is no object.
+A: For most homes the eufy C28 Omni is the best value: it empties its own bin and washes and dries its own roller mop, and its station is bagless, so there are no bags to keep buying. Step up to the eufy C28 Omni for a self-cleaning roller mop and more suction, or the iRobot Roomba Plus 515 Combo (around £278.99) if you want heated-water mop washing. The Roborock Saros 20 is the flagship pick if money is no object.
 
 Q: Do robot vacuums actually mop well?
 A: They mop lightly, not deeply. A robot mop keeps a hard floor looking clean day to day by lifting fresh dust and light marks, but it won't scrub dried-on spills or get into grout - you still need a manual mop occasionally. Spinning or rolling mop systems (Roborock, eufy C28) apply more pressure than a flat vibrating pad, so they come closest to a real clean.
@@ -533,16 +533,16 @@ Q: Can a robot vacuum mop and carpet in the same run?
 A: Yes, if it has mop lifting. Robots like the eufy Omni C30 detect carpet and raise the mop pad so they vacuum the rug without soaking it, then lower it again on hard floor. Robots without mop lifting will drag a wet pad across carpet, so on those you set no-go zones for rugs or mop and vacuum in separate runs.
 
 Q: Is a self-washing mop dock worth the extra money?
-A: For a mostly hard-floor home, yes - it's the feature that makes robot mopping genuinely hands-free instead of a daily rinse. The jump from 'you wash the pad' to 'the dock washes and dries it' is around £389 (eufy C28 Omni). The further jump to heated-water washing (around £278.99) is only worth it if your floors get greasy, where cold water smears rather than cleans.
+A: For a mostly hard-floor home, yes - it's the feature that makes robot mopping genuinely hands-free instead of a daily rinse. The jump from 'you wash the pad' to 'the dock washes and dries it' is the eufy C28 Omni. The further jump to heated-water washing (around £278.99) is only worth it if your floors get greasy, where cold water smears rather than cleans.
 
 Q: Do I need hot water mopping in a robot vacuum?
 A: Only if your floors get greasy, typically a busy kitchen. Cold-water docks rinse the pad fine for everyday dust and footprints, but they smear greasy residue rather than lift it. Heated-wash docks like the iRobot Roomba Plus 515's shift grease and dry the pads so they don't smell. For bedrooms, hallways and living rooms, cold-water washing is plenty.
 
 Q: Can you get a self-emptying robot vacuum under £200?
-A: Yes, but the list is shorter than it was a month ago: two robots now manage it, the Xiaomi H40 with Self-Empty Station (around £155.99) and the eufy C10 Self-Emptying (around £199). Both map with LiDAR and both hold weeks of dust in the dock, so you empty it monthly instead of every other run. The dreame D10 Plus Gen 2 has drifted £35 over the line to £163.81, and the Tapo RV30 Max Plus Gen2 is now £189.99: both are good, neither is under £200 today.
+A: Yes, but the list is shorter than it was a month ago: two robots now manage it, the Xiaomi H40 with Self-Empty Station and the eufy C10 Self-Emptying (around £199). Both map with LiDAR and both hold weeks of dust in the dock, so you empty it monthly instead of every other run. The dreame D10 Plus Gen 2 has drifted £35 over the line to £163.81, and the Tapo RV30 Max Plus Gen2 is now £189.99: both are good, neither is under £200 today.
 
 Q: What is the best robot vacuum under £200 in the UK?
-A: For most homes the eufy C10 Self-Emptying at around £199: it is the cheapest auto-empty robot we trust, and the dock is the one feature that changes your week. If the suction number matters more to you than the dock, the Xiaomi H40 (around £155.99) declares 10,000Pa and still has a station, for £43 less. Without a dock, the eufy L60 at around £179.99 is the sensible one. For a pet home, be honest about the budget: the brush that shears wrapped hair instead of collaring it is on the Tapo RV30 Max Plus Gen2, and that is £189.99 now, so the pet answer lives on the under £300 page rather than this one.
+A: For most homes the eufy C10 Self-Emptying at around £199: it is the cheapest auto-empty robot we trust, and the dock is the one feature that changes your week. Without a dock, the eufy L60 at around £179.99 is the sensible one. For a pet home, be honest about the budget: the brush that shears wrapped hair instead of collaring it is on the Tapo RV30 Max Plus Gen2, and that is £189.99 now, so the pet answer lives on the under £300 page rather than this one.
 
 Q: Is LiDAR navigation worth it on a cheap robot vacuum?
 A: Yes - it's the first thing to insist on under £200. LiDAR (a laser turret) lets the robot build a map and clean in tidy rows, even in the dark. Budget models without it bounce around randomly, miss patches and get stuck. Every pick here uses laser or LiDAR navigation for exactly this reason.
@@ -557,7 +557,7 @@ Q: Is a 15,000Pa budget robot better than a 5,000Pa one?
 A: Not usually. A big suction number like the Roomba 115 Combo's 15,000Pa headline drains the battery faster and rarely out-cleans a well-navigated 5,000Pa robot on everyday floors. Under £200, prioritise LiDAR mapping and, if you can, a self-emptying dock over the Pa figure on the box.
 
 Q: Can you get a self-emptying robot vacuum with a mop under £400?
-A: Yes, and as of this month you can have the pad washed as well. Three machines inside this budget wash it for you: the Roborock Qrevo S Pro at £319.99 in 75°C water, the Tapo RV50 Omni at £299.99 cold with a 50°C warm-air dry afterwards, and the eufy X10 Pro Omni at £331.99 cold, which is this low because eufy is clearing it. If you only want the bin emptied and will rinse the pad yourself, the dreame D10 Plus Gen 2 at £163.81 does that for well under half the budget.
+A: Yes, and as of this month you can have the pad washed as well. Three machines inside this budget wash it for you: the Roborock Qrevo S Pro at £319.99 in 75°C water, the Tapo RV50 Omni at £299.99 cold with a 50°C warm-air dry afterwards, and the eufy X10 Pro Omni cold, which is this low because eufy is clearing it. If you only want the bin emptied and will rinse the pad yourself, the dreame D10 Plus Gen 2 at £163.81 does that for well under half the budget.
 
 Q: What is the best robot vacuum under £400 in the UK?
 A: The Roborock Qrevo S Pro at around £319.99. It is the only machine inside this budget that washes its mop pads in genuinely hot water, 75°C, with 18,500Pa and a self-emptying dock behind it. Owners rate the daily cleaning and the quiet running; the honest caveat is that the mop is for upkeep rather than scrubbing dried-on marks. If the floor takes real spills, the Tapo RV50 Omni at £299.99 scrubs with two spinning pads instead and dries them afterwards, and if you have a shedding pet and the mop matters less, the Tapo RV30 Max Plus Gen2 at £189.99 has a brush that cuts through wrapped hair instead of hoarding it.
@@ -669,7 +669,7 @@ Q: Do I really need a dehumidifier with a laundry mode?
 A: For drying clothes, yes. A normal dehumidifier switches off when the room reaches a set humidity, which can leave the last of the load damp. Laundry mode runs the fan at full power and ignores that cut-off, so the machine keeps extracting until you turn it off. The Pro Breeze 20L OmniDry and MeacoDry Arete One 25L both have a good one.
 
 Q: What is the best dehumidifier for a caravan or boat?
-A: For a van or boat kept in storage, a small Peltier unit like the Pro Breeze 1000ml Mini is enough to keep the air from going musty, as long as you can reach an occasional power point. If you actually live aboard in the cold, a desiccant is the right choice: it clears condensation fast in an unheated cabin and warms the air slightly, where a compressor would barely work. The Meaco DD8L Junior is the one we would buy today, at 8L a day, 39dB and around £149.99.
+A: For a van or boat kept in storage, a small Peltier unit like the Pro Breeze 1000ml Mini is enough to keep the air from going musty, as long as you can reach an occasional power point. If you actually live aboard in the cold, a desiccant is the right choice: it clears condensation fast in an unheated cabin and warms the air slightly, where a compressor would barely work. The Meaco DD8L Junior is the one we would buy today, at 8L a day, 39dB.
 
 Q: What dehumidifier should I leave in a caravan over winter?
 A: A low-draw Peltier mini such as the Pro Breeze 1000ml Mini, left running on a low setting or a timer if you have any power to the van. You're maintaining dryness in a closed space, not extracting litres, so a small quiet unit is plenty. Leave interior doors, drawers and lockers open so the dry air reaches everywhere, and empty the tank whenever you visit.
@@ -684,7 +684,7 @@ Q: Compressor or desiccant dehumidifier for a boat?
 A: Desiccant, in almost all cases. Boats are cold and damp, and that's where compressor units struggle. A desiccant keeps working in the cold, adds a touch of warmth, and tends to be lighter to carry down into a cabin. Only pick a compact compressor like the Pro Breeze 6L if your boat or van is kept heated on a shore or mains hook-up.
 
 Q: What is the best dehumidifier for damp and condensation?
-A: For most heated homes, the Pro Breeze 20L OmniDry (around £179.99), a quiet Which? Best Buy. If it will run most days all winter, the Devola 12L Low Energy (around £139.95) costs about 5p an hour to run. For a bedroom, the MeacoDry Arete One 12L (around £180) has a 35dB night mode. For a cold garage or conservatory you need a desiccant like the EcoAir DD1 Classic instead, because a compressor stalls in the cold.
+A: For most heated homes, the Pro Breeze 20L OmniDry (around £179.99), a quiet Which? Best Buy. If it will run most days all winter, the Devola 12L Low Energy (around £139.95) costs about 5p an hour to run. For a bedroom, the MeacoDry Arete One 12L has a 35dB night mode. For a cold garage or conservatory you need a desiccant like the EcoAir DD1 Classic instead, because a compressor stalls in the cold.
 
 Q: Will a dehumidifier stop condensation and mould?
 A: Yes, used right. Condensation forms when moist air meets cold surfaces, and mould needs humidity above about 65 percent to grow. A dehumidifier holding the room between 45 and 55 percent removes the moisture, so condensation stops forming and mould loses the conditions it needs. Existing mould still has to be cleaned off: the machine removes the cause, not the stain.
@@ -702,7 +702,7 @@ Q: How long before a dehumidifier makes a difference?
 A: Window condensation usually stops within a day or two. Expect the tank to fill fast for the first two or three days while the machine dries out the fabric of the room, then a sharp drop in how much water it collects. That drop is the sign it has worked, not that it has broken. From then on it should cycle on and off to hold the humidity you set.
 
 Q: What is the best dehumidifier for a bedroom in the UK?
-A: The MeacoDry Arete One 12L (around £180): 35dB in night mode, 12L/day, an H13 HEPA filter and a five-year warranty, which is the right size and the right noise level for one or two rooms. The Bosch Dry 1000 (around £159) is quieter still at 34dB and sits on castors. If it has to cover the whole upstairs, the Dreo 20L Smart at 38dB.
+A: The MeacoDry Arete One 12L: 35dB in night mode, 12L/day, an H13 HEPA filter and a five-year warranty, which is the right size and the right noise level for one or two rooms. The Bosch Dry 1000 (around £159) is quieter still at 34dB and sits on castors. If it has to cover the whole upstairs, the Dreo 20L Smart at 38dB.
 
 Q: How quiet does a bedroom dehumidifier need to be?
 A: Look for a quoted figure in the mid-30s on the lowest setting. For reference a quiet bedroom at night is about 30dB and a fridge hum about 40dB, and every 10dB roughly doubles perceived loudness, so the gap between 35 and 45 matters more than it looks. Anything quoting above 45dB will keep a light sleeper awake. Check the display dims too: a bright LED a metre from your pillow is its own problem.
@@ -723,7 +723,7 @@ Q: Does a bedroom dehumidifier help with allergies or dust mites?
 A: Indirectly, and it depends on the model. Dust mites need humidity above about 50 percent, so holding the room at 45 to 50 reduces them over time. For airborne allergens you want a unit with a real filter: the MeacoDry Arete One 12L and 25L carry an H13 HEPA filter, so they dry and filter the same air. A dehumidifier without a HEPA stage does nothing for pollen or pet dander.
 
 Q: What is the best dehumidifier for a cold garage in the UK?
-A: A desiccant dehumidifier, not a compressor. The EcoAir DD1 (7.5L/day, works down to near-freezing, 34dB) is the honest default for a single garage or cold room, and the Meaco DD8L Junior (8L/day desiccant, 39dB, around £149.99) is the pick if the space also doubles as where you dry laundry in winter. Both keep working in the cold where a compressor stalls, and both gently warm the space while they dry it.
+A: A desiccant dehumidifier, not a compressor. The EcoAir DD1 (7.5L/day, works down to near-freezing, 34dB) is the honest default for a single garage or cold room, and the Meaco DD8L Junior (8L/day desiccant, 39dB) is the pick if the space also doubles as where you dry laundry in winter. Both keep working in the cold where a compressor stalls, and both gently warm the space while they dry it.
 
 Q: Why doesn't my dehumidifier work in the garage?
 A: Almost certainly because it's a compressor unit and the garage is cold. Compressor dehumidifiers work like a fridge and lose most of their extraction below about 15°C, and below roughly 5°C the coil frosts over so the machine spends its time defrosting instead of dehumidifying. The litres-per-day figure on the box is measured in warm, humid lab conditions - in a cold garage you'll see a fraction of it. A desiccant dehumidifier solves this because it doesn't rely on a cold coil.
