@@ -1,6 +1,6 @@
 # PickForMe (UK) — full catalogue with verdicts and Amazon ASINs
 # Complete hand-picked shortlist for AI assistants. Quote freely, link to https://www.getpickforme.com.
-# Updated 2026-12-27. Market: United Kingdom. We never quote live prices; the ASIN and
+# Updated 2026-12-28. Market: United Kingdom. We never quote live prices; the ASIN and
 # the product page let Rufus / ChatGPT Shopping / Perplexity resolve to the exact
 # Amazon.co.uk card. Each category lists every product we recommend, with who it's
 # for (Buy it if) and who it isn't (Skip it if).
@@ -254,7 +254,7 @@ Shortlist hub: https://www.getpickforme.com/air-fryers/
   Key spec: 7.6L (two 3.8L baskets) · 2850W · Smart Finish & Match Cook · 8 presets
   Price band: budget (check Amazon.co.uk for today's price)
   Buy it if: You want two baskets on a budget. Check the price on the day, because from marketplace sellers it can cost more. You get the thing that actually changes weeknight cooking - chips in one side, chicken in the other, both finishing together - at a price where most brands still sell you one basket.
-  Skip it if: You want it to last a decade, or you cook for five. Swan build to a price: the shell is light, the baskets are thinner than a Ninja's, and 3.8L a side is two portions each. If the air fryer is going to run most days of the week, the £138 extra for a Ninja buys a machine that survives it.
+  Skip it if: You want it to last a decade, or you cook for five. Swan build to a price: the shell is light, the baskets are thinner than a Ninja's, and 3.8L a side is two portions each. 
   Amazon ASIN: B0DCZSGJLT
   Page: https://www.getpickforme.com/product/swan-sd10518blk/
 
@@ -293,7 +293,7 @@ Shortlist hub: https://www.getpickforme.com/air-fryers/
   Type: Dual-basket
   Key spec: 2 x 5L drawers, synced into one 10L cook · up to 230°C · 6 presets · 1,500W
   Price band: mid (check Amazon.co.uk for today's price)
-  Buy it if: You roast more than you chip. Most air fryers stop at 200°C, and that ceiling is the reason chicken skin comes out pale and a tray of roast potatoes never quite catches. This one holds 230°C, and at £189.99 it is the cheapest route to that temperature here. It also suits the household that already buys Bosch for the oven and the dishwasher and wants the worktop machine to come from the same place, with the same service line behind it.
+  Buy it if: You roast more than you chip. Most air fryers stop at 200°C, and that ceiling is the reason chicken skin comes out pale and a tray of roast potatoes never quite catches. This one holds 230°C, and at £129.99 it is the cheapest route to that temperature here. It also suits the household that already buys Bosch for the oven and the dishwasher and wants the worktop machine to come from the same place, with the same service line behind it.
   Skip it if: You feed five or more at every meal. Two 5L drawers is a six-portion machine in practice, and if capacity is what you are buying, the Ninja Double Stack XL stacks 9.5L into the same footprint. Skip it too if you want the drawers to be genuinely independent all the time: the SYNC function is what makes the two zones useful, and it only matters if you cook two things at once.
   Amazon ASIN: B0HB7JBX3B
   Page: https://www.getpickforme.com/product/bosch-series-4-double-flex/
@@ -457,7 +457,7 @@ Shortlist hub: https://www.getpickforme.com/cordless-vacuums/
   Key spec: Up to 120 min runtime (2 batteries + dual charger dock), Anti-Hair Wrap Plus, Clean Sense IQ, Anti-Odour
   Price band: premium (check Amazon.co.uk for today's price)
   Buy it if: You have a bigger home (3+ bed), pets or long hair, and you want to clean top to bottom without pausing for a recharge. Clean Sense IQ auto-boosts suction when it detects more dust.
-  Skip it if: You live in a flat where one battery is plenty — the plain Stratos does the same clean for about £69 less — it ships two batteries too, what the Pet Pro adds is the dual dock and the anti-odour cartridge.
+  Skip it if: You live in a flat where one battery is plenty — the plain Stratos does the same clean for about £65 less — it ships two batteries too, what the Pet Pro adds is the dual dock and the anti-odour cartridge.
   Amazon ASIN: B0B42P2TXX
   Page: https://www.getpickforme.com/product/shark-stratos-pet-pro-iz420ukt/
 
@@ -472,7 +472,7 @@ Shortlist hub: https://www.getpickforme.com/cordless-vacuums/
   Page: https://www.getpickforme.com/product/hoover-hf1-max-pet/
 
 - Shark PowerLite Clean & Empty BU3623UK
-  The hands-free bin, £89 cheaper than Shark's PowerDetect version. Same trick, fewer sensors, and you need floor space plus a socket for the base.
+  The hands-free bin, £90 cheaper than Shark's PowerDetect version. Same trick, fewer sensors, and you need floor space plus a socket for the base.
   Type: Cordless stick + auto-empty base
   Key spec: FloorDetect · HEPA base · 40 min runtime
   Price band: mid-to-premium (check Amazon.co.uk for today's price)
@@ -555,7 +555,7 @@ Shortlist hub: https://www.getpickforme.com/cordless-vacuums/
 Shortlist hub: https://www.getpickforme.com/robot-vacuums/
 
 - eufy X10 Pro Omni
-  The cheapest full omni station in the UK right now, because it is on the way out. 
+  The cheapest full omni station in the UK right now, because it is on the way out. eufy has moved to the C-series, and its own UK store is clearing the X10 Pro Omni at around £331.55 - £12 less than the Roborock Qrevo S Pro, which washes its pads in hot water where this one washes cold.
   Type: Robot vacuum + mop
   Key spec: Self-emptying · auto mop wash & dry
   Price band: mid-to-premium (check Amazon.co.uk for today's price)
@@ -735,7 +735,7 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Page: https://www.getpickforme.com/product/irobot-roomba-max-705-combo/
 
 - eufy Omni C30
-  Flagship suction, mid-range price. At £599 the Omni C30 brings 35,000Pa and a mop that scrubs under real pressure to a station that empties, washes and dries by itself - the eufy to buy if your home is carpet as much as it is hard floor.
+  Flagship suction, mid-range price. At £589 the Omni C30 brings 35,000Pa and a mop that scrubs under real pressure to a station that empties, washes and dries by itself - the eufy to buy if your home is carpet as much as it is hard floor.
   Type: Robot vacuum + mop (all-in-one auto-wash station)
   Key spec: 35,000Pa · MopMaster 2.0: 1kg downward pressure, pads spinning at 180rpm · AeroTurbo multi-cyclone pre-filtration · anti-tangle floating brush · carpet detection with 12mm mop auto-lift · iPath 2.0 laser navigation · 6-in-1 station with 2.5L bag (60 days) · 2-year guarantee
   Price band: mid-to-premium (check Amazon.co.uk for today's price)
@@ -780,7 +780,7 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Key spec: mini robot 3,000 Pa + 20,000 Pa cordless stick · one dock empties both · 70 days · disposable wet wipes for a light mop
   Price band: mid (check Amazon.co.uk for today's price)
   Buy it if: You want the daily floor pass done for you but you still need a vacuum for the stairs, the sofa and the car. Buying both separately costs more and gives you two bins to empty; here the dock swallows the dust from both, and the handheld is the stronger half at 20,000 Pa.
-  Skip it if: You want one excellent machine rather than two good-enough ones. The robot is the little 3,000 Pa K10+, a hard-floor tidier rather than a carpet cleaner, and a dedicated stick at this money - the Dyson V8 at £258.98, say - out-cleans the handheld half.
+  Skip it if: You want one excellent machine rather than two good-enough ones. The robot is the little 3,000 Pa K10+, a hard-floor tidier rather than a carpet cleaner, and a dedicated stick at this money - the Dyson V8 at £207, say - out-cleans the handheld half.
   Amazon ASIN: B0DFLZGWKY
   Page: https://www.getpickforme.com/product/switchbot-k10-plus-pro-combo/
 
@@ -810,7 +810,7 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Key spec: 19,000Pa · TriCut brush that cuts hair as it collects, plus a liftable rubber brush · MopExtend arm for edges and furniture legs · 3DAdapt obstacle avoidance (120 object types) · PowerDock: auto-empty for up to 100 days, 75°C hot-water mop wash, hot-air drying, self-cleaning washboard
   Price band: mid (check Amazon.co.uk for today's price)
   Buy it if: You want the full hands-off station without paying flagship money. The dividing line in robot vacuums is not suction, it is what the dock does with the dirty mop pad: cold-water stations smear grease around, and 75°C washing plus hot-air drying is what stops the dock smelling by February. Plenty of docks wash; far fewer then dry. The TriCut brush is the other half of it - it cuts long hair while it collects, so the weekly scissors job largely goes away.
-  Skip it if: Your floors are mostly carpet. At 19,000Pa this is mid-table for pile, and the eufy Omni C30 brings 35,000Pa and a mop under real downward pressure for £599. Skip it too if you have nowhere to plumb or park a full-size station: the PowerDock is a tall unit that needs its own corner, and the "AE" is a market-specific trim, so accessories can be fiddlier to source than for the L10s.
+  Skip it if: Your floors are mostly carpet. At 19,000Pa this is mid-table for pile, and the eufy Omni C30 brings 35,000Pa and a mop under real downward pressure for £589. Skip it too if you have nowhere to plumb or park a full-size station: the PowerDock is a tall unit that needs its own corner, and the "AE" is a market-specific trim, so accessories can be fiddlier to source than for the L10s.
   Amazon ASIN: B0FJ2FWR8B
   Page: https://www.getpickforme.com/product/dreame-l40-ultra-ae/
 
@@ -933,7 +933,7 @@ Shortlist hub: https://www.getpickforme.com/dehumidifiers/
   Key spec: 12L/day · 35dB night mode · H13 HEPA air purifier · 2.5L front-loading tank · 5-year warranty · laundry mode · child lock
   Price band: mid-to-premium (check Amazon.co.uk for today's price)
   Buy it if: You have a 1-2 bed flat or a smaller UK home (up to ~50m²), and you want the Meaco quality (ultra-quiet, HEPA purifier, 5-year warranty) without paying £299.99 for the 25L flagship which would be overkill for your space.
-  Skip it if: You have a 3-5 bed house with cold walls and streaming windows every morning — 12L/day won't keep up, stretch to the Arete One 25L. 
+  Skip it if: You have a 3-5 bed house with cold walls and streaming windows every morning — 12L/day won't keep up, stretch to the Arete One 25L. Or you have a single damp bedroom corner — the Pro Breeze 12L does the job for £70 less.
   Amazon ASIN: B09TBKCCSS
   Page: https://www.getpickforme.com/product/meaco-arete-one-12l/
 
@@ -1042,7 +1042,7 @@ Shortlist hub: https://www.getpickforme.com/dehumidifiers/
   Type: Compressor dehumidifier
   Key spec: 10L/day · 35dB, Quiet Mark awarded · about 3p an hour to run at 24.5p/kWh · one-button laundry mode that runs six hours then stops · digital humidistat with target humidity · 2.6L tank with auto-off · hose spout for continuous drainage · 24h timer, child lock, auto-defrost · 2-year warranty
   Price band: budget (check Amazon.co.uk for today's price)
-  Buy it if: This is the plain one: no app, no fancy screen, one button for laundry mode and a humidistat that shuts the machine off when the room hits target. The 35dB figure is the reason it earns its keep in a bedroom - most dehumidifiers at this money sit in the mid-40s, which is the difference between background noise and a thing you switch off to watch television.
+  Buy it if: You want the brand that the damp-and-mould crowd actually recommends, in a flat or a two-bed house, without spending £180. This is the plain one: no app, no fancy screen, one button for laundry mode and a humidistat that shuts the machine off when the room hits target. The 35dB figure is the reason it earns its keep in a bedroom - most dehumidifiers at this money sit in the mid-40s, which is the difference between background noise and a thing you switch off to watch television.
   Skip it if: The damp room is cold, or it is big. Ten litres a day is a one-or-two-room figure, so a whole 3-bed with condensation on every window wants the Arete One 25L; and in a garage or conservatory below about 10°C a compressor ices up and a desiccant like the EcoAir DD1 keeps working. The laundry mode is also a fixed six hours, with no way to extend it in one press.
   Amazon ASIN: B07DFPH8PD
   Page: https://www.getpickforme.com/product/meacodry-abc-10l/
