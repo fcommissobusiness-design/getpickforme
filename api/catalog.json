@@ -500,7 +500,7 @@
           "soldBy": "Amazon",
           "asin": "B0G96QJ9T7",
           "buy_it_if": "You keep running out of room in one direction only. A whole chicken, a full tray of roast potatoes, a joint: those need one big space, and most dual-baskets cap a single zone at about 5L. Pull the divider and this is 12 litres in one go, which is more than the Ninja FlexDrawer's 10.4L or the Breville Halo Flexi's 11L. Put the divider back and it is two honest 6L zones. The ceramic coating also matters if PFAS is the reason you have been putting off replacing an old air fryer.",
-          "skip_it_if": "You cook for one or two. Twelve litres is a lot of metal to heat for two chicken thighs, and the Ninja AF140UK does that job for a quarter of the money. Instant Pot's UK support is also the thinnest of the big names here - two of its other listings have gone quiet on Amazon in the last month - so if the after-sales line is what you are paying for, Ninja is the duller, safer buy.",
+          "skip_it_if": "You cook for one or two. Twelve litres is a lot of metal to heat for two chicken thighs, and the Ninja AF140UK does that job for a quarter of the money. If after-sales support is what you are paying for, Ninja is the duller, safer buy.",
           "url": "https://www.getpickforme.com/product/instant-vortex-versazone-12l/"
         }
       ]
@@ -887,8 +887,8 @@
           "priceSource": "Amazon partner API",
           "soldBy": "AnkerDirect UK",
           "asin": "B0F8NV2PJ5",
-          "buy_it_if": "You want the whole hands-off routine - empties itself, washes its own mop, refills its own water tank - for the least money anyone is asking for it, and you do not mind buying a model eufy has stopped promoting.",
-          "skip_it_if": "You want the newest thing with years of app updates ahead of it, or you have thick carpet: eufy has moved on to the C-series, and this one only lifts its mop about 5mm, so deep pile gets damp edges.",
+          "buy_it_if": "You want the whole hands-off routine (it empties itself, washes its own mop and refills its own water tank) and your floors are mostly hard.",
+          "skip_it_if": "You want the pads washed in hot water and dried with heated air: this dock washes cold. The Roborock Qrevo S Pro does both.",
           "url": "https://www.getpickforme.com/product/eufy-x10-pro-omni/"
         },
         {
@@ -1075,7 +1075,7 @@
           "soldBy": "Amazon",
           "asin": "B0F6YZS9FY",
           "buy_it_if": "You want a Shark robot (trusted UK brand) with a hands-off dock and the latest 3D LiDAR mapping.",
-          "skip_it_if": "You want the cheapest route to a self-empty robot: a dock that only swallows dust costs well under half this, and the Xiaomi H40 and dreame D10 Plus Gen 2 both do that part for a third of the price.",
+          "skip_it_if": "You only want the bin emptied for you: a dock that only swallows dust also comes on simpler robots, such as the dreame D10 Plus Gen 2.",
           "url": "https://www.getpickforme.com/product/shark-powerdetect-robot/"
         },
         {
@@ -1177,7 +1177,7 @@
           "soldBy": "AnkerDirect UK",
           "asin": "B0HC7B1LQ6",
           "buy_it_if": "You have carpet as well as hard floor and want one machine to take both seriously: 35,000Pa is flagship-grade for the money, and the mop pads spin three times a second under a kilo of pressure rather than being dragged. The station empties the bin and washes and dries the pads, and the multi-cyclone pre-filter is what keeps the suction up between filter changes.",
-          "skip_it_if": "You mostly have hard floors and a small flat - you are paying for carpet-depth suction you will not use, and the C28 Omni does the hands-off bit for less. It is also a full-height robot, so it will not follow a slim model under a low sofa.",
+          "skip_it_if": "You mostly have hard floors and a small flat - you are paying for carpet-depth suction you will not use, and a slimmer self-washing robot does the hands-off bit just as well. It is also a full-height robot, so it will not follow a slim model under a low sofa.",
           "url": "https://www.getpickforme.com/product/eufy-omni-c30/"
         },
         {
@@ -1278,7 +1278,7 @@
           "priceSource": "Amazon partner API",
           "soldBy": "Amazon",
           "asin": "B0FJ2FWR8B",
-          "buy_it_if": "You want the full hands-off station without paying flagship money. The dividing line in robot vacuums is not suction, it is what the dock does with the dirty mop pad: cold-water stations smear grease around, and 75°C washing plus hot-air drying is what stops the dock smelling by February. Plenty of docks wash; far fewer then dry. The TriCut brush is the other half of it - it cuts long hair while it collects, so the weekly scissors job largely goes away.",
+          "buy_it_if": "You want the full hands-off station without paying flagship money. The dividing line in robot vacuums is not suction, it is what the dock does with the dirty mop pad: cold-water stations smear grease around, and 75°C washing plus hot-air drying is what stops the dock smelling. The TriCut brush is the other half of it - it cuts long hair while it collects, so the weekly scissors job largely goes away.",
           "skip_it_if": "Your floors are mostly carpet. At 19,000Pa this is mid-table for pile, and the eufy Omni C30 brings 35,000Pa and a mop under real downward pressure for £589. Skip it too if you have nowhere to plumb or park a full-size station: the PowerDock is a tall unit that needs its own corner, and the \"AE\" is a market-specific trim, so accessories can be fiddlier to source than for the L10s.",
           "url": "https://www.getpickforme.com/product/dreame-l40-ultra-ae/"
         }
