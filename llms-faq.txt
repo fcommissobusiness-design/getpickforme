@@ -274,7 +274,7 @@ Q: What weight is manageable on stairs?
 A: Under 2.5kg at the handle is comfortable for a full staircase. 2.5-3kg is doable but gets tiring. Over 3kg and most people stop using the vacuum on stairs, which defeats the point. If the manufacturer quotes a 'main body' weight, add roughly 0.5 to 0.8kg for the realistic in-use weight with the tube and floor head attached.
 
 Q: Is a handheld vacuum better than a cordless stick for stairs?
-A: For most homes, no. A stick that detaches into a handheld gives you the same weight in the hand without owning a second machine, and it has a bigger bin. A dedicated handheld only makes sense if the stairs are the only thing you vacuum, or if even 2.2kg is too much to lift repeatedly.
+A: For most homes, no. A stick that detaches into a handheld gives you a similar balance in the hand without owning a second machine, and it has a bigger bin. A dedicated handheld only makes sense if the stairs are the only thing you vacuum, or if even 2.2kg is too much to lift repeatedly.
 
 Q: Which tool should I use on stairs?
 A: On carpeted stairs use the small motorised brush: the spinning roller lifts grit out of the pile that a plain brush skims over. On wooden or laminate stairs use the crevice tool and a soft brush instead, because a motorised roller flicks fine dust off each step onto the one below. The crevice tool is also what reaches the corner where the tread meets the riser.
@@ -296,6 +296,9 @@ A: Look for an auto-adjusting head rather than two separate heads you have to sw
 
 Q: Will a soft roller clean rugs?
 A: Not properly. A soft roller glides over the pile without agitating it, so grit sitting in the base of the fibres stays there. If you have rugs on a hard floor, either keep a carpet-capable head for them or choose one of the auto-adjusting machines. Long-pile and shaggy rugs are best done slowly with the motorised hand tool.
+
+Q: Which cordless hard floor cleaner has the longest battery life?
+A: Of the machines we list, the Shark Stratos Pet Pro IZ420UKT goes furthest, because it ships with two batteries rated for up to 120 minutes between them, which covers a large house in one session. On one charge the dreame R20 is rated for up to 90 minutes and the Proscenic P20 for about 70. Actual runtime varies with the power mode and the floor type, so read every figure as the most you will get.
 
 Q: Should I buy a wet-and-dry cordless for hard floors?
 A: Only as a second machine. Wet-and-dry cleaners are very good on sealed tile and laminate and remove sticky marks no dry vacuum will, but they are heavier, the dirty tank needs rinsing after every use, and they are useless on stairs, upholstery and the car. Buy a good dry cordless first.
@@ -602,7 +605,7 @@ Q: Does a mopping robot need hot water to clean hard floors properly?
 A: You do not strictly need it, but a hot-water self-washing station makes a real difference over time. The point is not the temperature on the floor, which cools almost instantly, but how well the pad is rinsed in the dock between passes. A cold rinse leaves the pad grey, so it smears the same dirt from room to room; a hot-water wash gets the pad genuinely clean, so each room is mopped with a fresh pad. On a mostly hard-floor home that is the upgrade worth paying for.
 
 Q: Which robot vacuum is best at avoiding pet mess in the UK?
-A: The iRobot Roomba Max 705 Combo is the one we trust most, because iRobot's PrecisionVision AI is specifically trained to recognise and avoid both cords and pet waste, and iRobot back it. It is vacuum-only, so if you also want a self-washing mop, the iRobot Roomba Plus 515 Combo adds that with the same obstacle avoidance. No robot is a total guarantee against a liquid accident, but these are the models built to dodge solid pet mess rather than drive through it.
+A: The iRobot Roomba Max 705 Combo is the one we trust most, because iRobot's PrecisionVision AI is specifically trained to recognise and avoid both cords and pet waste, and iRobot back it. It mops as well, with a roller mop that its dock washes in hot water and then heat-dries. No robot is a total guarantee against a liquid accident, but these are the models built to dodge solid pet mess rather than drive through it.
 
 Q: What is the difference between LiDAR navigation and obstacle avoidance?
 A: They are two separate things. LiDAR and laser navigation build a map of the room so the robot plans tidy straight lines instead of bouncing around randomly; almost every robot above the cheapest now has this. Obstacle avoidance is a front camera or 3D sensor that spots objects on the floor, such as cables, socks and pet mess, and steers around them. A robot can map your home perfectly and still drive straight over a charger, because mapping does not look down at the floor just ahead. For dodging clutter you need the second feature, not just LiDAR.
