@@ -551,7 +551,7 @@ Q: Should I pay extra for a self-emptying dock or more suction?
 A: If you have pets or carpet, pay for the dock: without one, a shedding home means emptying a tiny bin almost daily. If your home is small and hard-floored, skip the dock: the eufy L60 (around £179.99) declares 5,000Pa with nothing to go wrong, and the bin fills slowly enough that emptying it isn't a burden.
 
 Q: Do cheap robot vacuums mop properly?
-A: Lightly, not deeply. Under £200 a mop (on the Roomba 115 Combo or Tapo RV30 Max Plus Gen2) is a damp pad that lifts fresh dust and light marks from a hard floor - handy day to day, but it won't scrub dried spills or get into grout. Buy at this price for the vacuuming and treat the mop as a bonus, not a replacement for a manual one.
+A: Lightly, not deeply. A budget robot's mop (the kind on the Tapo RV30 Max Plus Gen2 or the Roomba 115 Combo) is a damp pad that lifts fresh dust and light marks from a hard floor - handy day to day, but it won't scrub dried spills or get into grout. Buy at this price for the vacuuming and treat the mop as a bonus, not a replacement for a manual one.
 
 Q: Is a 15,000Pa budget robot better than a 5,000Pa one?
 A: Not usually. A big suction number like the Roomba 115 Combo's 15,000Pa headline drains the battery faster and rarely out-cleans a well-navigated 5,000Pa robot on everyday floors. Under £200, prioritise LiDAR mapping and, if you can, a self-emptying dock over the Pa figure on the box.
