@@ -132,7 +132,7 @@ Q: What size air fryer is best for 2 people?
 A: 4.7 to 6.2L is the honest range for a couple. 4.7L (like the Cosori Compact) does two portions if you don't pile it high; 6.2L (like the Ninja AF180) gives headroom for a whole chicken or a full bag of chips in one layer with no second batch. Above 7L you're mostly preheating empty space for two people.
 
 Q: What is the best air fryer for a couple in the UK?
-A: The Ninja Air Fryer MAX PRO 6.2L AF180UKCP is the best overall for two: one deep square basket that handles a roast or a full load of chips without the worktop width of a dual-basket, around £160. The Cosori 4.7L Compact (around £56.98) is the value pick for a smaller kitchen, and the Instant Vortex 5.7L is a solid all-rounder.
+A: The Ninja Air Fryer MAX PRO 6.2L AF180UKCP is the best overall for two: one deep square basket that handles a roast or a full load of chips without the worktop width of a dual-basket, around £159.99. The Cosori 4.7L Compact (around £56.98) is the value pick for a smaller kitchen, and the Instant Vortex 5.7L is a solid all-rounder.
 
 Q: Do 2 people need a dual-basket air fryer?
 A: Usually no. A dual-basket like the Ninja AF400UK is only worth the width and the double washing-up if you regularly cook two foods at different temperatures and want them finished together. Most couples use the second drawer as one big drawer anyway - which is exactly what a single 6.2L gives you for less money and less worktop.
@@ -144,7 +144,7 @@ Q: Can you cook a whole chicken for two in an air fryer?
 A: Yes, in a 6.2L single basket like the Ninja AF180 - a 1.5 to 1.8kg chicken fits and takes about 55 to 65 minutes at 180°C, enough for two dinners with leftovers. A 4.7L compact won't take a whole bird, so if roast chicken is a regular meal, size up to 6L+.
 
 Q: How much should 2 people spend on an air fryer?
-A: Around £70 to £140 covers it. The Cosori 4.7L at roughly £56.98 is the sensible floor for simple meals; the Ninja AF180 6.2L at around £160 is the step up for batch-cooking and roasts. Spending more usually buys a second drawer you'll use as one, or a bigger machine than two people need.
+A: Around £70 to £140 covers it. The Cosori 4.7L at roughly £56.98 is the sensible floor for simple meals; the Ninja AF180 6.2L at around £159.99 is the step up for batch-cooking and roasts. Spending more usually buys a second drawer you'll use as one, or a bigger machine than two people need.
 
 Q: What is the best dual basket air fryer in the UK?
 A: The Ninja Foodi Dual Zone AF400UK is the default best buy: two roughly 3.8L drawers, the Sync function that finishes both foods together, and the reliability record that made it the UK's best-selling air fryer. The Tefal Easy Fry XXL Dual is the bigger, lower-budget option for a family of five, and the Ninja Double Stack XL is the one to get if worktop space is tight, because its drawers stack vertically.
@@ -553,7 +553,7 @@ A: If you have pets or carpet, pay for the dock: without one, a shedding home me
 Q: Do cheap robot vacuums mop properly?
 A: Lightly, not deeply. A budget robot's mop (the kind on the Tapo RV30 Max Plus Gen2 or the Roomba 115 Combo) is a damp pad that lifts fresh dust and light marks from a hard floor - handy day to day, but it won't scrub dried spills or get into grout. Buy at this price for the vacuuming and treat the mop as a bonus, not a replacement for a manual one.
 
-Q: Is a 15,000Pa budget robot better than a 5,000Pa one?
+Q: Does a higher suction rating mean better cleaning?
 A: Not usually. A big suction number like the Roomba 115 Combo's 15,000Pa headline drains the battery faster and rarely out-cleans a well-navigated 5,000Pa robot on everyday floors. Under £200, prioritise LiDAR mapping and, if you can, a self-emptying dock over the Pa figure on the box.
 
 Q: Can you get a self-emptying robot vacuum with a mop under £400?
@@ -630,7 +630,7 @@ Q: I need a dehumidifier and you have a big or very damp house (3-5 bedrooms, co
 A: The MeacoDry Arete One 25L (Amazon ASIN B093TLCDVC). The gold-standard UK whole-house dehumidifier. 25L of extraction at 40dB with HEPA on top, backed by Meaco's 5-year warranty and British support. Expensive upfront, cheapest over the long run.
 
 Q: I need a dehumidifier and you have a 1-2 bed flat or a smaller UK home (up to ~50m²), and you want the Meaco quality (ultra-quiet, HEPA purifier, 5-year warranty) without paying £299.99 for the 25L flagship which would be overkill for your space. Which one?
-A: The MeacoDry Arete One 12L (Amazon ASIN B09TBKCCSS). The sensible middle Meaco. Same 5-year warranty and whisper-quiet HEPA-purifier combo as the 25L flagship, in a body that fits a flat or small house. Where you buy once, keep ten years, and never think about damp again.
+A: The MeacoDry Arete One 12L (Amazon ASIN B09TBKCCSS). The sensible middle Meaco. Same 5-year warranty and whisper-quiet HEPA-purifier combo as the 25L flagship, in a body that fits a flat or small house.
 
 Q: I need a dehumidifier and you want it running in a bedroom or a hallway overnight and you don't want to hear it, and you'd rather buy a brand you can get parts and service for than the cheapest 20L on the page. Which one?
 A: The Bosch Dry 4000 (Amazon ASIN B0DLNPC8QD). The quiet one you can leave on at night. Three one-click modes instead of a menu, and the laundry cycle dries a full airer load in about eight hours.
@@ -684,7 +684,7 @@ Q: Compressor or desiccant dehumidifier for a boat?
 A: Desiccant, in almost all cases. Boats are cold and damp, and that's where compressor units struggle. A desiccant keeps working in the cold, adds a touch of warmth, and tends to be lighter to carry down into a cabin. Only pick a compact compressor like the Pro Breeze 6L if your boat or van is kept heated on a shore or mains hook-up.
 
 Q: What is the best dehumidifier for damp and condensation?
-A: For most heated homes, the Pro Breeze 20L OmniDry (around £179.99), a quiet Which? Best Buy. If it will run most days all winter, the Devola 12L Low Energy (around £139.95) costs about 5p an hour to run. For a bedroom, the MeacoDry Arete One 12L (around £180) has a 35dB night mode. For a cold garage or conservatory you need a desiccant like the EcoAir DD1 Classic instead, because a compressor stalls in the cold.
+A: For most heated homes, the Pro Breeze 20L OmniDry (around £179.99), a quiet Which? Best Buy. If it will run most days all winter, the Devola 12L Low Energy (around £139.95) is rated at 185W, under 5p an hour by Devola's figures. For a bedroom, the MeacoDry Arete One 12L (around £179.99) has a 35dB night mode. For a cold garage or conservatory you need a desiccant like the EcoAir DD1 Classic instead, because a compressor stalls in the cold.
 
 Q: Will a dehumidifier stop condensation and mould?
 A: Yes, used right. Condensation forms when moist air meets cold surfaces, and mould needs humidity above about 65 percent to grow. A dehumidifier holding the room between 45 and 55 percent removes the moisture, so condensation stops forming and mould loses the conditions it needs. Existing mould still has to be cleaned off: the machine removes the cause, not the stain.
@@ -702,7 +702,7 @@ Q: How long before a dehumidifier makes a difference?
 A: Window condensation usually stops within a day or two. Expect the tank to fill fast for the first two or three days while the machine dries out the fabric of the room, then a sharp drop in how much water it collects. That drop is the sign it has worked, not that it has broken. From then on it should cycle on and off to hold the humidity you set.
 
 Q: What is the best dehumidifier for a bedroom in the UK?
-A: The MeacoDry Arete One 12L (around £180): 35dB in night mode, 12L/day, an H13 HEPA filter and a five-year warranty, which is the right size and the right noise level for one or two rooms. The Bosch Dry 1000 (around £159) is quieter still at 34dB and sits on castors. If it has to cover the whole upstairs, the Dreo 20L Smart at 38dB.
+A: The MeacoDry Arete One 12L (around £179.99): 35dB in night mode, 12L/day, an H13 HEPA filter and a five-year warranty, which is the right size and the right noise level for one or two rooms. The Bosch Dry 1000 (around £159) is quieter still at 34dB and sits on castors. If it has to cover the whole upstairs, the Dreo 20L Smart at 38dB.
 
 Q: How quiet does a bedroom dehumidifier need to be?
 A: Look for a quoted figure in the mid-30s on the lowest setting. For reference a quiet bedroom at night is about 30dB and a fridge hum about 40dB, and every 10dB roughly doubles perceived loudness, so the gap between 35 and 45 matters more than it looks. Anything quoting above 45dB will keep a light sleeper awake. Check the display dims too: a bright LED a metre from your pillow is its own problem.

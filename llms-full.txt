@@ -928,7 +928,7 @@ Shortlist hub: https://www.getpickforme.com/dehumidifiers/
   Page: https://www.getpickforme.com/product/meaco-arete-one-25l/
 
 - MeacoDry Arete One 12L
-  The sensible middle Meaco. Same 5-year warranty and whisper-quiet HEPA-purifier combo as the 25L flagship, in a body that fits a flat or small house. Where you buy once, keep ten years, and never think about damp again.
+  The sensible middle Meaco. Same 5-year warranty and whisper-quiet HEPA-purifier combo as the 25L flagship, in a body that fits a flat or small house.
   Type: Compressor dehumidifier + H13 HEPA purifier
   Key spec: 12L/day · 35dB night mode · H13 HEPA air purifier · 2.5L front-loading tank · 5-year warranty · laundry mode · child lock
   Price band: mid-to-premium (check Amazon.co.uk for today's price)
@@ -988,11 +988,11 @@ Shortlist hub: https://www.getpickforme.com/dehumidifiers/
   Page: https://www.getpickforme.com/product/ecoair-dd2-simple/
 
 - Devola 12L Low Energy
-  The value pick that keeps turning up in Which? Great Value lists. It pulls a room from clammy to comfortable, dries washing overnight for less than a tumble dryer, and owners checking their smart meter put the running cost near 5p an hour.
+  The value pick that keeps turning up in Which? Great Value lists. It pulls a room from clammy to comfortable, dries washing overnight for less than a tumble dryer, and Devola rates it at 185W, under 5p an hour to run.
   Type: Compressor dehumidifier
-  Key spec: 12L/day · about 5p/hour to run · laundry mode · Which? Great Value
+  Key spec: 12L/day · 185W rated, under 5p/hour by Devola's figures · laundry mode · Which? Great Value
   Price band: budget (check Amazon.co.uk for today's price)
-  Buy it if: You want to kill condensation and dry the odd load of washing in a flat or a couple of rooms without watching the electricity meter - and you'd rather spend around £139.95 than £200.
+  Buy it if: You want to kill condensation and dry the odd load of washing in a flat or a couple of rooms without watching the electricity meter - and you'd rather spend around £139.95 than pay for a premium model.
   Skip it if: You've got a big or very damp house to dry out. 12L/day and a small tank is one-or-two-room territory, not whole-home kit.
   Amazon ASIN: B09FXYHCC9
   Page: https://www.getpickforme.com/product/devola-12l-low-energy/
@@ -1042,7 +1042,7 @@ Shortlist hub: https://www.getpickforme.com/dehumidifiers/
   Type: Compressor dehumidifier
   Key spec: 10L/day · 35dB, Quiet Mark awarded · about 3p an hour to run at 24.5p/kWh · one-button laundry mode that runs six hours then stops · digital humidistat with target humidity · 2.6L tank with auto-off · hose spout for continuous drainage · 24h timer, child lock, auto-defrost · 2-year warranty
   Price band: budget (check Amazon.co.uk for today's price)
-  Buy it if: You want the brand that the damp-and-mould crowd actually recommends, in a flat or a two-bed house, without spending £180. This is the plain one: no app, no fancy screen, one button for laundry mode and a humidistat that shuts the machine off when the room hits target. The 35dB figure is the reason it earns its keep in a bedroom - most dehumidifiers at this money sit in the mid-40s, which is the difference between background noise and a thing you switch off to watch television.
+  Buy it if: You want the brand that the damp-and-mould crowd actually recommends, in a flat or a two-bed house, without spending £179.99. This is the plain one: no app, no fancy screen, one button for laundry mode and a humidistat that shuts the machine off when the room hits target. The 35dB figure is the reason it earns its keep in a bedroom - most dehumidifiers at this money sit in the mid-40s, which is the difference between background noise and a thing you switch off to watch television.
   Skip it if: The damp room is cold, or it is big. Ten litres a day is a one-or-two-room figure, so a whole 3-bed with condensation on every window wants the Arete One 25L; and in a garage or conservatory below about 10°C a compressor ices up and a desiccant like the EcoAir DD1 keeps working. The laundry mode is also a fixed six hours, with no way to extend it in one press.
   Amazon ASIN: B07DFPH8PD
   Page: https://www.getpickforme.com/product/meacodry-abc-10l/
