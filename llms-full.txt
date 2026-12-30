@@ -649,7 +649,7 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Type: Robot vacuum + mop
   Key spec: 8,000 Pa · AI navigation · auto-wash mop
   Price band: premium (check Amazon.co.uk for today's price)
-  Buy it if: You want flagship features (self-empty, self-washing mop, AI vision) from a serious alternative to Roborock.
+  Buy it if: You want a robot that reaches the corners: a square body, a dual-laser LiDAR map, and mop pads that lift 15mm when it rolls onto a rug.
   Skip it if: You’re on a budget. This is premium money for a very good but non-indispensable alternative.
   Amazon ASIN: B0CHJMNGTL
   Page: https://www.getpickforme.com/product/ecovacs-x2-omni/
@@ -659,8 +659,8 @@ Shortlist hub: https://www.getpickforme.com/robot-vacuums/
   Type: Robot vacuum + mop
   Key spec: Wet & dry · AI object recognition · self-clean dock
   Price band: premium (check Amazon.co.uk for today's price)
-  Buy it if: Your home is Samsung-everything (SmartThings, phone, TV) and you want a robot that fits that ecosystem.
-  Skip it if: You’re looking at value for money; this costs well over twice what an equivalent eufy X10 or Roborock does.
+  Buy it if: Your home already runs on SmartThings, and you want a dock that washes the mop pads with steam and hot water, sanitises them with steam and dries them with warm air.
+  Skip it if: You are buying on value: it costs £303 more than the eufy X10 Pro Omni, which also empties itself and washes its own mop.
   Amazon ASIN: B0D6V8QZNS
   Page: https://www.getpickforme.com/product/samsung-jetbot-combo-ai/
 

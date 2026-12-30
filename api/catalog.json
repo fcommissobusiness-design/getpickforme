@@ -1023,7 +1023,7 @@
           "priceSource": "Amazon partner API",
           "soldBy": "Amazon",
           "asin": "B0CHJMNGTL",
-          "buy_it_if": "You want flagship features (self-empty, self-washing mop, AI vision) from a serious alternative to Roborock.",
+          "buy_it_if": "You want a robot that reaches the corners: a square body, a dual-laser LiDAR map, and mop pads that lift 15mm when it rolls onto a rug.",
           "skip_it_if": "You’re on a budget. This is premium money for a very good but non-indispensable alternative.",
           "url": "https://www.getpickforme.com/product/ecovacs-x2-omni/"
         },
@@ -1040,8 +1040,8 @@
           "priceSource": "Amazon partner API",
           "soldBy": "Amazon",
           "asin": "B0D6V8QZNS",
-          "buy_it_if": "Your home is Samsung-everything (SmartThings, phone, TV) and you want a robot that fits that ecosystem.",
-          "skip_it_if": "You’re looking at value for money; this costs well over twice what an equivalent eufy X10 or Roborock does.",
+          "buy_it_if": "Your home already runs on SmartThings, and you want a dock that washes the mop pads with steam and hot water, sanitises them with steam and dries them with warm air.",
+          "skip_it_if": "You are buying on value: it costs £303 more than the eufy X10 Pro Omni, which also empties itself and washes its own mop.",
           "url": "https://www.getpickforme.com/product/samsung-jetbot-combo-ai/"
         },
         {
